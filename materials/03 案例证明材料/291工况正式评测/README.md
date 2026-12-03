@@ -48,7 +48,7 @@
 | 署名写法 | 数据来自 G. Manca, *Tennessee-Eastman-Process Alarm Management Dataset*, IEEE DataPort, doi:10.21227/326k-qr90，CC BY 4.0。守夜人团队按技术报告附录 D 切分并加工，见本说明 |
 | 使用的文件 | `1_Tests.zip`：100 个试验的 `3_Deadband` 文件夹（报警治理后的版本）<br>`3_Normal Steady-State.zip`：3 段正常稳态运行，用来算位号正常波动和正常运行时的误报<br>`Technical Report_V1_2.pdf`：附录 C（报警限）、附录 D（试验时间表）、表 4.4、4.6、5.2（扰动作用的变量） |
 | 没有使用 | `1_Original`、`2_Filter` 文件夹（同一试验未治理、只滤波的版本）；`2_Extracted Abnormal Situations.zip`（数据集自己切好的工况，只用来核对附录 D 的录入，见下文）；`2nd_Alarm_Dataset_5Classes.zip` |
-| 校验值（sha256） | `1_Tests.zip` 1a2ab1b18a18d9d191158697f6754316aa3d5659c62e9b85f7b558e3373a9dab<br>`3_Normal Steady-State.zip` 3585896933bd11a2ceea4c0c6c4521b3cc08a95491ddf3c4b5fbfbabac5b3938<br>`Technical Report_V1_2.pdf` 657307d7119538a0c21bdc49933c4ff31de929038a0213f9f4a8dfc3fde9faf0<br>（原始页面没有给校验值，以上是本团队 2026-11-26 下载后算的） |
+| 校验值（sha256） | `1_Tests.zip` 1a2ab1b18a18d9d191158697f6754316aa3d5659c62e9b85f7b558e3373a9dab<br>`3_Normal Steady-State.zip` 3585896933bd11a2ceea4c0c6c4521b3cc08a95491ddf3c4b5fbfbabac5b3938<br>`Technical Report_V1_2.pdf` 657307d7119538a0c21bdc49933c4ff31de929038a0213f9f4a8dfc3fde9faf0<br>`2_Extracted Abnormal Situations.zip` c83dd3b5647633b1bd1a33f3bd1bef6a13632d4413a5ec2a64895b7247eebed1<br>`2nd_Alarm_Dataset_5Classes.zip` ca98c840b9ff4b67631527f4182d049e91398a3408d1c449f0fc7c8b41349ef2<br>（原始页面没有给校验值，以上是本团队 2026-11-26 下载后算的，2026-12-03 复算一致） |
 | 数据性质 | 仿真数据：修订版 TEP 模型（Ricker 分散控制结构），73 个测量值和 12 个操作变量，10 秒一个点。每个试验连续发生三个异常工况，前两个之后都有恢复阶段，第三个一律以紧急停车结束（仿真随即停止） |
 | 程序 | `src/alarmagent/manca_eval.py`，命令 `alarmagent manca-eval`；位号、报警限、影响图沿用 `src/alarmagent/plant/tep_manca.py`（演示工况用的同一套） |
 

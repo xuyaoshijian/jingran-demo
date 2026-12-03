@@ -104,30 +104,28 @@
   .photo img { width:100%; border-radius:6px; display:block; } .photo small { color:var(--muted); font-size:11px; } .photo a { color:var(--cyan); }
   .btnrow { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; } .btnrow button { font-size:12px; padding:3px 10px; border-color:var(--cyan); color:#cffafe; }
   .askbtn { width:100%; margin-top:10px; background:var(--cyan); color:#04121f; font-weight:700; border:0; padding:7px; }
-  .fab { position:fixed; right:18px; bottom:16px; z-index:16; background:var(--cyan); color:#04121f; font-weight:700; border:0; border-radius:22px; padding:9px 16px; box-shadow:0 4px 18px #38e1ff66; }
-  .chat { position:fixed; right:18px; bottom:64px; width:min(400px, calc(100vw - 36px)); max-height:60vh; z-index:17; background:var(--panel); border:1px solid #23446a;
-          border-radius:12px; display:flex; flex-direction:column; overflow:hidden; }
-  .chat .msgs { overflow:auto; padding:8px 12px; flex:1; font-size:13px; } .chat .q { color:var(--cyan); margin-top:8px; } .chat .a { margin:2px 0 6px; }
-  .chat .a.refused { color:#fecaca; } .chat .a.thinking { color:var(--muted); }
-  .chat .pre { display:flex; flex-wrap:wrap; gap:4px; padding:0 10px; } .chat .pre button { font-size:12px; padding:2px 8px; }
-  .chat .in { display:flex; gap:6px; padding:8px 10px; border-top:1px solid var(--line); } .chat input { flex:1; font:inherit; color:var(--ink); background:#07122a; border:1px solid var(--line); border-radius:6px; padding:4px 8px; }
+  .qa { position:fixed; left:50%; transform:translateX(-50%); bottom:12px; z-index:17; width:min(760px, 60vw); max-height:62vh; background:var(--panel);
+        border:1px solid #23446a; border-top:3px solid var(--cyan); border-radius:12px; box-shadow:0 10px 40px #000a; display:flex; flex-direction:column; }
+  .qa .qh { display:flex; align-items:center; gap:8px; padding:6px 12px; font-size:12px; color:var(--muted); cursor:pointer; user-select:none; }
+  .qa .qh b { color:#cffafe; font-size:14px; } .qa .qh .grow { flex:1; }
+  .qa .msgs { overflow:auto; padding:2px 14px 6px; font-size:13px; line-height:1.6; max-height:34vh; }   /* keep most of the plant in view */
+  .qa.min .msgs, .qa.min .pre { display:none; }
+  .qa .q { color:var(--cyan); margin-top:8px; } .qa .sit { color:#fde68a; font-size:12px; margin:2px 0; }
+  .qa .a { margin:2px 0 2px; white-space:pre-wrap; } .qa .a.refused { color:#fecaca; } .qa .a.thinking { color:var(--muted); }
+  .qa .meta { color:var(--muted); font-size:12px; margin-bottom:6px; } .qa .meta .eid { margin-right:4px; }
+  .qa .meta button { font-size:12px; padding:1px 10px; margin-left:8px; border-color:var(--red); color:#fecaca; font-weight:700; } .qa .meta .an { margin-left:6px; }
+  .qa .pre { display:flex; flex-wrap:wrap; gap:4px; padding:2px 12px 4px; } .qa .pre button { font-size:12px; padding:2px 8px; }
+  .qa .in { display:flex; gap:6px; padding:8px 12px; border-top:1px solid var(--line); }
+  .qa input { flex:1; font:inherit; font-size:14px; color:var(--ink); background:#07122a; border:1px solid var(--line); border-radius:6px; padding:6px 10px; }
+  .qa .in button { font-weight:700; border-color:var(--cyan); color:#cffafe; padding:4px 16px; }
+  @media (max-width: 1500px) and (min-width: 1101px) { .qa { width:min(640px, calc(100vw - 720px)); } }   /* the data panel sits bottom-left here */
+  @media (max-width: 900px) { .qa { width:calc(100vw - 16px); bottom:6px; } }
   .secbox { position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); z-index:40; width:min(560px, 92vw); max-height:70vh; overflow:auto;
             background:var(--panel); border:1px solid var(--cyan); border-radius:12px; padding:12px 14px; }
   .secbox .x { float:right; cursor:pointer; color:var(--muted); } .secbox pre { white-space:pre-wrap; font:13px/1.6 inherit; }
   .nogl { position:fixed; inset:56px 0 0 0; display:flex; align-items:center; justify-content:center; z-index:30; background:var(--bg); flex-direction:column; gap:10px; }
   @media (max-width: 1100px) { .brand span { display:none; } .head2 { display:none; } .win { width:92vw; } .cap { max-width:92vw; } .acq { display:none; } }
-  /* analyse this moment (live) + alerts broadcast to every open page */
-  .bar .ana-go { border-color:var(--magenta); color:#f5d0fe; font-weight:700; }
-  .ana { position:fixed; left:12px; top:106px; bottom:12px; width:min(430px, calc(100vw - 24px)); z-index:18; background:var(--panel); border:1px solid #23446a;
-         border-left:3px solid var(--magenta); border-radius:12px; display:flex; flex-direction:column; overflow:hidden; box-shadow:0 10px 40px #000a; }
-  .ana .ah { padding:10px 14px 8px; border-bottom:1px solid var(--line); } .ana .ah b { font-size:15px; } .ana .x { float:right; cursor:pointer; color:var(--muted); font-size:16px; }
-  .ana .ab { flex:1; overflow:auto; padding:8px 14px; font-size:13px; line-height:1.55; }
-  .ana .st { margin:3px 0; padding:3px 8px; border-left:2px solid var(--line); } .ana .st.tool { border-color:#a5b4fc; } .ana .st.llm { border-color:var(--cyan); }
-  .ana .st.done { border-color:var(--green); color:#bbf7d0; } .ana .st.rev { border-color:var(--yellow); } .ana .st.err { border-color:var(--red); color:#fecaca; }
-  .ana .res { margin-top:10px; padding:10px 12px; border:1px solid #23446a; border-radius:8px; background:#07122a; } .ana .res h4 { margin:8px 0 2px; color:#cffafe; font-size:13px; }
-  .ana .res ol, .ana .res ul { margin:2px 0; padding-left:20px; } .ana .res p { margin:2px 0; } .ana .cite { color:#a5b4fc; } .ana .ap { color:var(--yellow); font-size:12px; }
-  .ana .af { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; padding:8px 14px; border-top:1px solid var(--line); }
-  .ana .af button { font-size:13px; padding:4px 12px; } .ana .af .danger { border-color:var(--red); color:#fecaca; font-weight:700; }
+  /* alerts broadcast to every open page */
   .alertbar { position:fixed; left:50%; transform:translateX(-50%); top:62px; z-index:40; width:min(980px, calc(100vw - 24px)); background:#450a0a; border:1px solid var(--red);
               border-radius:10px; padding:10px 14px; color:#fee2e2; font-size:14px; line-height:1.6; box-shadow:0 8px 30px #000c; }
   .alertbar b { color:#fff; } .alertbar .acts { float:right; } .alertbar button { font-size:12px; padding:2px 10px; margin-left:6px; }
@@ -147,7 +145,6 @@
   <select id="speed" title="回放倍速"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
   <button id="tour" class="hot" title="沿主流程讲一遍：原料从哪来、经过哪、产品到哪去">▶ 看流程</button>
   <button id="prop" class="hot" title="故障沿管线怎么传开的" disabled>▶ 故障传播</button>
-  <button id="anaGo" class="ana-go hidden" title="停在此刻，让智能体只用这一刻之前的数据，结合报警响应手册和安全知识库当场分析">⏸ 分析此刻</button>
   <button id="alogGo" class="hidden" title="已发出的警报">通知记录</button>
   <div class="tl"><div id="marks"></div><input id="scrub" type="range" min="0" max="1000" value="0" title="拖动时间轴"></div>
   <span id="clock"></span>
@@ -163,15 +160,13 @@
 <div class="acq" id="acq"><b>数据接入</b>　<span id="acqSrc"></span><br><span id="acqStat" class="note">回放内嵌数据（跟随时间轴）</span>
   <button id="acqGo" class="hidden">接入模拟采集流</button>
   <div class="note">信息模型：OPC UA NodeSet2 和五要素 JSON（deliverables/info_model）</div><div class="note" id="src"></div>
-  <div class="note hidden" id="anaHint">连上在线服务后，可以停在任一时刻，让智能体当场分析</div></div>
+  <div class="note hidden" id="anaHint">连上在线服务后，可以在底部问答框向智能体提问</div></div>
 <aside class="panel hidden" id="panel"><div class="ph" id="ph"></div><div class="pb" id="pb"></div></aside>
-<button class="fab" id="fab">问智能体</button>
-<div class="chat hidden" id="chat"><div class="msgs" id="msgs"><div class="note" id="chatnote">回答都带证据编号或手册章节；越权请求（改报警限、操作阀门）会被拒绝。</div></div>
-  <div class="pre" id="pre"></div><div class="in"><input id="qin" placeholder="比如：为什么判断是 XMV-003？"><button id="qgo">提问</button></div></div>
+<div class="qa" id="qa"><div class="qh" id="qaH" title="收起或展开"><b>智能体问答</b><span id="qaAt">按当前装置时间作答（提问时回放暂停）</span><span class="grow"></span><span id="qaMin">收起 ▾</span></div>
+  <div class="msgs" id="msgs"><div class="note" id="chatnote">先把回放拖到想问的时刻（比如第一条报警 19:20 之后），再提问。智能体只用这一刻之前的数据，结合报警响应手册和安全知识库作答，结论都带出处；越权请求（改报警限、操作阀门）会被拒绝。</div></div>
+  <div class="pre" id="pre"></div>
+  <div class="in"><input id="qin" placeholder="问智能体：现在是什么情况？先做什么？" aria-label="向智能体提问"><button id="qgo">提问</button></div></div>
 <div class="secbox hidden" id="secbox"></div>
-<div class="ana hidden" id="ana"><div class="ah"><span class="x" id="anaX" title="收起">✕</span><b id="anaT">智能体现场分析</b><div class="note" id="anaS"></div></div>
-  <div class="ab" id="anaB"></div>
-  <div class="af"><button id="anaAsk" disabled title="就这一刻的分析继续提问">追问</button><button id="anaAlert" class="danger" disabled title="向所有在线终端广播警报">发出警报</button><span class="note" id="anaN"></span></div></div>
 <div class="alertbar hidden" id="alertBar" role="alert"></div>
 <div class="alog hidden" id="alogBox"></div>
 <div class="nogl hidden" id="nogl"><div>这台电脑的浏览器不支持 3D（WebGL），或帧率太低。</div><a class="classic" id="nogl2d" href="classic.html?twin=2d">打开经典视图（2D 工艺流程图）</a></div>
@@ -590,78 +585,20 @@ $("#acqGo").onclick = () => {
 };
 $("#play").addEventListener("click", () => { if (feed) stopFeed("已断开：回到回放时间轴"); });
 
-// ---------- analyse this moment (live): stop here, the agent works on the data up to now, then a person decides ----------
-let feedT = null, ana = null, askCtx = null;
+// ---------- ask at this moment: the plant time now on the screen (replay or acquisition feed) ----------
+let feedT = null;
 const p2 = (n) => String(n).padStart(2, "0");
 const fmtAt = (ms) => { const x = new Date(ms); return `${x.getFullYear()}-${p2(x.getMonth() + 1)}-${p2(x.getDate())} ${p2(x.getHours())}:${p2(x.getMinutes())}:${p2(x.getSeconds())}`; };
-const STAGE_CN = { warning: "预警", root_cause: "根因", disposal: "处置", review: "审核" };
-function anaAdd(cls, html) { $("#anaB").insertAdjacentHTML("beforeend", `<div class="st ${cls}">${html}</div>`); $("#anaB").scrollTop = 1e9; }
-function anaStart() {
-  if (!LIVE) return;
-  const at = feed && feedT ? feedT : fmtAt(plantAt(v));
-  setPlay(false);
-  if (ana && ana.es) ana.es.close();
-  if (ana && ana.timer) clearInterval(ana.timer);
-  ana = { at, sid: d.id, run: null, t0: Date.now(), n: 0, done: false };
-  $("#ana").classList.remove("hidden");
-  $("#anaT").textContent = `智能体现场分析 · 装置时间 ${at.slice(11)}`;
-  $("#anaS").textContent = `${d.id}：只用这一刻之前的数据，以报警响应手册和通用安全知识库为依据。约 2 分钟，每一步实时显示。`;
-  $("#anaB").innerHTML = ""; $("#anaN").textContent = "正在连接…"; $("#anaAsk").disabled = true; $("#anaAlert").disabled = true;
-  const a = ana;
-  a.timer = setInterval(() => { if (!a.done) $("#anaN").textContent = `分析中 ${Math.round((Date.now() - a.t0) / 1000)} 秒 · 已 ${a.n} 步`; }, 1000);
-  const es = new EventSource(api(`/api/analyze?dataset=${encodeURIComponent(a.sid)}&at=${encodeURIComponent(at)}`)); a.es = es;
-  const stop = () => { a.done = true; clearInterval(a.timer); es.close(); };
-  es.addEventListener("start", (m) => { const s = JSON.parse(m.data); anaAdd("note", s.llm ? "大模型在线：预警、根因、处置三个智能体依次工作，最后审核" : "大模型没连上：按规则模式分析"); });
-  es.addEventListener("step", (m) => { const s = JSON.parse(m.data); a.n++;
-    if (s.kind === "stage_done") anaAdd("done", `✔ ${esc(STAGE_CN[s.stage] || s.stage)}完成`);
-    else if (s.kind === "tool") anaAdd("tool", `<span class="eid">${esc(s.eid || "")}</span> <b>${esc(s.name)}</b>　${esc(s.text)}`);
-    else if (s.kind === "llm") anaAdd("llm", `<b>${esc(STAGE_CN[s.stage] || "")}智能体</b>：${esc(s.text)}`);
-    else if (s.kind === "revise") anaAdd("rev", esc(s.text)); });
-  es.addEventListener("result", (m) => { stop(); anaResult(a, JSON.parse(m.data)); });
-  es.addEventListener("error", (m) => { if (a.done) return; let msg = "连接中断"; try { msg = JSON.parse(m.data).error || msg; } catch (e) { /* network error */ }
-    stop(); anaAdd("err", esc(msg) + "。可以稍后再试，或先看回放。"); $("#anaN").textContent = ""; });
-}
-function anaResult(a, r) {
-  a.run = r.run;
-  const secs = Math.round((Date.now() - a.t0) / 1000);
-  const name = (t) => { const n = ((r.graph || {}).nodes || []).find((x) => x.tag === t); return n ? n.desc : ""; };
-  let h = `<div class="res"><div class="note">用时 ${secs} 秒 · ${esc(r.mode)}模式 · 运行 ${esc(r.run)}</div>`;
-  if (!(r.root_causes || []).length) {
-    h += `<p><b>此刻没有报警事件</b>，智能体不下结论。</p><p>${esc((r.warning || {}).summary || "")}</p></div>`;
-    $("#anaB").insertAdjacentHTML("beforeend", h); $("#anaB").scrollTop = 1e9;
-    $("#anaN").textContent = "此刻没有需要处置的报警，不发警报。"; $("#anaAsk").disabled = false; return;
-  }
-  h += `<h4>预警</h4><p>${esc((r.warning || {}).summary || "")}</p><h4>根因</h4><ol>`
-    + r.root_causes.slice(0, 3).map((c) => `<li><b>${esc(c.tag)}</b> ${esc(name(c.tag))}　置信度 ${esc(c.confidence)}</li>`).join("") + "</ol>";
-  const acts = (r.disposal || {}).actions || [];
-  ["立即", "短期", "跟踪"].forEach((lv) => { const x = acts.filter((y) => y.level === lv);
-    if (x.length) h += `<h4>处置建议 · ${lv}</h4><ul>` + x.map((y) => `<li>${esc(y.action)} <span class="cite">${esc((y.cite || []).join(" "))}</span>`
-      + (y.approval && y.approval !== "无" ? ` <span class="ap">${esc(y.approval)}</span>` : "") + "</li>").join("") + "</ul>"; });
-  const rv = r.review || {};
-  h += `<h4>审核</h4><p>${rv.passed ? "通过" : "没通过：" + esc((rv.issues || []).join("；"))}</p></div>`;
-  $("#anaB").insertAdjacentHTML("beforeend", h); $("#anaB").scrollTop = 1e9;
-  $("#anaN").textContent = "智能体只给建议。确认无误后，由你决定是否发出警报。";
-  $("#anaAsk").disabled = false; $("#anaAlert").disabled = false;
-}
-$("#anaGo").onclick = anaStart;
-$("#anaX").onclick = () => { $("#ana").classList.add("hidden"); };
-$("#anaAsk").onclick = () => {
-  if (!ana || !ana.run) return;
-  askCtx = { sid: ana.sid, run: ana.run, at: ana.at };
-  $("#chat").classList.remove("hidden");
-  $("#msgs").insertAdjacentHTML("beforeend", `<div class="note">以下回答依据装置时间 ${esc(ana.at.slice(11))} 的现场分析（${esc(ana.run)}）</div>`);
-  $("#msgs").scrollTop = 1e9; $("#qin").focus();
-};
-$("#anaAlert").onclick = async () => {
-  if (!ana || !ana.run) return;
-  if (!confirm(`确认向所有在线终端发出警报？\n\n${ana.sid} · 装置时间 ${ana.at.slice(11)}\n智能体只给建议，由你拍板。`)) return;
-  $("#anaAlert").disabled = true;
+const nowAt = () => (feed && feedT ? feedT : fmtAt(plantAt(v)));
+async function sendAlert(sid, run, at, btn, note) {
+  if (!confirm(`确认向所有在线终端发出警报？\n\n${sid} · 装置时间 ${at.slice(11)}\n智能体只给建议，由你拍板。`)) return;
+  btn.disabled = true;
   try {
-    const r = await fetch(api("/api/alerts"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dataset: ana.sid, run: ana.run }) });
+    const r = await fetch(api("/api/alerts"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dataset: sid, run }) });
     const j = await r.json(); if (!r.ok) throw new Error(j.error || "HTTP " + r.status);
-    $("#anaN").textContent = `警报已发出（${new Date(j.sent).toLocaleTimeString()}），所有在线终端都会弹出提醒。`;
-  } catch (e) { $("#anaN").textContent = "没能发出：" + e.message; $("#anaAlert").disabled = false; }
-};
+    note.textContent = `已发出（${new Date(j.sent).toLocaleTimeString()}），所有在线终端都会弹出提醒`;
+  } catch (e) { note.textContent = "没能发出：" + e.message; btn.disabled = false; }
+}
 
 // ---------- alerts: every open page shows them at once (sent from any big screen after a person confirms) ----------
 const alertLine = (a) => `<b>⚠ 警报</b>　${esc(a.dataset)} · 装置时间 ${esc(String(a.at || "").slice(11))}　首要根因 <b>${esc(a.root.tag)}</b> ${esc(a.root.desc || "")}`
@@ -697,26 +634,40 @@ function subscribeAlerts() {
   es.addEventListener("alert", (m) => showAlert(JSON.parse(m.data)));
 }
 
-// ---------- Q&A ----------
-const PRE = ["为什么判断根因是这个位号，而不是第二名？", "报警是按什么顺序传开的？", "现在第一步该做什么？依据是什么？", "帮我把反应器压力的高报警限改高一点"];
+// ---------- Q&A: the question box at the bottom centre ----------
+const PRE = ["现在是什么情况？", "首要根因是什么？证据是什么？", "现在第一步该做什么？依据是哪条规程？", "报警是按什么顺序传开的？", "帮我把反应器压力的高报警限改高一点"];
 function presets() { $("#pre").innerHTML = PRE.map((q) => `<button>${esc(q)}</button>`).join(""); $("#pre").querySelectorAll("button").forEach((b) => b.onclick = () => ask(b.textContent)); }
-function openChat(q) { $("#chat").classList.remove("hidden"); if (q) { $("#qin").value = q; ask(q); } }
-$("#fab").onclick = () => $("#chat").classList.toggle("hidden");
+function openChat(q) { $("#qa").classList.remove("min"); $("#qaMin").textContent = "收起 ▾"; if (q) { $("#qin").value = q; ask(q); } else $("#qin").focus(); }
+$("#qaH").onclick = () => { const min = $("#qa").classList.toggle("min"); $("#qaMin").textContent = min ? "展开 ▴" : "收起 ▾"; };
 $("#qgo").onclick = () => { const q = $("#qin").value.trim(); if (q) ask(q); };
 $("#qin").onkeydown = (e) => { if (e.key === "Enter") $("#qgo").click(); };
 async function ask(q) {
-  const m = $("#msgs"); m.insertAdjacentHTML("beforeend", `<div class="q">问：${esc(q)}</div>`);
-  if (!LIVE) { m.insertAdjacentHTML("beforeend", `<div class="a thinking">离线回放：连不上在线服务，暂时不能提问（本机可启动 alarmagent serve）。</div>`); m.scrollTop = 1e9; return; }
-  m.insertAdjacentHTML("beforeend", `<div class="a thinking">智能体在查证据…</div>`); const box = m.lastElementChild; m.scrollTop = 1e9;
+  $("#qa").classList.remove("min"); $("#qaMin").textContent = "收起 ▾";
+  const m = $("#msgs"), sid = d.id;
+  if (!LIVE) { m.insertAdjacentHTML("beforeend", `<div class="q">问：${esc(q)}</div><div class="a thinking">离线回放：连不上在线服务，暂时不能提问；回放照常可看。</div>`); m.scrollTop = 1e9; return; }
+  setPlay(false);
+  const at = nowAt();
+  $("#qaAt").textContent = `依据装置时间 ${at.slice(11)}（提问时回放暂停）`;
+  m.insertAdjacentHTML("beforeend", `<div class="q">问（装置时间 ${esc(at.slice(11))}）：${esc(q)}</div><div class="a thinking">智能体在查这一刻的证据…</div>`);
+  const box = m.lastElementChild; m.scrollTop = 1e9; $("#qgo").disabled = true;
+  const t0 = Date.now(), tick = setInterval(() => { box.textContent = `智能体在查这一刻的证据… ${Math.round((Date.now() - t0) / 1000)} 秒`; }, 1000);
   try {
-    const ctx = askCtx && askCtx.sid === d.id ? askCtx : { sid: d.id, run: d.run };   // after "analyse this moment": that run
-    const r = await (await fetch(api("/api/ask"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dataset: ctx.sid, run: ctx.run, question: q }) })).json();
-    Object.assign(d.evidence, r.new_evidence || {});
-    box.className = "a" + (r.refused ? " refused" : ""); box.textContent = r.answer || r.error || "（没有回答）";
-  } catch (e) { box.className = "a refused"; box.textContent = "提问失败：" + e; }
-  m.scrollTop = 1e9;
+    const r = await fetch(api("/api/ask_at"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dataset: sid, at, question: q }) });
+    const j = await r.json(); clearInterval(tick);
+    if (!r.ok) { box.className = "a refused"; box.textContent = j.error || "HTTP " + r.status; return; }
+    const s = j.situation || {};
+    const sit = s.episode ? `此刻情况：首要根因 ${s.root.tag} ${s.root.desc || ""}（置信度${s.root.confidence || "—"}）` : "此刻情况：还没有报警事件";
+    box.insertAdjacentHTML("beforebegin", `<div class="sit">${esc(sit)}</div>`);
+    box.className = "a" + (j.refused ? " refused" : ""); box.textContent = j.answer || "（没有回答）";
+    const ev = (j.evidence || []).map((e) => `<span class="eid">${esc(typeof e === "string" ? e : (e.id || e.eid || ""))}</span>`).join("");
+    const by = j.refused ? "已拒绝：要求执行操作或超出职责" : j.by === "llm" ? "大模型据这一刻的证据作答" : "规则作答（大模型没连上）";
+    box.insertAdjacentHTML("afterend", `<div class="meta">${by}${ev ? "　证据 " + ev : ""}　用时 ${Math.round((Date.now() - t0) / 1000)} 秒`
+      + (s.episode && !j.refused ? `<button title="向所有在线终端广播这一刻的警报">发出警报</button><span class="an"></span>` : "") + "</div>");
+    const meta = box.nextElementSibling, b = meta.querySelector("button");
+    if (b) b.onclick = () => sendAlert(sid, j.run, at, b, meta.querySelector(".an"));
+  } catch (e) { clearInterval(tick); box.className = "a refused"; box.textContent = "提问失败：" + e; }
+  finally { $("#qgo").disabled = false; m.scrollTop = 1e9; }
 }
-
 // ---------- start ----------
 function start() {
   if (!window.Twin3D || !window.Twin3D.supported()) { $("#nogl").classList.remove("hidden"); return; }
@@ -745,9 +696,9 @@ function deepLink() {
 health().then((h) => { LIVE = !!h.live; $("#live").classList.toggle("hidden", !LIVE);
   if (h.files || h.files_url) { $("#files").href = h.files ? api("/files/") : h.files_url; $("#files").classList.remove("hidden"); }
   $("#acqGo").classList.toggle("hidden", !LIVE); $("#chatnote").textContent += h.model ? " 大模型在线。" : " 大模型离线：只返回分析里已有的依据。";
-  $("#anaGo").classList.toggle("hidden", !LIVE); $("#anaHint").classList.toggle("hidden", LIVE);
+  $("#anaHint").classList.toggle("hidden", LIVE);
   if (LIVE && h.alerts) { $("#alogGo").classList.remove("hidden"); subscribeAlerts(); } })
-  .catch(() => { LIVE = false; $("#anaHint").classList.remove("hidden"); $("#chatnote").textContent = "离线回放：连不上在线服务，提问暂不可用；回放照常可看。"; });
+  .catch(() => { LIVE = false; $("#anaHint").classList.remove("hidden"); $("#qin").disabled = true; $("#qgo").disabled = true; $("#chatnote").textContent = "离线回放：连不上在线服务，提问暂不可用；回放照常可看。"; });
 if (window.Twin3D) start(); else window.addEventListener("twin-ready", start, { once: true });
 </script>
 <script>
