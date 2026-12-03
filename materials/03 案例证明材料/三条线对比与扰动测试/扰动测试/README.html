@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>README · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../../index.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="README.md">原文 md</a></nav><main><h1>扰动注入鲁棒性测试</h1>
+<p>回答一个问题：<strong>数据有噪声、丢点、抖动报警时，系统还能不能找对根因？</strong></p>
+<h2>结论</h2>
+<p>8 个工况（Manca TEP 主案例 T11、T01、T10，模拟装置 S1–S5），每档 10 个随机种子，规则模式，参数不动。基线（不加扰动）首要根因第 1 名命中 8/8。</p>
+<ul>
+<li><strong>噪声：要求的三档没有影响。</strong> 0.5σ、1σ、2σ 三档首要根因第 1 名都是 80/80（100%，95% 区间 95–100%），审核 80/80，首报前预警 60/60 全部保留。加测到 4σ 降到 72/80（90%），8σ 降到 52/80（65%）：噪声大到把真值位号的偏离压到判据门限以下时，排第一的换成了偏离更大的下游位号。</li>
+<li><strong>丢点：整行缺失没有影响，单点缺失是明显短板。</strong>
+<ul>
+<li>整行缺失 10%、30%：都是 80/80，预警 60/60。</li>
+<li>单点缺失（各位号各自随机缺值）：10% 时根因 75/80（94%），30% 时 51/80（64%，95% 区间 53–73%，按工况 40–88%）。TEP 掉得最厉害：30% 时 7/30，主案例 T11 是 0/10，其中 8 次一个根因都没给。</li>
+<li><strong>单点缺失下，首报前预警两档都是 0/60，预警全部消失。</strong> 原因是预警和根因工具都不处理缺失值，见下文。</li>
+</ul>
+</li>
+<li><strong>抖动报警：根因不受影响，但会抢走“首发报警”。</strong>
+<ul>
+<li>三档根因都是 80/80，抖动位号从没排到第 1 名。</li>
+<li>故障前 30 分钟就开始抖的，80/80 被识别为干扰报警并剔除，对预警没有任何影响。</li>
+<li>故障前 5 分钟才开始抖的，只有 30/80 被识别；其余 50/80 并进了报警事件，成了事件的首发报警，首报前预警只保留 30/60。主案例 T11 的 3.0 分钟首报前预警 10 次全部不再算数。预警本身照常发出（被报警证实的预警 60/60，最大提前量和基线一样），只是排在了抖动报警之后。</li>
+</ul>
+</li>
+<li><strong>审核</strong>：除噪声 4σ 有 1 次没通过（审核把说明里的计数“12”当成了无出处的数字）以外，全部通过。但单点缺失时根因说明里出现了“最大偏离 nan 倍标准差”，审核没有拦下。</li>
+</ul>
+<p>一句话：<strong>噪声 2σ 以内、整行丢数据都扛得住；单点缺值会让预警全部失效、TEP 根因在 30% 缺失时只剩 7/30；故障前不久才开始的抖动报警不影响根因，但会顶替首发报警，让首报前预警失效一半。</strong></p>
+<h2>逐类逐档结果</h2>
+<p>首要根因第 1 名一栏括号里是 Wilson 95% 区间，分号后是按工况重抽样的区间。“较基线”是和基线 8/8（100%）相比的变化。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>扰动</th>
+<th>档位</th>
+<th>首要根因第 1 名</th>
+<th>较基线</th>
+<th>前 3 名</th>
+<th>审核通过</th>
+<th>首报前预警保留</th>
+<th>未给根因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基线</td>
+<td>不加扰动</td>
+<td>8/8（100%，68–100%）</td>
+<td>—</td>
+<td>8/8</td>
+<td>8/8</td>
+<td>6/6</td>
+<td>0</td>
+</tr>
+<tr>
+<td>高斯噪声</td>
+<td>0.5σ</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>高斯噪声</td>
+<td>1σ</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>高斯噪声</td>
+<td>2σ</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>高斯噪声</td>
+<td>4σ（加测）</td>
+<td>72/80（90%，82–95%；按工况 69–100%）</td>
+<td>−10 个百分点</td>
+<td>77/80</td>
+<td>79/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>高斯噪声</td>
+<td>8σ（加测）</td>
+<td>52/80（65%，54–74%；按工况 31–90%）</td>
+<td>−35 个百分点</td>
+<td>52/80</td>
+<td>80/80</td>
+<td>49/60</td>
+<td>2</td>
+</tr>
+<tr>
+<td>单点缺失</td>
+<td>10%</td>
+<td>75/80（94%，86–97%；按工况 84–100%）</td>
+<td>−6 个百分点</td>
+<td>79/80</td>
+<td>80/80</td>
+<td><strong>0/60</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>单点缺失</td>
+<td>30%</td>
+<td>51/80（64%，53–73%；按工况 40–88%）</td>
+<td>−36 个百分点</td>
+<td>61/80</td>
+<td>80/80</td>
+<td><strong>0/60</strong></td>
+<td>13</td>
+</tr>
+<tr>
+<td>整行缺失</td>
+<td>10%</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>整行缺失</td>
+<td>30%</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>抖动报警</td>
+<td>1 个位号，故障前 30 分钟起</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>60/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>抖动报警</td>
+<td>1 个位号，故障前 5 分钟起</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>30/60</td>
+<td>0</td>
+</tr>
+<tr>
+<td>抖动报警</td>
+<td>3 个位号，故障前 5 分钟起</td>
+<td>80/80（100%，95–100%）</td>
+<td>0</td>
+<td>80/80</td>
+<td>80/80</td>
+<td>30/60</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>基线 8/8 的 Wilson 区间是 68–100%：只有 8 个工况，基线本身的不确定性就很大，所以“和基线一样”只能说明在这 8 个工况上没有变差。</p>
+<p>按数据源和按工况拆开（首要根因第 1 名，命中次数/运行次数；完整表见 <code>结果.md</code>）：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>档位</th>
+<th>TEP（3 个工况）</th>
+<th>模拟装置（5 个工况）</th>
+<th>掉得多的工况</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>噪声 4σ（加测）</td>
+<td>22/30</td>
+<td>50/50</td>
+<td>T01 2/10</td>
+</tr>
+<tr>
+<td>噪声 8σ（加测）</td>
+<td>20/30</td>
+<td>32/50</td>
+<td>T01 0/10，S2 1/10，S3 1/10</td>
+</tr>
+<tr>
+<td>单点缺失 10%</td>
+<td>25/30</td>
+<td>50/50</td>
+<td>T01 7/10，T10 9/10，T11 9/10</td>
+</tr>
+<tr>
+<td>单点缺失 30%</td>
+<td>7/30</td>
+<td>44/50</td>
+<td>T11 0/10，T01 3/10，T10 4/10，S1 7/10</td>
+</tr>
+</tbody>
+</table></div>
+<p>抖动报警的去向：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>档位</th>
+<th>被识别为干扰报警</th>
+<th>进了报警事件</th>
+<th>成了首发报警</th>
+<th>进了根因前 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 个位号，故障前 30 分钟起</td>
+<td>80/80</td>
+<td>0/80</td>
+<td>0/80</td>
+<td>0/80</td>
+</tr>
+<tr>
+<td>1 个位号，故障前 5 分钟起</td>
+<td>30/80</td>
+<td>50/80</td>
+<td>50/80</td>
+<td>0/80</td>
+</tr>
+<tr>
+<td>3 个位号，故障前 5 分钟起</td>
+<td>30/80</td>
+<td>50/80</td>
+<td>50/80</td>
+<td>2/80</td>
+</tr>
+</tbody>
+</table></div>
+<p>“进了根因前 3”的 2 次都是随机选中了 XME-016，它在 T10、T11 的基线里本来就排第 3，不是抖动造成的。</p>
+<p><img src="%E5%9B%BE1_%E6%A0%B9%E5%9B%A0%E5%91%BD%E4%B8%AD.png" alt="首要根因命中率" /></p>
+<p><img src="%E5%9B%BE2_%E9%A2%84%E8%AD%A6%E5%92%8C%E5%AE%A1%E6%A0%B8.png" alt="首报前预警保留率和审核通过率" /></p>
+<h2>哪里掉得厉害，为什么</h2>
+<h3>1. 单点缺失：预警全部消失，TEP 根因大幅下降</h3>
+<p><strong>预警。</strong> 趋势预警（<code>tools/forecast.py</code> 的 <code>_fit</code>）对时间窗内的数据直接求均值、做最小二乘。窗口里只要有一个缺失值，斜率就是 NaN，这个位号就不出预警。各数据集的预警窗口如下：</p>
+<ul>
+<li>TEP：15 分钟，共 90 个点。缺 10% 时 90 个点都在的概率约 0.9^90 ≈ 8×10⁻⁵。</li>
+<li>模拟装置：10 分钟，共 120 个点。</li>
+</ul>
+<p>所以 10% 和 30% 的结果一样：预警全部消失。按这个算法，哪怕只缺 1%（0.99^90 ≈ 40%），也会丢掉一大半预警。</p>
+<p><strong>根因。</strong> 偏离起点判据（<code>tools/rootcause.py</code> 的 <code>deviation_onsets</code>）要求连续若干个点都超过 4 倍标准差：TEP 18 个点，模拟装置 6 个点。缺失值会把这段连续的点打断。</p>
+<ul>
+<li>TEP 缺 10% 时，任一位置 18 个点都在的概率是 0.9^18 ≈ 0.15；缺 30% 时是 0.7^18 ≈ 0.002。所以 30% 时 TEP 的偏离起点基本找不到：找到偏离起点的位号数中位数从 6.5 降到 3。T11 有 8 次一个偏离起点都没找到，系统就不给根因。</li>
+<li>模拟装置只要求 6 个点（0.7^6 ≈ 0.12），影响小得多（44/50）。</li>
+</ul>
+<p><strong>整行缺失为什么不受影响。</strong> 时间窗按时间取，连续计数按样本数算。整行缺失只是采样变稀，数据里没有缺失值，判据照常工作。</p>
+<p><strong>附带发现的两个问题：</strong></p>
+<ul>
+<li>偏离起点一个都找不到时，工具返回“报警位号都不在工艺拓扑中，无法定位”（13 次），提示和真实原因不符。</li>
+<li>有缺失值时，“最大偏离”算成了 nan，写进了根因说明（“最大偏离 nan 倍标准差”），审核没有拦下。</li>
+</ul>
+<h3>2. 抖动报警（故障前 5 分钟起）：顶替首发报警</h3>
+<p>干扰报警识别（<code>tools/alarm_stats.py</code> 的 <code>chronic_chattering</code>）只把这样的抖动算作干扰：它在“安静时段”里至少报过 3 次。安静时段指离其他报警前后都超过 20 分钟的时间。</p>
+<ul>
+<li><strong>故障前 30 分钟就开始抖：</strong> 在故障报警出现前有十几分钟安静时段，80/80 被识别并剔除。</li>
+<li><strong>故障前 5 分钟才开始抖：</strong>
+<ul>
+<li>T11、S1、S2、S3、S5 的第一条故障报警离抖动开始不到 20 分钟，抖动全部落在“非安静”时段，不算干扰。于是抖动并进了报警事件，成了首发报警，事件开始时间也提前到抖动开始的时刻。原来早于第一条真报警的预警，现在排在“首发报警”之后，不再算首报前预警。</li>
+<li>T01、T10、S4 的第一条故障报警离抖动开始超过 20 分钟，抖动被识别出来，预警保留。</li>
+</ul>
+</li>
+</ul>
+<p>根因不受影响，因为排序靠的是过程数据的偏离起点，而抖动位号的过程数据正常，进不了候选。如果抖动位号的过程值同时也在偏离（例如真有一个无关的小扰动），结果可能不同，这次没有测。</p>
+<h3>3. 噪声：2σ 以内无影响，4σ 起个别工况失效</h3>
+<p>偏离判据的门限是 4 倍标准差，标准差取自分析前的基线段，加噪声后基线段的标准差跟着变大。真值位号的偏离被噪声“稀释”到 4 倍以下时，就找不到它的偏离起点，偏离更大的下游位号成了最早偏离的那个。</p>
+<ul>
+<li>T01 的真值位号 XME-068 在基线里偏离 12.9 倍标准差。加 4σ 噪声后，总标准差约变为原来的 √17 ≈ 4.1 倍，12.9 / 4.1 ≈ 3.1 &lt; 4，于是排第一的换成了 XME-020（基线偏离 27.9 倍）。</li>
+<li>8σ 时，S3 的 FT-102（30.7 倍）也被 TT-101（40.4 倍）顶掉，S2 同理。</li>
+</ul>
+<p>要求的 0.5σ、1σ、2σ 三档离这个界限都还远。</p>
+<h2>局限</h2>
+<ul>
+<li><strong>工况少。</strong> 只有 8 个工况（3 个 TEP、5 个模拟装置），每个工况跑 10 次。按次数算的 Wilson 区间偏窄，按工况重抽样的区间更可信。这 8 个工况都是开发和演示用过的，不是留出集：TEP 的分析参数在试验 1、10、11 上调过，S1–S5 是开发时用的模拟场景。所以基线 8/8 偏乐观，本测试只回答“在系统本来能做对的工况上，加扰动后还能不能做对”。</li>
+<li><strong>噪声和丢点只加在过程数据上，报警记录不重新生成。</strong> 真实仪表的噪声也会让 DCS 报警抖动，这种叠加效应没有测。</li>
+<li><strong>抖动报警只改报警记录，抖动位号的过程数据不动。</strong></li>
+<li><strong>只测规则模式。</strong> 大模型模式在规则结果上核对、组织语言，根因候选来自同一套工具，预计受同样的影响，但没有实测。</li>
+</ul>
+<h2>补齐路径（这次只测，不改代码、不调参）</h2>
+<ol>
+<li><strong>缺失值处理（最要紧）。</strong> 读入过程数据后，对短缺口（例如不超过 3 个采样周期）做前向填充或线性插值；<code>_fit</code> 和偏离判据改成跳过缺失值。改完在本测试和 Manca 291 个工况上重跑，确认没有副作用。</li>
+<li><strong>两个小问题：</strong>
+<ul>
+<li>找不到偏离起点时，返回准确的提示。</li>
+<li><code>max_abs_z</code> 改用 <code>nanmax</code>；审核加一条：说明里不许出现 nan。</li>
+</ul>
+</li>
+<li><strong>新出现的抖动报警。</strong> 有两个思路，都要在 Manca 291 个工况上重评，因为它们会影响首发报警的判断：
+<ul>
+<li>报警在抖、对应的过程值却没有偏离的，直接判为干扰，不再要求它在安静时段出现过；</li>
+<li>选首发报警时，跳过正在抖动的报警。</li>
+</ul>
+</li>
+<li><strong>大噪声。</strong> 2σ 以内不用改。仪表很老、噪声更大的装置，可以先对信号做滑动平均，再判偏离起点；代价是检测变慢，要实测。</li>
+<li><strong>扩大工况。</strong> 在 Manca 291 个未调参工况上跑同样的扰动。规则模式单次中位数 0.65 秒：291 个工况 × 12 档 × 5 个种子 ≈ 17,000 次，6 个进程约 1 小时。</li>
+</ol>
+<h2>测什么、怎么测</h2>
+<p><strong>工况</strong>（8 个，都是演示和对比评测里用的）：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>工况</th>
+<th>数据</th>
+<th>故障</th>
+<th>真值（可接受的根因位号）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MANCA-T11-XMV3（主案例）</td>
+<td>Manca TEP 报警数据，试验 11</td>
+<td>A 进料阀全关</td>
+<td>XMV-003、XME-001</td>
+</tr>
+<tr>
+<td>MANCA-T01-IDV1</td>
+<td>试验 1</td>
+<td>A/C 进料比阶跃</td>
+<td>XME-068、XME-070、XME-004、XMV-004</td>
+</tr>
+<tr>
+<td>MANCA-T10-IDV6</td>
+<td>试验 10</td>
+<td>A 进料中断</td>
+<td>XME-001、XMV-003</td>
+</tr>
+<tr>
+<td>S1–S5</td>
+<td>模拟精馏装置</td>
+<td>冷却水中断、进料泵性能下降、蒸汽阀卡开、上游来料中断、液位变送器漂移</td>
+<td>FT-103、FT-101、FT-102、LT-101、LT-102</td>
+</tr>
+</tbody>
+</table></div>
+<p>真值取各工况 <code>meta.json</code> 的 <code>root_tags</code>，和三条线对比、演示用的是同一套。</p>
+<p><strong>扰动</strong>：每档对每个工况做 10 个随机种子（要求至少 5 个），每个种子是一份独立的扰动数据。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>档位</th>
+<th>怎么加</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高斯噪声</td>
+<td>0.5σ、1σ、2σ；另加测 4σ、8σ</td>
+<td>每个位号加独立高斯噪声，标准差 = 该位号故障前正常段的标准差 × 倍数。正常段 = 记录开头到故障开始（TEP 2 小时，模拟装置 2 小时）。不变的位号（如正常时不动的阀位）不加</td>
+</tr>
+<tr>
+<td>随机丢点（单点缺失）</td>
+<td>10%、30%</td>
+<td>每个位号的每个采样点各自以这个概率变成缺失值（NaN），时间轴不变。相当于导出的宽表里有空格</td>
+</tr>
+<tr>
+<td>随机丢点（整行缺失）</td>
+<td>10%、30%</td>
+<td>每个采样时刻以这个概率整行没有数据（历史库没存下这个时刻），首末两行保留</td>
+</tr>
+<tr>
+<td>抖动报警</td>
+<td>1 个位号、故障前 30 分钟起；1 个位号、故障前 5 分钟起；3 个位号、故障前 5 分钟起</td>
+<td>选和故障无关的位号：在工艺影响图里、有 H 或 L 报警限、不是真值位号、不在真值位号的下游、原始记录里从没报过警。从起点到分析时刻，每隔 10–30 秒报一次警（ALM），2–8 秒后复位（RTN）。随种子随机选位号</td>
+</tr>
+</tbody>
+</table></div>
+<p>几点约定：</p>
+<ul>
+<li><strong>噪声和丢点只加在过程数据上</strong>，报警记录不动：扰动代表分析工具读到的历史数据有问题，DCS 的报警是按干净信号报的。报警侧的干扰单独用抖动报警测。</li>
+<li><strong>抖动报警只改报警记录</strong>，抖动位号的过程数据不动，相当于报警限设在了正常波动范围里或接点松动，而工艺本身没变。所以它考验的是报警事件分组、首发报警和干扰报警识别，不会凭空造出一个工艺偏离。</li>
+<li><strong>分析时刻固定</strong>：每个工况在没有扰动时按评测框架的规则定一个分析时刻（故障后第一个报警事件开始后 15 分钟，模拟装置 10 分钟），所有扰动版本都在同一时刻分析。这样只有数据变了，问题没变。</li>
+<li><strong>只跑规则模式</strong>，不调大模型，所有参数（<code>config.py</code> 和各数据集的 <code>analysis.json</code>）不动。位号表（含报警限、<code>normal_sd</code>）也不动。</li>
+</ul>
+<p><strong>指标</strong>（每档和不加扰动的基线比）：</p>
+<ul>
+<li>首要根因第 1 名命中：系统排第一的位号在真值集合里。</li>
+<li>前 3 名命中：前三名里有真值位号。</li>
+<li>审核通过：审核智能体没有挑出问题。</li>
+<li>首报前预警保留：基线就在第一条报警之前发出过预警的工况（6 个：T01、T10、T11、S2、S4、S5），加扰动后还有没有首报前预警。S1、S3 基线本来就没有首报前预警，不计入。</li>
+<li>95% 区间：表里第一个是 Wilson 区间，把每次运行当独立样本；同一工况的 10 次运行并不独立，所以另给“按工况重抽样”的区间（先抽工况、再抽运行，2000 次），这个更诚实，也更宽。基线每个工况只跑一次（规则模式是确定性的），8/8 的 Wilson 区间是 68–100%。</li>
+</ul>
+<p><strong>数据隔离</strong>：原始工况只读（<code>data/generated/</code>）；扰动数据写到 <code>ALARM_DATA_DIR</code>，结果行写到 <code>ALARM_RUNS_DIR/perturb/&lt;名字&gt;/rows.jsonl</code>。这两个变量指向共享的 <code>data/generated</code> 或 <code>runs</code> 时，命令直接拒绝运行。</p>
+<h2>复现</h2>
+<pre><code class="language-powershell">$env:ALARM_DATA_DIR = &quot;$env:TEMP\alarm_perturb\data&quot;
+$env:ALARM_RUNS_DIR = &quot;$env:TEMP\alarm_perturb\runs&quot;
+alarmagent perturb-eval
+</code></pre>
+<ul>
+<li>默认 8 个工况、12 档、每档 10 个种子，加 8 次基线，共 968 次分析。本机 <code>--workers 6</code> 时，生成扰动数据约 40 秒，分析约 2.5 分钟。结果写到本目录。</li>
+<li>结果行可以续跑：中断后再运行同一命令，跑过的不再跑；加 <code>--fresh</code> 全部重来。</li>
+<li>只跑一部分：<code>--cases S1,S5 --levels noise-1,drop-30 --seeds 5</code>。</li>
+<li>扰动由（基础种子 2026、工况、档位、种子号）唯一确定，重跑得到同样的数据和结果。</li>
+</ul>
+<h2>文件</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>结果.md</code></td>
+<td>程序生成的全部表：总表、按数据源、按工况、其他观测、抖动报警去向</td>
+</tr>
+<tr>
+<td><code>summary.json</code></td>
+<td>同上，机器可读；含两种区间</td>
+</tr>
+<tr>
+<td><code>rows.csv</code></td>
+<td>每次分析一行：工况、档位、种子、命中、排名、审核、预警、首发报警、抖动位号去向</td>
+</tr>
+<tr>
+<td><code>图1_根因命中.png</code></td>
+<td>按扰动类型分 4 张小图：第 1 名和前 3 名命中率</td>
+</tr>
+<tr>
+<td><code>图2_预警和审核.png</code></td>
+<td>同样分 4 张小图：首报前预警保留率和审核通过率</td>
+</tr>
+</tbody>
+</table></div>
+<p>代码：<code>src/alarmagent/perturb.py</code>；测试：<code>tests/test_perturb.py</code>。</p>
+</main></body></html>

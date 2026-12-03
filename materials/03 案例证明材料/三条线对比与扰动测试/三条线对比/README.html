@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>README · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../../index.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="README.md">原文 md</a></nav><main><h1>三条线对比、引用准确率和预警误报（待办 4，2026-11-28）</h1>
+<h2>结论</h2>
+<ul>
+<li>8 个工况（模拟精馏装置 S1–S5，Manca TEP 报警数据 T01、T10、T11）上，<strong>本系统首要根因命中 8/8、审核通过 8/8</strong>；<strong>纯大模型</strong>（只看报警记录、位号表和工艺关系，不用我们的工具）首要根因命中 5/8，前三命中 7/8；<strong>纯规则</strong>也是 8/8。</li>
+<li>纯大模型在模拟装置上错的 3 个工况，都是被一只抖动的分析仪 AI-101 带偏：送给它的最后 80 条报警里有 70–78 条是 AI-101（5 个模拟工况都在 70 条以上）。本系统先用报警绩效工具识别抖动报警、再按偏离起点排序，没有被带偏。</li>
+<li>本系统单个事件全流程 21.9–59.5 秒（本地 RTX 5090，Gemma 4 31B Q4_K_M），主案例 T11 为 59.5 秒；同一命令重复跑一轮，命中和审核结论完全相同，耗时差在 3.3 秒以内。</li>
+<li>从本系统和纯规则的结果里按工况分层抽 30 条处置建议，<strong>预标注引用章节支持建议 30/30（待队长复核）</strong>。其中 2 条引用支持、但对本次事件针对性弱（都是纯规则线）。</li>
+<li>预警后没有发生报警（误报）：模拟装置 13 次 → 4 次（11/24 已改，这次复现确认）；Manca 3 个工况 61 次 → 6 次（这次新加偏离判据），首报前预警仍 3/3，各工况首报前最大提前量不变。</li>
+</ul>
+<h2>怎么复现</h2>
+<p>运行环境：代码提交 <code>6dd4b93</code>（<code>feat/three-lines</code>）；模型服务 llama.cpp b11429（commit d81235049）+ Gemma 4 31B Q4_K_M，上下文 32768，单卡 RTX 5090，端口 8020；数据目录为本机 <code>data/generated</code>（S1–S5 由 <code>alarmagent simulate</code> 生成，MANCA-* 由 <code>alarmagent manca-import --check-tests 1</code> 生成）。</p>
+<pre><code class="language-powershell">$env:API_BASE = &quot;http://127.0.0.1:8020/v1&quot;; $env:MODEL_NAME = &quot;gemma-4-31b&quot;; $env:MODEL_PROVIDER = &quot;OpenAI&quot;
+alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3
+</code></pre>
+<ul>
+<li>输出 <code>runs/compare_&lt;时间&gt;.json</code>，记录命令、开跑时的 git 提交、模型地址；每行有命中、审核、耗时和运行目录。</li>
+<li>本目录的 <code>compare_20261128-005052.json</code> 是正式结果，对应的 16 个运行目录（纯规则、本系统各 8 个，含 <code>report.md</code>、<code>result.json</code>、<code>trace.jsonl</code>）和纯大模型的 8 份提示词与原始回答，复制在本目录的 <code>运行目录/</code> 下（JSON 里的 <code>run_dir</code> 是本机原路径）。</li>
+<li><code>compare_20261128-004336_重复.json</code> 是同一命令早 7 分钟的一轮，作重复性对照。那一轮跑的是提交 <code>f695639</code> 的代码（还没有偏离判据，不影响根因和处置）；文件里记的 <code>70d6d9f</code> 是运行中途提交后取到的，已在 <code>6dd4b93</code> 改为开跑前记录。它的运行目录只在本机 <code>runs/</code>。</li>
+</ul>
+<h2>三条线逐工况结果（正式结果 compare_20261128-005052.json）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>工况</th>
+<th>真值</th>
+<th>纯规则：首要根因 / 审核 / 秒</th>
+<th>纯大模型：前三 / 秒</th>
+<th>本系统：首要根因 / 审核 / 处置条数 / 秒</th>
+<th>本系统运行目录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>FT-103</td>
+<td>FT-103 ✓ / 通过 / 0.2</td>
+<td>FT-103 ✓、AI-101、TT-104 / 9.6</td>
+<td>FT-103 ✓ / 通过 / 3 / 37.3</td>
+<td><code>20261128-005105_S1_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>S2</td>
+<td>FT-101</td>
+<td>FT-101 ✓ / 通过 / 0.2</td>
+<td>AI-101 ✗、FT-101、LT-101 / 7.1</td>
+<td>FT-101 ✓ / 通过 / 3 / 30.2</td>
+<td><code>20261128-005147_S2_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>S3</td>
+<td>FT-102</td>
+<td>FT-102 ✓ / 通过 / 0.2</td>
+<td>AI-101 ✗、FT-102、TT-101 / 6.7</td>
+<td>FT-102 ✓ / 通过 / 4 / 28.9</td>
+<td><code>20261128-005224_S3_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>S4</td>
+<td>LT-101</td>
+<td>LT-101 ✓ / 通过 / 0.2</td>
+<td>LT-101 ✓、AI-101、FT-101 / 7.2</td>
+<td>LT-101 ✓ / 通过 / 4 / 34.7</td>
+<td><code>20261128-005300_S4_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>S5</td>
+<td>LT-102（仪表故障）</td>
+<td>LT-102 ✓ / 通过 / 0.2</td>
+<td>AI-101 ✗、FT-101、LT-101（前三未命中）/ 8.0</td>
+<td>LT-102 ✓ / 通过 / 2 / 21.9</td>
+<td><code>20261128-005343_S5_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>T01（IDV1）</td>
+<td>XME-068 等 4 个</td>
+<td>XME-068 ✓ / 通过 / 0.6</td>
+<td>XME-070 ✓、XME-025、XMV-004 / 8.7</td>
+<td>XME-068 ✓ / 通过 / 4 / 46.0</td>
+<td><code>20261128-005414_MANCA-T01-IDV1_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>T10（IDV6）</td>
+<td>XME-001、XMV-003</td>
+<td>XME-001 ✓ / 通过 / 0.6</td>
+<td>XMV-003 ✓、XMV-003、XME-001 / 8.1</td>
+<td>XME-001 ✓ / 通过 / 4 / 43.1</td>
+<td><code>20261128-005509_MANCA-T10-IDV6_jiuwen-llm</code></td>
+</tr>
+<tr>
+<td>T11（XMV3，主案例）</td>
+<td>XMV-003、XME-001</td>
+<td>XMV-003 ✓ / 通过 / 1.2</td>
+<td>XMV-003 ✓、XME-001、XME-001 / 8.3</td>
+<td>XMV-003 ✓ / 通过 / 4 / 59.5</td>
+<td><code>20261128-005602_MANCA-T11-XMV3_jiuwen-llm</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>纯规则各工况的运行目录名以 <code>_rules</code> 结尾（如 <code>20261128-005052_S1_rules</code>）；纯大模型的提示词和回答在 <code>运行目录/compare_20261128-005052/llm_only_&lt;工况&gt;.json</code>。</p>
+<h3>汇总</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>线</th>
+<th>模拟装置（5）首位 / 前三</th>
+<th>Manca（3）首位 / 前三</th>
+<th>审核通过</th>
+<th>耗时合计（秒）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纯规则</td>
+<td>5 / 5</td>
+<td>3 / 3</td>
+<td>8/8</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>纯大模型</td>
+<td>2 / 4</td>
+<td>3 / 3</td>
+<td>无审核环节</td>
+<td>63.7</td>
+</tr>
+<tr>
+<td>本系统</td>
+<td>5 / 5</td>
+<td>3 / 3</td>
+<td>8/8</td>
+<td>301.6</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>重复一轮（<code>compare_20261128-004336_重复.json</code>）：三条线 24 行的预测位号和审核结论与正式结果完全相同；本系统各工况耗时差 0.1–3.3 秒（如 T11 59.8 秒、T01 42.7 秒）。</li>
+<li>纯规则和本系统根因一样，差别在于本系统的根因理由、预警简报和处置建议是模型按证据写的；纯规则是模板文字。纯大模型的输入是分析时刻前 3 小时内最多 80 条报警，这个截断本身也是基线设计的一部分。</li>
+</ul>
+<h2>引用准确率（预标注，待队长复核）</h2>
+<ul>
+<li>文件：<code>引用标注.csv</code>（UTF-8 带 BOM，Excel 可直接打开），列：编号、工况、线、运行目录、级别、建议原文、确认级别、引用章节、章节原文摘录、预标注、理由、队长复核（留空）。</li>
+<li>抽样：<code>python scripts/sample_citations.py runs/compare_20261128-005052.json &lt;输出.csv&gt;</code>，固定随机种子 20261128（脚本按 JSON 里的 <code>run_dir</code> 读各运行目录的 <code>result.json</code>，所以要在产生结果的机器上跑）。按工况配额（S1–S3、T01、T10、T11 各 4 条，S4、S5 各 3 条），先抽本系统的建议（模型写的，引用可能出错），不够再用纯规则补。结果是本系统 27 条、纯规则 3 条（S1、S2、S5 各 1 条）。</li>
+<li>标注口径：只判断“引用的手册章节是否支持这条建议”。支持 = 章节里有同样的做法，条件不冲突；部分 = 只有一部分有依据，或丢了章节里的前提条件；不支持 = 章节里没有，或与章节矛盾。每条的“章节原文摘录”都经脚本校验，是引用章节原文中一字不差的片段。</li>
+<li>结果：<strong>支持 30，部分 0，不支持 0，准确率 30/30</strong>。</li>
+<li>在“理由”里另记了不影响引用判断、但值得复核的地方：
+<ul>
+<li>针对性弱 2 条（#4、#8，都是纯规则线）：引用支持，但做法针对的是事件里的次生报警，不是根因；</li>
+<li>确认级别偏保守 2 条（#6、#15 写了“班长批准”，手册没有要求）；</li>
+<li>名称不准 1 条（#22 把 A 进料阀 XMV-003 叫成“组成控制阀”）；</li>
+<li>前提由根因结论满足 2 条（#16 仪表故障、#23 上游断料），已核对运行结果里的根因结论。</li>
+</ul>
+</li>
+<li>为什么这么高：审核智能体会拦下引用不存在的章节、数字不在引用章节或证据里的建议；模型又是读了章节原文（<code>get_procedure</code>）后改写的。所以 30/30 说明“写出来的建议都有出处”，不说明建议覆盖得全，也不说明手册本身正确。TEP 手册由本团队编写，预标注者也参与了手册编写，需要独立复核。</li>
+</ul>
+<h2>预警后没有发生报警（误报）</h2>
+<p>命令（每次输出 <code>runs/warnings_&lt;时间&gt;.json</code>，本目录各存一份）：</p>
+<pre><code class="language-powershell">python scripts/eval_warnings.py --min-deviation-sd 0 --before-1124 S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3   # 预警回放_1124改进前.json
+python scripts/eval_warnings.py --min-deviation-sd 0 S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3                  # 预警回放_1128改进前.json
+python scripts/eval_warnings.py S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3                                        # 预警回放_现在.json
+</code></pre>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>模拟装置：未报警 / 兑现 / 首报前预警</th>
+<th>Manca：未报警 / 兑现 / 首报前预警</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11/24 改进前</td>
+<td>13 / 16 / 3 of 5</td>
+<td>61 / 9 / 3 of 3</td>
+</tr>
+<tr>
+<td>11/24 改进后（减速判别、不重复预警升级）</td>
+<td>4 / 13 / 3 of 5</td>
+<td>61 / 9 / 3 of 3</td>
+</tr>
+<tr>
+<td>11/28 改进后（加偏离判据）</td>
+<td>4 / 13 / 3 of 5</td>
+<td>6 / 8 / 3 of 3</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>统计口径和预警智能体一样：回放分析事件开始前 40 分钟（Manca 45 分钟）到分析时刻，每分钟预测一次，每个位号每个限值只记第一次预警；预警后在 2 × 预计时间 + 5 分钟内真的报警算兑现，否则算未报警。</li>
+<li>模拟装置剩下的 4 次（S1 LT-103、S2 PDT-101 和 LT-102、S4 PDT-101）都朝报警方向走了 75%–85%，然后稳住，没有越限。偏离判据对模拟装置不起作用，因为它的位号表没有 <code>normal_sd</code>。</li>
+<li>Manca 的 61 次里绝大多数是在线分析组分（XMEAS 23–41、50–73），不少发生在故障开始之前（例如 T11 的 18:35–19:09，故障在 19:15）。这些信号经过滤波，正常波动里也有很陡的斜率，直线外推就“预计越限”。新判据要求当前值已经朝报警方向偏离正常值 3 倍 <code>normal_sd</code> 才预警。</li>
+<li>代价：T10 少了一条 XME-038 预警（原来提前 31.2 分钟）；T01 的 XME-025、XME-031 两条预警提前量从 17.8、12.0 分钟缩短到 14.8、6.0 分钟。各工况首报前最大提前量不变：T01 36.8、T10 39.0、T11 3.0 分钟。</li>
+<li>判据是在这 3 个工况上看出来的。参数取常规的 3σ，取 3 和 4 结果相同，没有细调；但仍不算独立评测，要在没参与调参的 Manca 试验上复核。</li>
+</ul>
+<h2>局限</h2>
+<ul>
+<li>只有 8 个工况；Manca 3 个工况的分析参数是看着它们调的，命中率只说明演示能跑通，不是评测成绩。</li>
+<li>耗时是本地 RTX 5090 + 4 位量化 31B 模型的数，换昇腾 910B 后要重测（见 <code>deliverables/llm/910B复跑清单.md</code>）。</li>
+<li>引用准确率是预标注，等队长复核后才能对外引用。</li>
+</ul>
+</main></body></html>

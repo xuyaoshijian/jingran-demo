@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>report · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../../../../index.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="report.md">原文 md</a></nav><main><h1>报警分析报告：S2</h1>
+<p>分析时刻 2026-11-20 10:16:40；模式 大模型 + 工具。本报告只提供建议，任何操作须按标注的确认级别由当班人员执行。</p>
+<h2>1 现在发生了什么</h2>
+<p>当前进料泵出口流量低、预热器出口温度高及进料泵电机电流低报警相继触发 [T1]。本次事件未形成报警洪水 [T1]。塔顶产品水含量 (AI-101) 的频繁抖动报警以及塔顶压力 (PT-103) 的持续报警可暂不理会 [T2]。预计未来几分钟内，塔底温度 (TT-103) 将触发高报，随后塔底液位 (LT-102) 可能触发低报 [T3, T4]。</p>
+<ul>
+<li>事件 E1：2026-11-20 10:06:40 至 2026-11-20 10:16:30，有效报警 10 条，剔除干扰报警 11 条，10 分钟峰值 10 条。</li>
+<li>报警顺序：FT-101 L → TT-101 H → II-101 L</li>
+</ul>
+<p>接下来可能出现的报警：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>位号</th>
+<th>说明</th>
+<th>报警</th>
+<th style="text-align:right">当前值</th>
+<th style="text-align:right">限值</th>
+<th style="text-align:right">预计分钟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TT-103</td>
+<td>塔底温度</td>
+<td>H</td>
+<td style="text-align:right">171.481</td>
+<td style="text-align:right">172.0</td>
+<td style="text-align:right">0.9</td>
+</tr>
+<tr>
+<td>LT-102</td>
+<td>塔底液位</td>
+<td>L</td>
+<td style="text-align:right">40.362</td>
+<td style="text-align:right">30.0</td>
+<td style="text-align:right">13.4</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2 根因判断</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th style="text-align:right">排名</th>
+<th>位号</th>
+<th>设备</th>
+<th>判断</th>
+<th>置信度</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td>FT-101</td>
+<td>P-101 进料泵</td>
+<td>工艺/设备异常</td>
+<td>高</td>
+<td>T5 T6 T7</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td>II-101</td>
+<td>P-101 进料泵</td>
+<td>工艺/设备异常</td>
+<td>低</td>
+<td>T5 T8</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td>TT-101</td>
+<td>E-101 进料预热器</td>
+<td>工艺/设备异常</td>
+<td>低</td>
+<td>T5 T9</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>FT-101</strong>：FT-101 在 10:01:50 最先偏离下降 [T5]，随后导致下游 II-101 电流下降 (10:03:00)、TT-101 温度上升 (10:03:25)、PDT-101 压差下降 (10:05:30) 及 LT-102 液位下降 (10:08:50) [T5, T6]。该顺序完全符合工艺影响路径 [T7]。</li>
+<li><strong>II-101</strong>：虽然 II-101 电流在 10:03:00 下降 [T5]，但其偏离时间晚于 FT-101 [T5]，且 II-101 在工艺上是 FT-101 的下游 [T8]，不能解释 FT-101 的先验下降。</li>
+<li><strong>TT-101</strong>：TT-101 在 10:03:25 上升 [T5]，仅能解释下游 TT-103 的变化，无法解释上游 FT-101 和 II-101 的下降 [T5, T9]。</li>
+<li>待确认：未核对 FT-101 的上游位号 LT-101，无法确定流量下降是泵本身故障还是因液位过低导致汽蚀。</li>
+</ul>
+<h2>3 处置建议</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>级别</th>
+<th>建议</th>
+<th>依据</th>
+<th>确认级别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立即</td>
+<td>相应降低预热器蒸汽量，防止进料超温</td>
+<td>§2.2</td>
+<td>操作员确认</td>
+</tr>
+<tr>
+<td>短期</td>
+<td>切换至备用泵 P-101B</td>
+<td>§2.2</td>
+<td>操作员确认</td>
+</tr>
+<tr>
+<td>跟踪</td>
+<td>清理入口过滤器或安排机修检查叶轮</td>
+<td>§2.2</td>
+<td>班长批准</td>
+</tr>
+</tbody>
+</table></div>
+<p>此时不要做：</p>
+<ul>
+<li>在未确认进料量恢复前，不要仅通过调整温控回路来降低温度，应优先处理进料量问题 (§2.2, §2.4)</li>
+</ul>
+<p>需要现场确认：</p>
+<ul>
+<li>检查 P-101 运行声音、出口压力是否异常</li>
+<li>确认备用泵 P-101B 是否完好备用</li>
+<li>核对流量计 FT-101 与泵出口压力是否一致，排除仪表故障</li>
+</ul>
+<h2>4 审核</h2>
+<p>通过：检查了 14 个数字、10 处引用、3 条建议。</p>
+<h2>5 证据清单</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>环节</th>
+<th>工具</th>
+<th>参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1</td>
+<td>warning</td>
+<td>list_episodes</td>
+<td>end=2026-11-20 10:16:40</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>warning</td>
+<td>get_alarm_kpis</td>
+<td>start=2026-11-20 08:06:40, end=2026-11-20 10:16:40</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>warning</td>
+<td>replay_early_warning</td>
+<td>episode_start=2026-11-20 10:06:40, lookback_min=40, until=2026-11-20 10:16:40</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>warning</td>
+<td>forecast_limits</td>
+<td>at=2026-11-20 10:16:40, window_min=10, horizon_min=20</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>root_cause</td>
+<td>rank_root_causes</td>
+<td>episode_id=E1, k=3, at=2026-11-20 10:16:40</td>
+</tr>
+<tr>
+<td>T6</td>
+<td>root_cause</td>
+<td>get_trend</td>
+<td>tags=['FT-101', 'II-101', 'TT-101', 'PDT-101', 'TT-103', 'LT-102'], start=None, end=None, points=None</td>
+</tr>
+<tr>
+<td>T7</td>
+<td>root_cause</td>
+<td>get_tag_info</td>
+<td>tag=FT-101</td>
+</tr>
+<tr>
+<td>T8</td>
+<td>root_cause</td>
+<td>get_tag_info</td>
+<td>tag=II-101</td>
+</tr>
+<tr>
+<td>T9</td>
+<td>root_cause</td>
+<td>get_tag_info</td>
+<td>tag=TT-101</td>
+</tr>
+<tr>
+<td>T10</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=FT-101 P-101 进料泵 工艺/设备异常, k=2</td>
+</tr>
+<tr>
+<td>T11</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=FT-101 进料泵出口流量 L, k=2</td>
+</tr>
+<tr>
+<td>T12</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=TT-101 预热器出口温度, k=2</td>
+</tr>
+<tr>
+<td>T13</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=II-101 进料泵电机电流, k=2</td>
+</tr>
+<tr>
+<td>T14</td>
+<td>disposal</td>
+<td>get_procedure</td>
+<td>section=§1.3</td>
+</tr>
+<tr>
+<td>T15</td>
+<td>disposal</td>
+<td>get_procedure</td>
+<td>section=§2.2</td>
+</tr>
+<tr>
+<td>T16</td>
+<td>disposal</td>
+<td>get_procedure</td>
+<td>section=§2.3</td>
+</tr>
+<tr>
+<td>T17</td>
+<td>disposal</td>
+<td>get_procedure</td>
+<td>section=§2.4</td>
+</tr>
+</tbody>
+</table></div>
+</main></body></html>

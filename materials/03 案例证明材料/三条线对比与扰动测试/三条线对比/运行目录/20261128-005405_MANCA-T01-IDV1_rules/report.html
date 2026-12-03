@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>report · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../../../../index.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="report.md">原文 md</a></nav><main><h1>报警分析报告：MANCA-T01-IDV1</h1>
+<p>分析时刻 2026-11-21 01:47:20；模式 规则（无大模型）。本报告只提供建议，任何操作须按标注的确认级别由当班人员执行。</p>
+<h2>1 现在发生了什么</h2>
+<p>01:32:20 起发生报警事件 E1，共 2 条有效报警，首发报警为 XME-031 放空气 C 组分（XMEAS 31） H（15.2062，限值 15.2）[T1]。趋势预警最早在 01:21:20 提示 XME-025 将越 H 限（实际报警 01:36:10）；提前量最大的是 XME-029 L，提前 38.0 分钟 [T3]。</p>
+<ul>
+<li>事件 E1：2026-11-21 01:32:20 至 2026-11-21 01:36:10，有效报警 2 条，剔除干扰报警 0 条，10 分钟峰值 2 条。</li>
+<li>报警顺序：XME-031 H → XME-025 H</li>
+</ul>
+<h2>2 根因判断</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th style="text-align:right">排名</th>
+<th>位号</th>
+<th>设备</th>
+<th>判断</th>
+<th>置信度</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td>XME-068</td>
+<td>在线分析（A 和 C 进料）</td>
+<td>工艺/设备异常</td>
+<td>中</td>
+<td>T5</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td>XMV-006</td>
+<td>放空系统</td>
+<td>工艺/设备异常</td>
+<td>低</td>
+<td>T5</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td>XME-016</td>
+<td>汽提塔</td>
+<td>工艺/设备异常</td>
+<td>低</td>
+<td>T5</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>XME-068</strong>：XME-068 于 01:07:20 最先下降偏离（最大偏离 12.9 倍标准差），能解释 10/25 个异常位号，影响路径如 XME-068 → XME-023 → XME-007 → XME-013 → XME-005。 但 XME-021 比它更早偏离。</li>
+<li><strong>XMV-006</strong>：XMV-006 于 01:14:10 最先上升偏离（最大偏离 19.2 倍标准差），能解释 10/25 个异常位号，影响路径如 XMV-006 → XME-010 → XME-013 → XME-005。 但 XME-020、XME-021 比它更早偏离。</li>
+<li><strong>XME-016</strong>：XME-016 于 01:15:20 最先上升偏离（最大偏离 9.7 倍标准差），能解释 9/25 个异常位号，影响路径如 XME-016 → XME-005。 但 XME-020、XME-021 比它更早偏离。</li>
+</ul>
+<h2>3 处置建议</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>级别</th>
+<th>建议</th>
+<th>依据</th>
+<th>确认级别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>立即</td>
+<td>确认 XME-068、XME-070（或 XME-069）读数变化并联系上游确认物流 4 组成；监视 XMV-003 和放空阀 XMV-006 是否接近上限（99%）；调节余量充足时让组成和压力回路继续调节，不要手动干预组成控制（须操作员确认）。</td>
+<td>§2.6</td>
+<td>操作员确认</td>
+</tr>
+<tr>
+<td>短期</td>
+<td>XMV-003 或 XMV-006 接近上限时报告班长，由班长批准降低生产负荷；上游组成恢复后按 §1.2 处理恢复阶段的报警。</td>
+<td>§2.6</td>
+<td>班长批准</td>
+</tr>
+<tr>
+<td>立即</td>
+<td>按 §1.2 先找首发报警和最早偏离的位号，对照进料流量 XME-001 至 XME-004 和 A和C 进料组成 XME-068 至 XME-070 查根因；不要只凭单个分析值手动调整进料（须操作员确认）。</td>
+<td>§3.6</td>
+<td>操作员确认</td>
+</tr>
+<tr>
+<td>短期</td>
+<td>根因消除后，组分恢复需要时间（分析滞后加工艺响应），恢复阶段新出现的组分报警按 §1.2 处理，不当作新故障。</td>
+<td>§3.6</td>
+<td>无</td>
+</tr>
+<tr>
+<td>立即</td>
+<td>先区分原因：XMV-006 关小且反应器压力 XME-007 偏低，属压力回路正常动作，按 §2.1、§2.2 查上游根因；XMV-006 接近 0 而反应器压力上升，按阀门故障处理，通知仪表现场检查（须操作员确认）；XMV-006 接近上限时按 §3.1 报告班长，由班长批准降低生产负荷。</td>
+<td>§4.2</td>
+<td>班长批准</td>
+</tr>
+<tr>
+<td>短期</td>
+<td>记录放空阀到上限的时间；放空量增加会带走更多原料，事后评估物料损失【待核实】。</td>
+<td>§4.2</td>
+<td>操作员确认</td>
+</tr>
+</tbody>
+</table></div>
+<p>需要现场确认：</p>
+<ul>
+<li>①比较 XME-068 至 XME-073 与正常值，判断是 A/C 比偏移还是 B 升高；②对照 XME-023、XME-025 判断扰动是否已传到反应器进料；③核实分析仪状态和采样滞后（§1.4）；④A 进料 XME-001 升高时，确认是组成控制在补 A，而不是 A 进料阀或流量计故障。（§2.6）</li>
+<li>物流 4 组成变化的原因和持续时间。（§2.6）</li>
+<li>①看偏离方向：A 偏低、C 偏高时，A 进料流量 XME-001 低按 §2.1、§2.2，XME-068 低、XME-070 高按 §2.6；B 组分（XME-024、XME-030）偏高多为物流 4 带入惰性组分（§2.6）；②核对分析仪采样滞后（§1.4），组分变化晚于流量变化属正常；③组分读数略低于 0 或高于 100 可能由测量噪声造成，不单独作为仪表故障的依据。（§3.6）</li>
+<li>分析仪运行状态与最近校验时间。（§3.6）</li>
+<li>①对照 XMV-006、XME-010 与 XME-007 的变化方向，判断是回路动作还是阀门故障；②看放空气组成 XME-029 至 XME-036，判断哪些组分在积累；③现场检查 XMV-006 气源和执行机构。（§4.2）</li>
+<li>放空去向的接收能力【待核实】。（§4.2）</li>
+</ul>
+<h2>4 审核</h2>
+<p>通过：检查了 27 个数字、9 处引用、6 条建议。</p>
+<h2>5 证据清单</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>环节</th>
+<th>工具</th>
+<th>参数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1</td>
+<td>warning</td>
+<td>list_episodes</td>
+<td>end=2026-11-21 01:47:20</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>warning</td>
+<td>get_alarm_kpis</td>
+<td>start=2026-11-20 23:32:20, end=2026-11-21 01:47:20</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>warning</td>
+<td>replay_early_warning</td>
+<td>episode_start=2026-11-21 01:32:20, lookback_min=45, until=2026-11-21 01:47:20</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>warning</td>
+<td>forecast_limits</td>
+<td>at=2026-11-21 01:47:20, window_min=15, horizon_min=30</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>root_cause</td>
+<td>rank_root_causes</td>
+<td>episode_id=E1, k=3, at=2026-11-21 01:47:20</td>
+</tr>
+<tr>
+<td>T6</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=XME-068 在线分析（A 和 C 进料） 工艺/设备异常, k=2</td>
+</tr>
+<tr>
+<td>T7</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=XME-031 放空气 C 组分（XMEAS 31） H, k=2</td>
+</tr>
+<tr>
+<td>T8</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=XME-031 放空气 C 组分（XMEAS 31）, k=2</td>
+</tr>
+<tr>
+<td>T9</td>
+<td>disposal</td>
+<td>search_procedures</td>
+<td>query=XME-025 反应器进料 C 组分（XMEAS 25）, k=2</td>
+</tr>
+<tr>
+<td>T10</td>
+<td>disposal</td>
+<td>get_procedure</td>
+<td>section=§1.3</td>
+</tr>
+</tbody>
+</table></div>
+</main></body></html>

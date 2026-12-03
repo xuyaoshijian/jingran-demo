@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>910B复跑清单 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../index.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="910B%E5%A4%8D%E8%B7%91%E6%B8%85%E5%8D%95.md">原文 md</a></nav><main><h1>昇腾 910B 复跑清单</h1>
+<p>目的：在 910B 上起一个 OpenAI 兼容的模型服务，用本系统跑主案例 MANCA-T11-XMV3，留下可核查的证据（<code>npu-smi info</code> 截图、服务日志、耗时、显存），填回 <code>deliverables/llm/README.md</code> 的“昇腾 910B”一行和 Story 价值表的“单个事件全流程耗时”。</p>
+<ul>
+<li>910B 在队员的账号下，访问方式由队长去要。本清单只写步骤，不含任何地址和账号。</li>
+<li><strong>机时一共 100 小时</strong>。目标是一次上机 4 小时以内做完，余量留给正式演示和复核。能在机下做的事一律在机下做。</li>
+<li>标【现场确认】的是要在机器上看过才能定的内容（版本号、路径、支持列表），不要凭记忆填。</li>
+</ul>
+<h2>0 机下准备（不占机时）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>事项</th>
+<th>做法</th>
+<th>完成标志</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选模型</td>
+<td>要求：原生工具调用（function calling）、上下文 ≥ 32K、中文好。首选和本机一致的 Gemma 4 31B；如果 vLLM-Ascend 支持列表里没有它，改用支持列表里的 Qwen 系列 32B 级模型【现场确认支持列表】</td>
+<td>定下模型名、版本、来源、许可证，写进 README 的表格</td>
+</tr>
+<tr>
+<td>估显存</td>
+<td>31B–32B 的 BF16 权重约 62–64 GB，单卡 64 GB 放不下权重加 KV 缓存，按 2 卡张量并行（<code>--tensor-parallel-size 2</code>）准备；不在机上做量化</td>
+<td>确认能申请到 2 卡</td>
+</tr>
+<tr>
+<td>权重</td>
+<td>先下载到节点的持久存储（或随镜像带上），记录 sha256；不要在计时期间从外网下载</td>
+<td>节点上 <code>ls</code> 能看到权重目录</td>
+</tr>
+<tr>
+<td>镜像</td>
+<td>vLLM-Ascend 官方镜像（首选）或 MindIE 镜像（备选），版本与节点 CANN、驱动匹配【现场确认】</td>
+<td><code>docker images</code> 能看到</td>
+</tr>
+<tr>
+<td>本系统</td>
+<td>默认在开发机上跑本系统，经 SSH 隧道连 910B 上的服务，不在节点上装 Python 环境；需要在节点上跑时，按 <code>deliverables/app/运行说明.md</code> 准备 Python 3.12 和离线依赖</td>
+<td>开发机 <code>alarmagent analyze MANCA-T11-XMV3 --rules</code> 能跑通（不需要模型）</td>
+</tr>
+<tr>
+<td>命令</td>
+<td>把下面第 2–5 节的命令按实际路径填好，存成一个脚本，上机后照着执行</td>
+<td>脚本里没有待填的空</td>
+</tr>
+</tbody>
+</table></div>
+<h2>1 环境检查（≤ 0.5 小时）</h2>
+<pre><code class="language-bash">npu-smi info                                    # 截图①：起服务前，记录卡型号、驱动版本、空闲 HBM
+cat /usr/local/Ascend/ascend-toolkit/latest/version.cfg   # CANN 版本，路径以现场为准【现场确认】
+docker images | grep -i -E &quot;vllm-ascend|mindie&quot;
+df -h                                           # 权重所在磁盘的剩余空间
+</code></pre>
+<p>把以上输出存成 <code>env.txt</code>。</p>
+<h2>2 起模型服务（≤ 1.5 小时，含冒烟）</h2>
+<h3>2.1 首选：vLLM-Ascend</h3>
+<pre><code class="language-bash">docker run -d --name alarm-llm --network host --shm-size 16g \
+  --device /dev/davinci0 --device /dev/davinci1 \
+  --device /dev/davinci_manager --device /dev/devmm_svm --device /dev/hisi_hdc \
+  -v /usr/local/dcmi:/usr/local/dcmi -v /usr/local/bin/npu-smi:/usr/local/bin/npu-smi \
+  -v /usr/local/Ascend/driver/lib64/:/usr/local/Ascend/driver/lib64/ \
+  -v /usr/local/Ascend/driver/version.info:/usr/local/Ascend/driver/version.info \
+  -v /etc/ascend_install.info:/etc/ascend_install.info \
+  -v &lt;权重目录&gt;:/models/alarm-llm \
+  &lt;vLLM-Ascend 镜像&gt;:&lt;版本&gt; \
+  vllm serve /models/alarm-llm --served-model-name alarm-llm --host 127.0.0.1 --port 8000 \
+    --tensor-parallel-size 2 --max-model-len 32768 \
+    --enable-auto-tool-choice --tool-call-parser &lt;与模型匹配的解析器&gt;
+docker logs -f alarm-llm 2&gt;&amp;1 | tee vllm_alarm-llm.log      # 服务日志，看到监听 8000 再往下走
+</code></pre>
+<ul>
+<li>设备挂载和参数以所用镜像的官方说明为准【现场确认】。</li>
+<li>服务只监听 <code>127.0.0.1</code>，开发机通过 SSH 隧道访问，不对外开放端口。</li>
+</ul>
+<h3>2.2 备选：MindIE</h3>
+<p>只在 vLLM-Ascend 起不来、或不支持所选模型时用。改 MindIE Service 的 <code>config.json</code>（模型名、权重路径、卡号、端口），启动 <code>mindieservice_daemon</code>，日志另存为 <code>mindie_alarm-llm.log</code>。MindIE 的 OpenAI 兼容接口是否返回 <code>tool_calls</code>，要在冒烟的第 3 步确认；不返回的话本系统的根因和处置智能体无法调工具，不能用【现场确认】。</p>
+<h3>2.3 冒烟（每一步都要通过才往下走）</h3>
+<pre><code class="language-bash">curl -s http://127.0.0.1:8000/v1/models
+curl -s http://127.0.0.1:8000/v1/chat/completions -H &quot;Content-Type: application/json&quot; \
+  -d '{&quot;model&quot;:&quot;alarm-llm&quot;,&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;用一句话说明什么是报警洪水&quot;}],&quot;max_tokens&quot;:64}'
+curl -s http://127.0.0.1:8000/v1/chat/completions -H &quot;Content-Type: application/json&quot; -d '{
+  &quot;model&quot;:&quot;alarm-llm&quot;,&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;查一下位号 XMV-003 的信息&quot;}],
+  &quot;tools&quot;:[{&quot;type&quot;:&quot;function&quot;,&quot;function&quot;:{&quot;name&quot;:&quot;get_tag_info&quot;,&quot;description&quot;:&quot;查询位号信息&quot;,
+    &quot;parameters&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;tag&quot;:{&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;tag&quot;]}}}]}'
+</code></pre>
+<p>第 3 条的回答里必须有 <code>tool_calls</code>，参数是 <code>{&quot;tag&quot;: &quot;XMV-003&quot;}</code>。</p>
+<p>截图②：模型加载完、还没跑任务时的 <code>npu-smi info</code>（HBM 占用）。</p>
+<h2>3 跑主案例（≤ 0.5 小时）</h2>
+<p>在开发机上（PowerShell）：</p>
+<pre><code class="language-powershell">ssh -N -L 8000:127.0.0.1:8000 &lt;账号&gt;@&lt;910B 节点&gt;
+</code></pre>
+<p>另开一个窗口：</p>
+<pre><code class="language-powershell">$env:API_BASE = &quot;http://127.0.0.1:8000/v1&quot;; $env:MODEL_NAME = &quot;alarm-llm&quot;; $env:MODEL_PROVIDER = &quot;OpenAI&quot;; $env:API_KEY = &quot;&quot;
+python -m alarmagent.jiuwen MANCA-T11-XMV3
+</code></pre>
+<ul>
+<li>连跑 3 次，记录每次的运行目录（输出最后一行的 <code>run_dir</code>）和耗时。</li>
+<li>第 2 次运行时在节点上截图③：任务进行中的 <code>npu-smi info</code>。</li>
+<li>同时记下开发机到节点的往返时延（<code>ping</code> 或 <code>ssh</code> 的连接时间），耗时里包含了隧道开销，要一起写明。</li>
+</ul>
+<h2>4 全量对比（≤ 1 小时，可选）</h2>
+<p>主案例 3 次都通过后再跑：</p>
+<pre><code class="language-powershell">alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3 --lines 纯大模型 本系统
+</code></pre>
+<p>输出的 <code>runs/compare_&lt;时间&gt;.json</code> 里有每个工况的根因命中、审核结论、耗时和运行目录，可以直接和本机结果（<code>deliverables/eval/三条线对比/</code>）对照。</p>
+<h2>5 留证据、停服务（≤ 0.5 小时）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>证据</th>
+<th>文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>npu-smi info</code> 截图 ①②③</td>
+<td><code>npu-smi_1_起服务前.png</code>、<code>npu-smi_2_加载后.png</code>、<code>npu-smi_3_运行中.png</code></td>
+</tr>
+<tr>
+<td>环境版本</td>
+<td><code>env.txt</code>（卡型号、驱动、CANN、镜像版本、模型名和权重 sha256）</td>
+</tr>
+<tr>
+<td>服务日志</td>
+<td><code>vllm_alarm-llm.log</code> 或 <code>mindie_alarm-llm.log</code></td>
+</tr>
+<tr>
+<td>主案例 3 次运行</td>
+<td>3 个运行目录（<code>report.md</code>、<code>result.json</code>、<code>trace.jsonl</code>）</td>
+</tr>
+<tr>
+<td>全量对比</td>
+<td><code>compare_&lt;时间&gt;.json</code>（做了第 4 节才有）</td>
+</tr>
+<tr>
+<td>显存</td>
+<td>截图②③里的 HBM 占用，峰值写进 README</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>全部放进 <code>deliverables/llm/910b_evidence/&lt;日期&gt;/</code> 提交。提交前把截图和日志里的 IP、主机名、账号打码。</li>
+<li>停服务：<code>docker rm -f alarm-llm</code>（MindIE 则停 daemon），再按平台要求释放节点，确认不再计机时。</li>
+</ul>
+<h2>6 止损规则</h2>
+<ul>
+<li>每一阶段超过上限就停下来记录现象，不在机上反复调参。</li>
+<li>vLLM-Ascend 起不来：换 MindIE 或换支持列表里的模型，各试 1 次；还不行就释放节点，带着 <code>env.txt</code> 和日志回来分析。</li>
+<li>冒烟第 3 步没有 <code>tool_calls</code>：本系统跑不了，不要硬跑主案例；换解析器或换模型后再试。</li>
+<li>主案例审核没通过：照实记录，不在机上改代码。</li>
+</ul>
+<h2>7 回填</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>填什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>deliverables/llm/README.md</code> 的“昇腾 910B”一行</td>
+<td>模型名、版本、来源与许可证；服务框架与版本；主案例 3 次耗时、审核结论、HBM 峰值；证据目录</td>
+</tr>
+<tr>
+<td>Story 价值表“单个事件全流程耗时”</td>
+<td>910B 上 3 次耗时的中位数，注明是否含隧道开销（Story 由主会话改，数字报给它）</td>
+</tr>
+<tr>
+<td><code>docs/实施文档.md</code> 表 6</td>
+<td>把 910B 一行从“估算”改成实测显存</td>
+</tr>
+</tbody>
+</table></div>
+</main></body></html>

@@ -1,0 +1,3584 @@
+{
+  "meta": {
+    "generated": "2026-11-29 05:58",
+    "commit": "e162881",
+    "seeds": 10,
+    "base_seed": 2026,
+    "cases": [
+      "MANCA-T11-XMV3",
+      "MANCA-T01-IDV1",
+      "MANCA-T10-IDV6",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "levels": [
+      "noise-0.5",
+      "noise-1",
+      "noise-2",
+      "noise-4",
+      "noise-8",
+      "drop-10",
+      "drop-30",
+      "droprow-10",
+      "droprow-30",
+      "chatter-30",
+      "chatter-5",
+      "chatter3-5"
+    ],
+    "runs": 968
+  },
+  "cases": [
+    "MANCA-T01-IDV1",
+    "MANCA-T10-IDV6",
+    "MANCA-T11-XMV3",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+  ],
+  "baseline_warned_cases": [
+    "MANCA-T01-IDV1",
+    "MANCA-T10-IDV6",
+    "MANCA-T11-XMV3",
+    "S2",
+    "S4",
+    "S5"
+  ],
+  "by_level": {
+    "base": {
+      "runs": 8,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+          0.676,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+          0.676,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+          0.676,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "ci95": [
+          0.61,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "ci95": [
+          0.61,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 6.5,
+      "seconds_median": 0.6,
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "base",
+      "label": "不加扰动（基线）"
+    },
+    "noise-0.5": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 6.0,
+      "seconds_median": 0.6,
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "noise",
+      "label": "噪声 0.5σ"
+    },
+    "noise-1": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 5.5,
+      "seconds_median": 0.6,
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "noise",
+      "label": "噪声 1σ"
+    },
+    "noise-2": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 5.5,
+      "seconds_median": 0.6,
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "noise",
+      "label": "噪声 2σ"
+    },
+    "noise-4": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 72,
+        "n": 80,
+        "rate": 0.9,
+        "ci95": [
+          0.815,
+          0.948
+        ],
+        "ci95_case_bootstrap": [
+          0.688,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 77,
+        "n": 80,
+        "rate": 0.963,
+        "ci95": [
+          0.895,
+          0.987
+        ],
+        "ci95_case_bootstrap": [
+          0.875,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 79,
+        "n": 80,
+        "rate": 0.988,
+        "ci95": [
+          0.933,
+          0.998
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 3.0,
+      "seconds_median": 0.6,
+      "delta_top1_pp": -10.0,
+      "delta_top3_pp": -3.7,
+      "kind": "noise",
+      "label": "噪声 4σ（加测）"
+    },
+    "noise-8": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 52,
+        "n": 80,
+        "rate": 0.65,
+        "ci95": [
+          0.541,
+          0.745
+        ],
+        "ci95_case_bootstrap": [
+          0.312,
+          0.9
+        ]
+      },
+      "top3": {
+        "k": 52,
+        "n": 80,
+        "rate": 0.65,
+        "ci95": [
+          0.541,
+          0.745
+        ],
+        "ci95_case_bootstrap": [
+          0.312,
+          0.9
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 2,
+      "warning_kept": {
+        "k": 49,
+        "n": 60,
+        "rate": 0.817,
+        "ci95": [
+          0.701,
+          0.894
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 50,
+        "n": 60,
+        "rate": 0.833,
+        "ci95": [
+          0.72,
+          0.907
+        ]
+      },
+      "lead_change_median_min": -1.0,
+      "unconfirmed_warnings_median": 0.0,
+      "onset_tags_median": 2.0,
+      "seconds_median": 0.6,
+      "delta_top1_pp": -35.0,
+      "delta_top3_pp": -35.0,
+      "kind": "noise",
+      "label": "噪声 8σ（加测）"
+    },
+    "drop-10": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 75,
+        "n": 80,
+        "rate": 0.938,
+        "ci95": [
+          0.862,
+          0.973
+        ],
+        "ci95_case_bootstrap": [
+          0.838,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 79,
+        "n": 80,
+        "rate": 0.988,
+        "ci95": [
+          0.933,
+          0.998
+        ],
+        "ci95_case_bootstrap": [
+          0.938,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 0,
+        "n": 60,
+        "rate": 0.0,
+        "ci95": [
+          -0.0,
+          0.06
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 0,
+        "n": 60,
+        "rate": 0.0,
+        "ci95": [
+          -0.0,
+          0.06
+        ]
+      },
+      "lead_change_median_min": null,
+      "unconfirmed_warnings_median": 0.0,
+      "onset_tags_median": 6.0,
+      "seconds_median": 0.6,
+      "delta_top1_pp": -6.2,
+      "delta_top3_pp": -1.2,
+      "kind": "drop",
+      "label": "单点缺失 10%"
+    },
+    "drop-30": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 51,
+        "n": 80,
+        "rate": 0.637,
+        "ci95": [
+          0.528,
+          0.734
+        ],
+        "ci95_case_bootstrap": [
+          0.4,
+          0.875
+        ]
+      },
+      "top3": {
+        "k": 61,
+        "n": 80,
+        "rate": 0.762,
+        "ci95": [
+          0.659,
+          0.842
+        ],
+        "ci95_case_bootstrap": [
+          0.5,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 13,
+      "warning_kept": {
+        "k": 0,
+        "n": 60,
+        "rate": 0.0,
+        "ci95": [
+          -0.0,
+          0.06
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 0,
+        "n": 60,
+        "rate": 0.0,
+        "ci95": [
+          -0.0,
+          0.06
+        ]
+      },
+      "lead_change_median_min": null,
+      "unconfirmed_warnings_median": 0.0,
+      "onset_tags_median": 3.0,
+      "seconds_median": 0.6,
+      "delta_top1_pp": -36.3,
+      "delta_top3_pp": -23.8,
+      "kind": "drop",
+      "label": "单点缺失 30%"
+    },
+    "droprow-10": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 6.5,
+      "seconds_median": 0.6,
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "droprow",
+      "label": "整行缺失 10%"
+    },
+    "droprow-30": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 6.0,
+      "seconds_median": 0.6,
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "droprow",
+      "label": "整行缺失 30%"
+    },
+    "chatter-30": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.0,
+      "onset_tags_median": 6.5,
+      "seconds_median": 0.8,
+      "chatter": {
+        "as_nuisance": {
+          "k": 80,
+          "n": 80,
+          "rate": 1.0,
+          "ci95": [
+            0.954,
+            1.0
+          ]
+        },
+        "in_episode": {
+          "k": 0,
+          "n": 80,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.046
+          ]
+        },
+        "in_top3": {
+          "k": 0,
+          "n": 80,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.046
+          ]
+        },
+        "first_out_is_chatter": {
+          "k": 0,
+          "n": 80,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.046
+          ]
+        }
+      },
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "chatter",
+      "label": "1 个位号，故障前 30 分钟起"
+    },
+    "chatter-5": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 30,
+        "n": 60,
+        "rate": 0.5,
+        "ci95": [
+          0.377,
+          0.623
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.5,
+      "onset_tags_median": 6.5,
+      "seconds_median": 0.7,
+      "chatter": {
+        "as_nuisance": {
+          "k": 30,
+          "n": 80,
+          "rate": 0.375,
+          "ci95": [
+            0.277,
+            0.485
+          ]
+        },
+        "in_episode": {
+          "k": 50,
+          "n": 80,
+          "rate": 0.625,
+          "ci95": [
+            0.515,
+            0.723
+          ]
+        },
+        "in_top3": {
+          "k": 0,
+          "n": 80,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.046
+          ]
+        },
+        "first_out_is_chatter": {
+          "k": 50,
+          "n": 80,
+          "rate": 0.625,
+          "ci95": [
+            0.515,
+            0.723
+          ]
+        }
+      },
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "chatter",
+      "label": "1 个位号，故障前 5 分钟起"
+    },
+    "chatter3-5": {
+      "runs": 80,
+      "cases": 8,
+      "failed": 0,
+      "top1": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "top3": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ],
+        "ci95_case_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "review_passed": {
+        "k": 80,
+        "n": 80,
+        "rate": 1.0,
+        "ci95": [
+          0.954,
+          1.0
+        ]
+      },
+      "no_root_cause": 0,
+      "warning_kept": {
+        "k": 30,
+        "n": 60,
+        "rate": 0.5,
+        "ci95": [
+          0.377,
+          0.623
+        ]
+      },
+      "any_confirmed_warning": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci95": [
+          0.94,
+          1.0
+        ]
+      },
+      "lead_change_median_min": 0.0,
+      "unconfirmed_warnings_median": 1.5,
+      "onset_tags_median": 6.5,
+      "seconds_median": 0.9,
+      "chatter": {
+        "as_nuisance": {
+          "k": 30,
+          "n": 80,
+          "rate": 0.375,
+          "ci95": [
+            0.277,
+            0.485
+          ]
+        },
+        "in_episode": {
+          "k": 50,
+          "n": 80,
+          "rate": 0.625,
+          "ci95": [
+            0.515,
+            0.723
+          ]
+        },
+        "in_top3": {
+          "k": 2,
+          "n": 80,
+          "rate": 0.025,
+          "ci95": [
+            0.007,
+            0.087
+          ]
+        },
+        "first_out_is_chatter": {
+          "k": 50,
+          "n": 80,
+          "rate": 0.625,
+          "ci95": [
+            0.515,
+            0.723
+          ]
+        }
+      },
+      "delta_top1_pp": 0.0,
+      "delta_top3_pp": 0.0,
+      "kind": "chatter",
+      "label": "3 个位号，故障前 5 分钟起"
+    }
+  },
+  "by_level_dataset": {
+    "base": {
+      "sim": {
+        "runs": 5,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 3,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 1.7
+      }
+    },
+    "noise-0.5": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 1.5
+      }
+    },
+    "noise-1": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 3.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 1.3
+      }
+    },
+    "noise-2": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 4.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.5,
+        "onset_tags_median": 13.5,
+        "seconds_median": 1.0
+      }
+    },
+    "noise-4": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 3.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 22,
+          "n": 30,
+          "rate": 0.733,
+          "ci95": [
+            0.556,
+            0.858
+          ],
+          "ci95_case_bootstrap": [
+            0.233,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci95": [
+            0.744,
+            0.965
+          ],
+          "ci95_case_bootstrap": [
+            0.7,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.967,
+          "ci95": [
+            0.833,
+            0.994
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 3.0,
+        "onset_tags_median": 7.0,
+        "seconds_median": 0.9
+      }
+    },
+    "noise-8": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 32,
+          "n": 50,
+          "rate": 0.64,
+          "ci95": [
+            0.501,
+            0.759
+          ],
+          "ci95_case_bootstrap": [
+            0.24,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 32,
+          "n": 50,
+          "rate": 0.64,
+          "ci95": [
+            0.501,
+            0.759
+          ],
+          "ci95_case_bootstrap": [
+            0.24,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 2,
+        "warning_kept": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.967,
+          "ci95": [
+            0.833,
+            0.994
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": -2.0,
+        "unconfirmed_warnings_median": 0.0,
+        "onset_tags_median": 1.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ],
+          "ci95_case_bootstrap": [
+            0.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ],
+          "ci95_case_bootstrap": [
+            0.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 3.0,
+        "onset_tags_median": 4.0,
+        "seconds_median": 0.8
+      }
+    },
+    "drop-10": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "lead_change_median_min": null,
+        "unconfirmed_warnings_median": 0.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 25,
+          "n": 30,
+          "rate": 0.833,
+          "ci95": [
+            0.664,
+            0.927
+          ],
+          "ci95_case_bootstrap": [
+            0.633,
+            0.967
+          ]
+        },
+        "top3": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.967,
+          "ci95": [
+            0.833,
+            0.994
+          ],
+          "ci95_case_bootstrap": [
+            0.867,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "lead_change_median_min": null,
+        "unconfirmed_warnings_median": 0.0,
+        "onset_tags_median": 13.5,
+        "seconds_median": 0.8
+      }
+    },
+    "drop-30": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 44,
+          "n": 50,
+          "rate": 0.88,
+          "ci95": [
+            0.762,
+            0.944
+          ],
+          "ci95_case_bootstrap": [
+            0.74,
+            0.98
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "lead_change_median_min": null,
+        "unconfirmed_warnings_median": 0.0,
+        "onset_tags_median": 4.5,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 7,
+          "n": 30,
+          "rate": 0.233,
+          "ci95": [
+            0.118,
+            0.409
+          ],
+          "ci95_case_bootstrap": [
+            0.0,
+            0.467
+          ]
+        },
+        "top3": {
+          "k": 11,
+          "n": 30,
+          "rate": 0.367,
+          "ci95": [
+            0.219,
+            0.545
+          ],
+          "ci95_case_bootstrap": [
+            0.0,
+            0.667
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 13,
+        "warning_kept": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.114
+          ]
+        },
+        "lead_change_median_min": null,
+        "unconfirmed_warnings_median": 0.0,
+        "onset_tags_median": 1.0,
+        "seconds_median": 0.8
+      }
+    },
+    "droprow-10": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 1.6
+      }
+    },
+    "droprow-30": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.6
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.5,
+        "onset_tags_median": 14.0,
+        "seconds_median": 1.6
+      }
+    },
+    "chatter-30": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.7,
+        "chatter": {
+          "as_nuisance": {
+            "k": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci95": [
+              0.929,
+              1.0
+            ]
+          },
+          "in_episode": {
+            "k": 0,
+            "n": 50,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.071
+            ]
+          },
+          "in_top3": {
+            "k": 0,
+            "n": 50,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.071
+            ]
+          },
+          "first_out_is_chatter": {
+            "k": 0,
+            "n": 50,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.071
+            ]
+          }
+        }
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 2.0,
+        "chatter": {
+          "as_nuisance": {
+            "k": 30,
+            "n": 30,
+            "rate": 1.0,
+            "ci95": [
+              0.886,
+              1.0
+            ]
+          },
+          "in_episode": {
+            "k": 0,
+            "n": 30,
+            "rate": 0.0,
+            "ci95": [
+              -0.0,
+              0.114
+            ]
+          },
+          "in_top3": {
+            "k": 0,
+            "n": 30,
+            "rate": 0.0,
+            "ci95": [
+              -0.0,
+              0.114
+            ]
+          },
+          "first_out_is_chatter": {
+            "k": 0,
+            "n": 30,
+            "rate": 0.0,
+            "ci95": [
+              -0.0,
+              0.114
+            ]
+          }
+        }
+      }
+    },
+    "chatter-5": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 10,
+          "n": 30,
+          "rate": 0.333,
+          "ci95": [
+            0.192,
+            0.512
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.7,
+        "chatter": {
+          "as_nuisance": {
+            "k": 10,
+            "n": 50,
+            "rate": 0.2,
+            "ci95": [
+              0.112,
+              0.33
+            ]
+          },
+          "in_episode": {
+            "k": 40,
+            "n": 50,
+            "rate": 0.8,
+            "ci95": [
+              0.67,
+              0.888
+            ]
+          },
+          "in_top3": {
+            "k": 0,
+            "n": 50,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.071
+            ]
+          },
+          "first_out_is_chatter": {
+            "k": 40,
+            "n": 50,
+            "rate": 0.8,
+            "ci95": [
+              0.67,
+              0.888
+            ]
+          }
+        }
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 1.9,
+        "chatter": {
+          "as_nuisance": {
+            "k": 20,
+            "n": 30,
+            "rate": 0.667,
+            "ci95": [
+              0.488,
+              0.808
+            ]
+          },
+          "in_episode": {
+            "k": 10,
+            "n": 30,
+            "rate": 0.333,
+            "ci95": [
+              0.192,
+              0.512
+            ]
+          },
+          "in_top3": {
+            "k": 0,
+            "n": 30,
+            "rate": 0.0,
+            "ci95": [
+              -0.0,
+              0.114
+            ]
+          },
+          "first_out_is_chatter": {
+            "k": 10,
+            "n": 30,
+            "rate": 0.333,
+            "ci95": [
+              0.192,
+              0.512
+            ]
+          }
+        }
+      }
+    },
+    "chatter3-5": {
+      "sim": {
+        "runs": 50,
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 50,
+          "n": 50,
+          "rate": 1.0,
+          "ci95": [
+            0.929,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 10,
+          "n": 30,
+          "rate": 0.333,
+          "ci95": [
+            0.192,
+            0.512
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 1.0,
+        "onset_tags_median": 5.0,
+        "seconds_median": 0.8,
+        "chatter": {
+          "as_nuisance": {
+            "k": 10,
+            "n": 50,
+            "rate": 0.2,
+            "ci95": [
+              0.112,
+              0.33
+            ]
+          },
+          "in_episode": {
+            "k": 40,
+            "n": 50,
+            "rate": 0.8,
+            "ci95": [
+              0.67,
+              0.888
+            ]
+          },
+          "in_top3": {
+            "k": 0,
+            "n": 50,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.071
+            ]
+          },
+          "first_out_is_chatter": {
+            "k": 40,
+            "n": 50,
+            "rate": 0.8,
+            "ci95": [
+              0.67,
+              0.888
+            ]
+          }
+        }
+      },
+      "tep_manca": {
+        "runs": 30,
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ],
+          "ci95_case_bootstrap": [
+            1.0,
+            1.0
+          ]
+        },
+        "review_passed": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "no_root_cause": 0,
+        "warning_kept": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ]
+        },
+        "any_confirmed_warning": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci95": [
+            0.886,
+            1.0
+          ]
+        },
+        "lead_change_median_min": 0.0,
+        "unconfirmed_warnings_median": 2.0,
+        "onset_tags_median": 14.0,
+        "seconds_median": 2.3,
+        "chatter": {
+          "as_nuisance": {
+            "k": 20,
+            "n": 30,
+            "rate": 0.667,
+            "ci95": [
+              0.488,
+              0.808
+            ]
+          },
+          "in_episode": {
+            "k": 10,
+            "n": 30,
+            "rate": 0.333,
+            "ci95": [
+              0.192,
+              0.512
+            ]
+          },
+          "in_top3": {
+            "k": 2,
+            "n": 30,
+            "rate": 0.067,
+            "ci95": [
+              0.018,
+              0.213
+            ]
+          },
+          "first_out_is_chatter": {
+            "k": 10,
+            "n": 30,
+            "rate": 0.333,
+            "ci95": [
+              0.192,
+              0.512
+            ]
+          }
+        }
+      }
+    }
+  },
+  "by_level_case": {
+    "base": {
+      "MANCA-T01-IDV1": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "S1": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "S2": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "S3": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "S4": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      },
+      "S5": {
+        "top1": 1,
+        "top3": 1,
+        "review": 1,
+        "n": 1
+      }
+    },
+    "noise-0.5": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "noise-1": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "noise-2": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "noise-4": {
+      "MANCA-T01-IDV1": {
+        "top1": 2,
+        "top3": 7,
+        "review": 9,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "noise-8": {
+      "MANCA-T01-IDV1": {
+        "top1": 0,
+        "top3": 0,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 1,
+        "top3": 1,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 1,
+        "top3": 1,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "drop-10": {
+      "MANCA-T01-IDV1": {
+        "top1": 7,
+        "top3": 9,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 9,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 9,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "drop-30": {
+      "MANCA-T01-IDV1": {
+        "top1": 3,
+        "top3": 5,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 4,
+        "top3": 6,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 0,
+        "top3": 0,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 7,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 9,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 8,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "droprow-10": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "droprow-30": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "chatter-30": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "chatter-5": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    },
+    "chatter3-5": {
+      "MANCA-T01-IDV1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T10-IDV6": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "MANCA-T11-XMV3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S1": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S2": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S3": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S4": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      },
+      "S5": {
+        "top1": 10,
+        "top3": 10,
+        "review": 10,
+        "n": 10
+      }
+    }
+  }
+}

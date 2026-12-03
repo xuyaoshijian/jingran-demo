@@ -1,0 +1,5975 @@
+{
+  "label": "full",
+  "eval": {
+    "overall": {
+      "n": 291,
+      "failed": 0,
+      "top1": {
+        "k": 217,
+        "n": 291,
+        "rate": 0.746,
+        "ci95": [
+          0.693,
+          0.792
+        ]
+      },
+      "top3": {
+        "k": 240,
+        "n": 291,
+        "rate": 0.825,
+        "ci95": [
+          0.777,
+          0.864
+        ]
+      },
+      "top1_primary": {
+        "k": 204,
+        "n": 291,
+        "rate": 0.701,
+        "ci95": [
+          0.646,
+          0.751
+        ]
+      },
+      "no_root_cause": {
+        "k": 34,
+        "n": 291,
+        "rate": 0.117,
+        "ci95": [
+          0.085,
+          0.159
+        ]
+      },
+      "wrong_top1": {
+        "k": 40,
+        "n": 291,
+        "rate": 0.137,
+        "ci95": [
+          0.103,
+          0.182
+        ]
+      },
+      "equipment_hit": {
+        "k": 221,
+        "n": 291,
+        "rate": 0.759,
+        "ci95": [
+          0.707,
+          0.805
+        ]
+      },
+      "detected": {
+        "k": 290,
+        "n": 291,
+        "rate": 0.997,
+        "ci95": [
+          0.981,
+          0.999
+        ]
+      },
+      "warned_before_first_alarm": {
+        "k": 153,
+        "n": 291,
+        "rate": 0.526,
+        "ci95": [
+          0.468,
+          0.582
+        ]
+      },
+      "warned_ahead_min_median": 12.0,
+      "warned_ahead_min_max": 45.0,
+      "best_lead_min_median": 18.7,
+      "detection_delay_min_median": 7.8,
+      "false_warnings_total": 679,
+      "false_warnings_per_case": 2.3,
+      "false_warnings_median": 2.0,
+      "pre_fault_episodes": 20
+    },
+    "by_type": {
+      "IDV1": {
+        "n": 38,
+        "failed": 0,
+        "top1": {
+          "k": 38,
+          "n": 38,
+          "rate": 1.0,
+          "ci95": [
+            0.908,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 38,
+          "n": 38,
+          "rate": 1.0,
+          "ci95": [
+            0.908,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 38,
+          "n": 38,
+          "rate": 1.0,
+          "ci95": [
+            0.908,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 38,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.092
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 38,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.092
+          ]
+        },
+        "equipment_hit": {
+          "k": 38,
+          "n": 38,
+          "rate": 1.0,
+          "ci95": [
+            0.908,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 38,
+          "n": 38,
+          "rate": 1.0,
+          "ci95": [
+            0.908,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 38,
+          "n": 38,
+          "rate": 1.0,
+          "ci95": [
+            0.908,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 13.0,
+        "warned_ahead_min_max": 22.0,
+        "best_lead_min_median": 37.1,
+        "detection_delay_min_median": 35.9,
+        "false_warnings_total": 92,
+        "false_warnings_per_case": 2.4,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 2
+      },
+      "IDV2": {
+        "n": 34,
+        "failed": 0,
+        "top1": {
+          "k": 22,
+          "n": 34,
+          "rate": 0.647,
+          "ci95": [
+            0.479,
+            0.785
+          ]
+        },
+        "top3": {
+          "k": 28,
+          "n": 34,
+          "rate": 0.824,
+          "ci95": [
+            0.665,
+            0.917
+          ]
+        },
+        "top1_primary": {
+          "k": 22,
+          "n": 34,
+          "rate": 0.647,
+          "ci95": [
+            0.479,
+            0.785
+          ]
+        },
+        "no_root_cause": {
+          "k": 3,
+          "n": 34,
+          "rate": 0.088,
+          "ci95": [
+            0.03,
+            0.23
+          ]
+        },
+        "wrong_top1": {
+          "k": 9,
+          "n": 34,
+          "rate": 0.265,
+          "ci95": [
+            0.146,
+            0.431
+          ]
+        },
+        "equipment_hit": {
+          "k": 22,
+          "n": 34,
+          "rate": 0.647,
+          "ci95": [
+            0.479,
+            0.785
+          ]
+        },
+        "detected": {
+          "k": 34,
+          "n": 34,
+          "rate": 1.0,
+          "ci95": [
+            0.898,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 34,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.102
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 9.2,
+        "false_warnings_total": 10,
+        "false_warnings_per_case": 0.3,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV5": {
+        "n": 39,
+        "failed": 0,
+        "top1": {
+          "k": 30,
+          "n": 39,
+          "rate": 0.769,
+          "ci95": [
+            0.617,
+            0.874
+          ]
+        },
+        "top3": {
+          "k": 32,
+          "n": 39,
+          "rate": 0.821,
+          "ci95": [
+            0.673,
+            0.91
+          ]
+        },
+        "top1_primary": {
+          "k": 30,
+          "n": 39,
+          "rate": 0.769,
+          "ci95": [
+            0.617,
+            0.874
+          ]
+        },
+        "no_root_cause": {
+          "k": 7,
+          "n": 39,
+          "rate": 0.179,
+          "ci95": [
+            0.09,
+            0.327
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 39,
+          "rate": 0.051,
+          "ci95": [
+            0.014,
+            0.169
+          ]
+        },
+        "equipment_hit": {
+          "k": 30,
+          "n": 39,
+          "rate": 0.769,
+          "ci95": [
+            0.617,
+            0.874
+          ]
+        },
+        "detected": {
+          "k": 39,
+          "n": 39,
+          "rate": 1.0,
+          "ci95": [
+            0.91,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 39,
+          "rate": 0.128,
+          "ci95": [
+            0.056,
+            0.267
+          ]
+        },
+        "warned_ahead_min_median": 1.0,
+        "warned_ahead_min_max": 1.0,
+        "best_lead_min_median": 1.0,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 9,
+        "false_warnings_per_case": 0.2,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV6": {
+        "n": 53,
+        "failed": 0,
+        "top1": {
+          "k": 49,
+          "n": 53,
+          "rate": 0.925,
+          "ci95": [
+            0.821,
+            0.97
+          ]
+        },
+        "top3": {
+          "k": 52,
+          "n": 53,
+          "rate": 0.981,
+          "ci95": [
+            0.901,
+            0.997
+          ]
+        },
+        "top1_primary": {
+          "k": 36,
+          "n": 53,
+          "rate": 0.679,
+          "ci95": [
+            0.545,
+            0.789
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 53,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.068
+          ]
+        },
+        "wrong_top1": {
+          "k": 4,
+          "n": 53,
+          "rate": 0.075,
+          "ci95": [
+            0.03,
+            0.179
+          ]
+        },
+        "equipment_hit": {
+          "k": 49,
+          "n": 53,
+          "rate": 0.925,
+          "ci95": [
+            0.821,
+            0.97
+          ]
+        },
+        "detected": {
+          "k": 53,
+          "n": 53,
+          "rate": 1.0,
+          "ci95": [
+            0.932,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 53,
+          "n": 53,
+          "rate": 1.0,
+          "ci95": [
+            0.932,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 38.0,
+        "warned_ahead_min_max": 45.0,
+        "best_lead_min_median": 38.0,
+        "detection_delay_min_median": 51.3,
+        "false_warnings_total": 202,
+        "false_warnings_per_case": 3.8,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 2
+      },
+      "IDV1+2": {
+        "n": 15,
+        "failed": 0,
+        "top1": {
+          "k": 4,
+          "n": 15,
+          "rate": 0.267,
+          "ci95": [
+            0.109,
+            0.52
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "top1_primary": {
+          "k": 4,
+          "n": 15,
+          "rate": 0.267,
+          "ci95": [
+            0.109,
+            0.52
+          ]
+        },
+        "no_root_cause": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "wrong_top1": {
+          "k": 6,
+          "n": 15,
+          "rate": 0.4,
+          "ci95": [
+            0.198,
+            0.643
+          ]
+        },
+        "equipment_hit": {
+          "k": 4,
+          "n": 15,
+          "rate": 0.267,
+          "ci95": [
+            0.109,
+            0.52
+          ]
+        },
+        "detected": {
+          "k": 15,
+          "n": 15,
+          "rate": 1.0,
+          "ci95": [
+            0.796,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "warned_ahead_min_median": 11.0,
+        "warned_ahead_min_max": 40.0,
+        "best_lead_min_median": 37.0,
+        "detection_delay_min_median": 10.0,
+        "false_warnings_total": 31,
+        "false_warnings_per_case": 2.1,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 3
+      },
+      "IDV1+5": {
+        "n": 15,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "top3": {
+          "k": 7,
+          "n": 15,
+          "rate": 0.467,
+          "ci95": [
+            0.248,
+            0.699
+          ]
+        },
+        "top1_primary": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "no_root_cause": {
+          "k": 6,
+          "n": 15,
+          "rate": 0.4,
+          "ci95": [
+            0.198,
+            0.643
+          ]
+        },
+        "wrong_top1": {
+          "k": 4,
+          "n": 15,
+          "rate": 0.267,
+          "ci95": [
+            0.109,
+            0.52
+          ]
+        },
+        "equipment_hit": {
+          "k": 6,
+          "n": 15,
+          "rate": 0.4,
+          "ci95": [
+            0.198,
+            0.643
+          ]
+        },
+        "detected": {
+          "k": 15,
+          "n": 15,
+          "rate": 1.0,
+          "ci95": [
+            0.796,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 15,
+          "rate": 0.067,
+          "ci95": [
+            0.012,
+            0.298
+          ]
+        },
+        "warned_ahead_min_median": 27.0,
+        "warned_ahead_min_max": 27.0,
+        "best_lead_min_median": 44.2,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 34,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 3
+      },
+      "IDV1+2+5": {
+        "n": 10,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 10,
+          "rate": 0.5,
+          "ci95": [
+            0.237,
+            0.763
+          ]
+        },
+        "top1_primary": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "no_root_cause": {
+          "k": 5,
+          "n": 10,
+          "rate": 0.5,
+          "ci95": [
+            0.237,
+            0.763
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95": [
+            0.057,
+            0.51
+          ]
+        },
+        "equipment_hit": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "detected": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 24,
+        "false_warnings_per_case": 2.4,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "XMV2": {
+        "n": 18,
+        "failed": 0,
+        "top1": {
+          "k": 14,
+          "n": 18,
+          "rate": 0.778,
+          "ci95": [
+            0.548,
+            0.91
+          ]
+        },
+        "top3": {
+          "k": 16,
+          "n": 18,
+          "rate": 0.889,
+          "ci95": [
+            0.672,
+            0.969
+          ]
+        },
+        "top1_primary": {
+          "k": 14,
+          "n": 18,
+          "rate": 0.778,
+          "ci95": [
+            0.548,
+            0.91
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 18,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.176
+          ]
+        },
+        "wrong_top1": {
+          "k": 4,
+          "n": 18,
+          "rate": 0.222,
+          "ci95": [
+            0.09,
+            0.452
+          ]
+        },
+        "equipment_hit": {
+          "k": 17,
+          "n": 18,
+          "rate": 0.944,
+          "ci95": [
+            0.742,
+            0.99
+          ]
+        },
+        "detected": {
+          "k": 18,
+          "n": 18,
+          "rate": 1.0,
+          "ci95": [
+            0.824,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 2,
+          "n": 18,
+          "rate": 0.111,
+          "ci95": [
+            0.031,
+            0.328
+          ]
+        },
+        "warned_ahead_min_median": 29.5,
+        "warned_ahead_min_max": 36.0,
+        "best_lead_min_median": 11.8,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 76,
+        "false_warnings_per_case": 4.2,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 2
+      },
+      "XMV3": {
+        "n": 24,
+        "failed": 0,
+        "top1": {
+          "k": 19,
+          "n": 24,
+          "rate": 0.792,
+          "ci95": [
+            0.595,
+            0.908
+          ]
+        },
+        "top3": {
+          "k": 19,
+          "n": 24,
+          "rate": 0.792,
+          "ci95": [
+            0.595,
+            0.908
+          ]
+        },
+        "top1_primary": {
+          "k": 19,
+          "n": 24,
+          "rate": 0.792,
+          "ci95": [
+            0.595,
+            0.908
+          ]
+        },
+        "no_root_cause": {
+          "k": 4,
+          "n": 24,
+          "rate": 0.167,
+          "ci95": [
+            0.067,
+            0.359
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 24,
+          "rate": 0.042,
+          "ci95": [
+            0.007,
+            0.202
+          ]
+        },
+        "equipment_hit": {
+          "k": 19,
+          "n": 24,
+          "rate": 0.792,
+          "ci95": [
+            0.595,
+            0.908
+          ]
+        },
+        "detected": {
+          "k": 24,
+          "n": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 24,
+          "n": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 4.0,
+        "warned_ahead_min_max": 18.0,
+        "best_lead_min_median": 16.3,
+        "detection_delay_min_median": 7.3,
+        "false_warnings_total": 61,
+        "false_warnings_per_case": 2.5,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 2
+      },
+      "XMV4": {
+        "n": 20,
+        "failed": 0,
+        "top1": {
+          "k": 17,
+          "n": 20,
+          "rate": 0.85,
+          "ci95": [
+            0.64,
+            0.948
+          ]
+        },
+        "top3": {
+          "k": 18,
+          "n": 20,
+          "rate": 0.9,
+          "ci95": [
+            0.699,
+            0.972
+          ]
+        },
+        "top1_primary": {
+          "k": 17,
+          "n": 20,
+          "rate": 0.85,
+          "ci95": [
+            0.64,
+            0.948
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 20,
+          "rate": 0.05,
+          "ci95": [
+            0.009,
+            0.236
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 20,
+          "rate": 0.1,
+          "ci95": [
+            0.028,
+            0.301
+          ]
+        },
+        "equipment_hit": {
+          "k": 17,
+          "n": 20,
+          "rate": 0.85,
+          "ci95": [
+            0.64,
+            0.948
+          ]
+        },
+        "detected": {
+          "k": 19,
+          "n": 20,
+          "rate": 0.95,
+          "ci95": [
+            0.764,
+            0.991
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.161
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 13.2,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 109,
+        "false_warnings_per_case": 5.5,
+        "false_warnings_median": 5.0,
+        "pre_fault_episodes": 3
+      },
+      "XMV6": {
+        "n": 25,
+        "failed": 0,
+        "top1": {
+          "k": 16,
+          "n": 25,
+          "rate": 0.64,
+          "ci95": [
+            0.445,
+            0.798
+          ]
+        },
+        "top3": {
+          "k": 20,
+          "n": 25,
+          "rate": 0.8,
+          "ci95": [
+            0.609,
+            0.911
+          ]
+        },
+        "top1_primary": {
+          "k": 16,
+          "n": 25,
+          "rate": 0.64,
+          "ci95": [
+            0.445,
+            0.798
+          ]
+        },
+        "no_root_cause": {
+          "k": 3,
+          "n": 25,
+          "rate": 0.12,
+          "ci95": [
+            0.042,
+            0.3
+          ]
+        },
+        "wrong_top1": {
+          "k": 6,
+          "n": 25,
+          "rate": 0.24,
+          "ci95": [
+            0.115,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 16,
+          "n": 25,
+          "rate": 0.64,
+          "ci95": [
+            0.445,
+            0.798
+          ]
+        },
+        "detected": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "ci95": [
+            0.867,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "ci95": [
+            0.867,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 6.0,
+        "best_lead_min_median": 3.0,
+        "detection_delay_min_median": 6.3,
+        "false_warnings_total": 31,
+        "false_warnings_per_case": 1.2,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 2
+      }
+    },
+    "by_variant": {
+      "IDV1+2 T1": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "warned_ahead_min_median": 40.0,
+        "warned_ahead_min_max": 40.0,
+        "best_lead_min_median": 35.7,
+        "detection_delay_min_median": 12.3,
+        "false_warnings_total": 6,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1+2 T2": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 7.0,
+        "warned_ahead_min_max": 11.0,
+        "best_lead_min_median": 38.2,
+        "detection_delay_min_median": 28.2,
+        "false_warnings_total": 6,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV1+2 T3": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 10.0,
+        "false_warnings_total": 1,
+        "false_warnings_per_case": 0.3,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV1+2 T4": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "warned_ahead_min_median": 37.0,
+        "warned_ahead_min_max": 37.0,
+        "best_lead_min_median": 41.8,
+        "detection_delay_min_median": 9.8,
+        "false_warnings_total": 11,
+        "false_warnings_per_case": 3.7,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1+2 T5": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "top1_primary": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 17.4,
+        "detection_delay_min_median": 8.8,
+        "false_warnings_total": 7,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1+2+5": {
+        "n": 10,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 10,
+          "rate": 0.5,
+          "ci95": [
+            0.237,
+            0.763
+          ]
+        },
+        "top1_primary": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "no_root_cause": {
+          "k": 5,
+          "n": 10,
+          "rate": 0.5,
+          "ci95": [
+            0.237,
+            0.763
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 10,
+          "rate": 0.2,
+          "ci95": [
+            0.057,
+            0.51
+          ]
+        },
+        "equipment_hit": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "detected": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 24,
+        "false_warnings_per_case": 2.4,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1+5 T1": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 7,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1+5 T2": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 42.8,
+        "detection_delay_min_median": 17.7,
+        "false_warnings_total": 7,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV1+5 T3": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 4,
+        "false_warnings_per_case": 1.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1+5 T4": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "top1_primary": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "no_root_cause": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 7,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV1+5 T5": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "warned_ahead_min_median": 27.0,
+        "warned_ahead_min_max": 27.0,
+        "best_lead_min_median": 46.0,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 9,
+        "false_warnings_per_case": 3.0,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1（100%）": {
+        "n": 28,
+        "failed": 0,
+        "top1": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 28,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.121
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 28,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.121
+          ]
+        },
+        "equipment_hit": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 13.0,
+        "warned_ahead_min_max": 22.0,
+        "best_lead_min_median": 37.1,
+        "detection_delay_min_median": 36.0,
+        "false_warnings_total": 60,
+        "false_warnings_per_case": 2.1,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV1（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 13.0,
+        "warned_ahead_min_max": 16.0,
+        "best_lead_min_median": 49.0,
+        "detection_delay_min_median": 34.0,
+        "false_warnings_total": 10,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV1（95%，1 h）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 12.0,
+        "warned_ahead_min_max": 16.0,
+        "best_lead_min_median": 12.0,
+        "detection_delay_min_median": 36.0,
+        "false_warnings_total": 22,
+        "false_warnings_per_case": 4.4,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV2（100%）": {
+        "n": 29,
+        "failed": 0,
+        "top1": {
+          "k": 20,
+          "n": 29,
+          "rate": 0.69,
+          "ci95": [
+            0.508,
+            0.827
+          ]
+        },
+        "top3": {
+          "k": 26,
+          "n": 29,
+          "rate": 0.897,
+          "ci95": [
+            0.736,
+            0.964
+          ]
+        },
+        "top1_primary": {
+          "k": 20,
+          "n": 29,
+          "rate": 0.69,
+          "ci95": [
+            0.508,
+            0.827
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 29,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.117
+          ]
+        },
+        "wrong_top1": {
+          "k": 9,
+          "n": 29,
+          "rate": 0.31,
+          "ci95": [
+            0.173,
+            0.492
+          ]
+        },
+        "equipment_hit": {
+          "k": 20,
+          "n": 29,
+          "rate": 0.69,
+          "ci95": [
+            0.508,
+            0.827
+          ]
+        },
+        "detected": {
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "ci95": [
+            0.883,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 29,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.117
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 9.0,
+        "false_warnings_total": 9,
+        "false_warnings_per_case": 0.3,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV2（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "no_root_cause": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 9.5,
+        "false_warnings_total": 1,
+        "false_warnings_per_case": 0.2,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV5（100%）": {
+        "n": 29,
+        "failed": 0,
+        "top1": {
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "top3": {
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "ci95": [
+            0.883,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 29,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.117
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 29,
+          "rate": 0.069,
+          "ci95": [
+            0.019,
+            0.22
+          ]
+        },
+        "equipment_hit": {
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "detected": {
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "ci95": [
+            0.883,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 29,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.117
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 6,
+        "false_warnings_per_case": 0.2,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV5（100%，1 h）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "no_root_cause": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 2,
+        "false_warnings_per_case": 0.4,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV5（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "no_root_cause": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 1.0,
+        "warned_ahead_min_max": 1.0,
+        "best_lead_min_median": 1.0,
+        "detection_delay_min_median": 3.0,
+        "false_warnings_total": 1,
+        "false_warnings_per_case": 0.2,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV6（100%）": {
+        "n": 10,
+        "failed": 0,
+        "top1": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "top3": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95": [
+            0.018,
+            0.404
+          ]
+        },
+        "equipment_hit": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "detected": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 2.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 18.4,
+        "detection_delay_min_median": 5.5,
+        "false_warnings_total": 12,
+        "false_warnings_per_case": 1.2,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV6（75%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top3": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top1_primary": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 45.0,
+        "warned_ahead_min_max": 45.0,
+        "best_lead_min_median": 45.0,
+        "detection_delay_min_median": 70.7,
+        "false_warnings_total": 18,
+        "false_warnings_per_case": 3.6,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV6（80%）": {
+        "n": 28,
+        "failed": 0,
+        "top1": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 19,
+          "n": 28,
+          "rate": 0.679,
+          "ci95": [
+            0.493,
+            0.821
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 28,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.121
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 28,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.121
+          ]
+        },
+        "equipment_hit": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 28,
+          "n": 28,
+          "rate": 1.0,
+          "ci95": [
+            0.879,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 38.0,
+        "warned_ahead_min_max": 41.0,
+        "best_lead_min_median": 38.0,
+        "detection_delay_min_median": 52.1,
+        "false_warnings_total": 136,
+        "false_warnings_per_case": 4.9,
+        "false_warnings_median": 5.0,
+        "pre_fault_episodes": 1
+      },
+      "IDV6（90%）": {
+        "n": 10,
+        "failed": 0,
+        "top1": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 8,
+          "n": 10,
+          "rate": 0.8,
+          "ci95": [
+            0.49,
+            0.943
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "equipment_hit": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 20.5,
+        "warned_ahead_min_max": 23.0,
+        "best_lead_min_median": 25.8,
+        "detection_delay_min_median": 33.0,
+        "false_warnings_total": 36,
+        "false_warnings_per_case": 3.6,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 1
+      },
+      "XMV2（100%）": {
+        "n": 8,
+        "failed": 0,
+        "top1": {
+          "k": 7,
+          "n": 8,
+          "rate": 0.875,
+          "ci95": [
+            0.529,
+            0.978
+          ]
+        },
+        "top3": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "ci95": [
+            0.676,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 7,
+          "n": 8,
+          "rate": 0.875,
+          "ci95": [
+            0.529,
+            0.978
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 8,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.324
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 8,
+          "rate": 0.125,
+          "ci95": [
+            0.022,
+            0.471
+          ]
+        },
+        "equipment_hit": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "ci95": [
+            0.676,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 8,
+          "n": 8,
+          "rate": 1.0,
+          "ci95": [
+            0.676,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 8,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.324
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 11.2,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 29,
+        "false_warnings_per_case": 3.6,
+        "false_warnings_median": 3.5,
+        "pre_fault_episodes": 0
+      },
+      "XMV2（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "equipment_hit": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 13.2,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 23,
+        "false_warnings_per_case": 4.6,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 2
+      },
+      "XMV2（97.5%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "top3": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "top1_primary": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "equipment_hit": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "warned_ahead_min_median": 29.5,
+        "warned_ahead_min_max": 36.0,
+        "best_lead_min_median": 14.7,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 24,
+        "false_warnings_per_case": 4.8,
+        "false_warnings_median": 4.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV3（100%）": {
+        "n": 9,
+        "failed": 0,
+        "top1": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 9,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.299
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 9,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.299
+          ]
+        },
+        "equipment_hit": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 9,
+          "n": 9,
+          "rate": 1.0,
+          "ci95": [
+            0.701,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 15.8,
+        "detection_delay_min_median": 5.2,
+        "false_warnings_total": 13,
+        "false_warnings_per_case": 1.4,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV3（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top3": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top1_primary": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "equipment_hit": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 17.0,
+        "warned_ahead_min_max": 18.0,
+        "best_lead_min_median": 17.0,
+        "detection_delay_min_median": 31.8,
+        "false_warnings_total": 24,
+        "false_warnings_per_case": 4.8,
+        "false_warnings_median": 5.0,
+        "pre_fault_episodes": 2
+      },
+      "XMV3（97.5%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 4.0,
+        "warned_ahead_min_max": 5.0,
+        "best_lead_min_median": 18.7,
+        "detection_delay_min_median": 7.3,
+        "false_warnings_total": 14,
+        "false_warnings_per_case": 2.8,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV3（97.5%，1 h）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "no_root_cause": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 4.0,
+        "warned_ahead_min_max": 4.0,
+        "best_lead_min_median": 15.3,
+        "detection_delay_min_median": 7.7,
+        "false_warnings_total": 10,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV4（100%）": {
+        "n": 10,
+        "failed": 0,
+        "top1": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "equipment_hit": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 13.0,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 50,
+        "false_warnings_per_case": 5.0,
+        "false_warnings_median": 5.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV4（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "top3": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "top1_primary": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "equipment_hit": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "detected": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 16.7,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 28,
+        "false_warnings_per_case": 5.6,
+        "false_warnings_median": 6.0,
+        "pre_fault_episodes": 2
+      },
+      "XMV4（97.5%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "equipment_hit": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 14.8,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 31,
+        "false_warnings_per_case": 6.2,
+        "false_warnings_median": 6.0,
+        "pre_fault_episodes": 1
+      },
+      "XMV6（100%）": {
+        "n": 10,
+        "failed": 0,
+        "top1": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "top3": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 10,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.278
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 10,
+          "rate": 0.1,
+          "ci95": [
+            0.018,
+            0.404
+          ]
+        },
+        "equipment_hit": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "detected": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 2.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 2.3,
+        "detection_delay_min_median": 4.9,
+        "false_warnings_total": 5,
+        "false_warnings_per_case": 0.5,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV6（95%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top3": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 6.0,
+        "warned_ahead_min_max": 6.0,
+        "best_lead_min_median": 6.0,
+        "detection_delay_min_median": 10.0,
+        "false_warnings_total": 10,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV6（95%，1 h）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "no_root_cause": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 6.0,
+        "warned_ahead_min_max": 6.0,
+        "best_lead_min_median": 6.0,
+        "detection_delay_min_median": 9.7,
+        "false_warnings_total": 7,
+        "false_warnings_per_case": 1.4,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 1
+      },
+      "XMV6（97.5%）": {
+        "n": 5,
+        "failed": 0,
+        "top1": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top3": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "top1_primary": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "ci95": [
+            -0.0,
+            0.434
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.036,
+            0.624
+          ]
+        },
+        "equipment_hit": {
+          "k": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+            0.376,
+            0.964
+          ]
+        },
+        "detected": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 3.0,
+        "detection_delay_min_median": 6.3,
+        "false_warnings_total": 9,
+        "false_warnings_per_case": 1.8,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 1
+      }
+    },
+    "by_outcome": {
+      "恢复": {
+        "n": 194,
+        "failed": 0,
+        "top1": {
+          "k": 134,
+          "n": 194,
+          "rate": 0.691,
+          "ci95": [
+            0.623,
+            0.752
+          ]
+        },
+        "top3": {
+          "k": 150,
+          "n": 194,
+          "rate": 0.773,
+          "ci95": [
+            0.709,
+            0.826
+          ]
+        },
+        "top1_primary": {
+          "k": 123,
+          "n": 194,
+          "rate": 0.634,
+          "ci95": [
+            0.564,
+            0.699
+          ]
+        },
+        "no_root_cause": {
+          "k": 33,
+          "n": 194,
+          "rate": 0.17,
+          "ci95": [
+            0.124,
+            0.229
+          ]
+        },
+        "wrong_top1": {
+          "k": 27,
+          "n": 194,
+          "rate": 0.139,
+          "ci95": [
+            0.097,
+            0.195
+          ]
+        },
+        "equipment_hit": {
+          "k": 135,
+          "n": 194,
+          "rate": 0.696,
+          "ci95": [
+            0.628,
+            0.756
+          ]
+        },
+        "detected": {
+          "k": 194,
+          "n": 194,
+          "rate": 1.0,
+          "ci95": [
+            0.981,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 92,
+          "n": 194,
+          "rate": 0.474,
+          "ci95": [
+            0.405,
+            0.544
+          ]
+        },
+        "warned_ahead_min_median": 14.0,
+        "warned_ahead_min_max": 45.0,
+        "best_lead_min_median": 38.0,
+        "detection_delay_min_median": 9.8,
+        "false_warnings_total": 371,
+        "false_warnings_per_case": 1.9,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 11
+      },
+      "紧急停车": {
+        "n": 97,
+        "failed": 0,
+        "top1": {
+          "k": 83,
+          "n": 97,
+          "rate": 0.856,
+          "ci95": [
+            0.772,
+            0.912
+          ]
+        },
+        "top3": {
+          "k": 90,
+          "n": 97,
+          "rate": 0.928,
+          "ci95": [
+            0.858,
+            0.965
+          ]
+        },
+        "top1_primary": {
+          "k": 81,
+          "n": 97,
+          "rate": 0.835,
+          "ci95": [
+            0.749,
+            0.896
+          ]
+        },
+        "no_root_cause": {
+          "k": 1,
+          "n": 97,
+          "rate": 0.01,
+          "ci95": [
+            0.002,
+            0.056
+          ]
+        },
+        "wrong_top1": {
+          "k": 13,
+          "n": 97,
+          "rate": 0.134,
+          "ci95": [
+            0.08,
+            0.216
+          ]
+        },
+        "equipment_hit": {
+          "k": 86,
+          "n": 97,
+          "rate": 0.887,
+          "ci95": [
+            0.808,
+            0.935
+          ]
+        },
+        "detected": {
+          "k": 96,
+          "n": 97,
+          "rate": 0.99,
+          "ci95": [
+            0.944,
+            0.998
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 61,
+          "n": 97,
+          "rate": 0.629,
+          "ci95": [
+            0.53,
+            0.718
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 36.0,
+        "best_lead_min_median": 14.7,
+        "detection_delay_min_median": 5.0,
+        "false_warnings_total": 308,
+        "false_warnings_per_case": 3.2,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 9
+      }
+    }
+  },
+  "tuned": {
+    "overall": {
+      "n": 9,
+      "failed": 0,
+      "top1": {
+        "k": 8,
+        "n": 9,
+        "rate": 0.889,
+        "ci95": [
+          0.565,
+          0.98
+        ]
+      },
+      "top3": {
+        "k": 8,
+        "n": 9,
+        "rate": 0.889,
+        "ci95": [
+          0.565,
+          0.98
+        ]
+      },
+      "top1_primary": {
+        "k": 7,
+        "n": 9,
+        "rate": 0.778,
+        "ci95": [
+          0.453,
+          0.937
+        ]
+      },
+      "no_root_cause": {
+        "k": 0,
+        "n": 9,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.299
+        ]
+      },
+      "wrong_top1": {
+        "k": 1,
+        "n": 9,
+        "rate": 0.111,
+        "ci95": [
+          0.02,
+          0.435
+        ]
+      },
+      "equipment_hit": {
+        "k": 8,
+        "n": 9,
+        "rate": 0.889,
+        "ci95": [
+          0.565,
+          0.98
+        ]
+      },
+      "detected": {
+        "k": 9,
+        "n": 9,
+        "rate": 1.0,
+        "ci95": [
+          0.701,
+          1.0
+        ]
+      },
+      "warned_before_first_alarm": {
+        "k": 5,
+        "n": 9,
+        "rate": 0.556,
+        "ci95": [
+          0.267,
+          0.811
+        ]
+      },
+      "warned_ahead_min_median": 12.0,
+      "warned_ahead_min_max": 44.0,
+      "best_lead_min_median": 38.0,
+      "detection_delay_min_median": 12.5,
+      "false_warnings_total": 21,
+      "false_warnings_per_case": 2.3,
+      "false_warnings_median": 2.0,
+      "pre_fault_episodes": 1
+    },
+    "by_type": {
+      "IDV1": {
+        "n": 2,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 11.5,
+        "warned_ahead_min_max": 12.0,
+        "best_lead_min_median": 39.8,
+        "detection_delay_min_median": 32.1,
+        "false_warnings_total": 4,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV2": {
+        "n": 1,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "top1_primary": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "detected": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 12.5,
+        "false_warnings_total": 0,
+        "false_warnings_per_case": 0.0,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV5": {
+        "n": 1,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 0,
+        "false_warnings_per_case": 0.0,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV6": {
+        "n": 2,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+            0.095,
+            0.905
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 41.5,
+        "warned_ahead_min_max": 44.0,
+        "best_lead_min_median": 41.5,
+        "detection_delay_min_median": 57.4,
+        "false_warnings_total": 10,
+        "false_warnings_per_case": 5.0,
+        "false_warnings_median": 5.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV2": {
+        "n": 2,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 11.3,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 6,
+        "false_warnings_per_case": 3.0,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 1
+      },
+      "XMV3": {
+        "n": 1,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 16.8,
+        "detection_delay_min_median": 5.2,
+        "false_warnings_total": 1,
+        "false_warnings_per_case": 1.0,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 0
+      }
+    },
+    "by_variant": {
+      "IDV1（100%）": {
+        "n": 2,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 11.5,
+        "warned_ahead_min_max": 12.0,
+        "best_lead_min_median": 39.8,
+        "detection_delay_min_median": 32.1,
+        "false_warnings_total": 4,
+        "false_warnings_per_case": 2.0,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV2（100%）": {
+        "n": 1,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "top1_primary": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "detected": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 12.5,
+        "false_warnings_total": 0,
+        "false_warnings_per_case": 0.0,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV5（100%）": {
+        "n": 1,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": null,
+        "detection_delay_min_median": 2.7,
+        "false_warnings_total": 0,
+        "false_warnings_per_case": 0.0,
+        "false_warnings_median": 0.0,
+        "pre_fault_episodes": 0
+      },
+      "IDV6（80%）": {
+        "n": 2,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+            0.095,
+            0.905
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 41.5,
+        "warned_ahead_min_max": 44.0,
+        "best_lead_min_median": 41.5,
+        "detection_delay_min_median": 57.4,
+        "false_warnings_total": 10,
+        "false_warnings_per_case": 5.0,
+        "false_warnings_median": 5.0,
+        "pre_fault_episodes": 0
+      },
+      "XMV2（100%）": {
+        "n": 2,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "warned_ahead_min_median": null,
+        "warned_ahead_min_max": null,
+        "best_lead_min_median": 11.3,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 6,
+        "false_warnings_per_case": 3.0,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 1
+      },
+      "XMV3（100%）": {
+        "n": 1,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 16.8,
+        "detection_delay_min_median": 5.2,
+        "false_warnings_total": 1,
+        "false_warnings_per_case": 1.0,
+        "false_warnings_median": 1.0,
+        "pre_fault_episodes": 0
+      }
+    },
+    "by_outcome": {
+      "恢复": {
+        "n": 6,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 6,
+          "rate": 0.833,
+          "ci95": [
+            0.436,
+            0.97
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 6,
+          "rate": 0.833,
+          "ci95": [
+            0.436,
+            0.97
+          ]
+        },
+        "top1_primary": {
+          "k": 4,
+          "n": 6,
+          "rate": 0.667,
+          "ci95": [
+            0.3,
+            0.903
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 6,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.39
+          ]
+        },
+        "wrong_top1": {
+          "k": 1,
+          "n": 6,
+          "rate": 0.167,
+          "ci95": [
+            0.03,
+            0.564
+          ]
+        },
+        "equipment_hit": {
+          "k": 5,
+          "n": 6,
+          "rate": 0.833,
+          "ci95": [
+            0.436,
+            0.97
+          ]
+        },
+        "detected": {
+          "k": 6,
+          "n": 6,
+          "rate": 1.0,
+          "ci95": [
+            0.61,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 4,
+          "n": 6,
+          "rate": 0.667,
+          "ci95": [
+            0.3,
+            0.903
+          ]
+        },
+        "warned_ahead_min_median": 25.5,
+        "warned_ahead_min_max": 44.0,
+        "best_lead_min_median": 40.2,
+        "detection_delay_min_median": 32.1,
+        "false_warnings_total": 14,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 2.0,
+        "pre_fault_episodes": 0
+      },
+      "紧急停车": {
+        "n": 3,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "top3": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "top1_primary": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "no_root_cause": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "wrong_top1": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.562
+          ]
+        },
+        "equipment_hit": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_before_first_alarm": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "warned_ahead_min_median": 3.0,
+        "warned_ahead_min_max": 3.0,
+        "best_lead_min_median": 11.3,
+        "detection_delay_min_median": 0.5,
+        "false_warnings_total": 7,
+        "false_warnings_per_case": 2.3,
+        "false_warnings_median": 3.0,
+        "pre_fault_episodes": 1
+      }
+    }
+  },
+  "run": {
+    "build_hours": 0.001,
+    "name": "manca-eval-full",
+    "line": "rules",
+    "rows_file": "runs/bench/manca-eval-full/rows.jsonl",
+    "already_done": 0,
+    "new": 300,
+    "hours": 0.006,
+    "seed": 2026,
+    "sample_per_type": 0
+  },
+  "normal": {
+    "runs": [
+      {
+        "run": 1,
+        "hours": 75,
+        "alarms": 1702,
+        "warnings": 93,
+        "per_hour": [
+          2,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          3,
+          0,
+          1,
+          2,
+          4,
+          4,
+          1,
+          4,
+          1,
+          1,
+          3,
+          1,
+          0,
+          4,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          3,
+          0,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          0,
+          4,
+          3,
+          0,
+          3,
+          1,
+          0,
+          1,
+          2
+        ],
+        "by_tag": {
+          "XME-039": 11,
+          "XME-036": 9,
+          "XME-069": 7,
+          "XME-031": 7,
+          "XME-038": 6,
+          "XME-061": 6,
+          "XME-064": 5,
+          "XME-072": 5,
+          "XME-025": 5,
+          "XME-040": 4,
+          "XME-032": 4,
+          "XME-055": 4,
+          "XME-073": 3,
+          "XME-063": 3,
+          "XME-060": 3,
+          "XME-033": 3,
+          "XME-062": 2,
+          "XME-023": 2,
+          "XME-027": 1,
+          "XME-057": 1,
+          "XME-067": 1,
+          "XME-026": 1
+        }
+      },
+      {
+        "run": 2,
+        "hours": 75,
+        "alarms": 1709,
+        "warnings": 93,
+        "per_hour": [
+          2,
+          1,
+          3,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          3,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0,
+          4,
+          1,
+          0,
+          1,
+          4,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2
+        ],
+        "by_tag": {
+          "XME-025": 7,
+          "XME-039": 7,
+          "XME-072": 6,
+          "XME-027": 6,
+          "XME-063": 6,
+          "XME-073": 6,
+          "XME-064": 6,
+          "XME-038": 5,
+          "XME-057": 5,
+          "XME-055": 5,
+          "XME-026": 5,
+          "XME-032": 4,
+          "XME-033": 3,
+          "XME-041": 3,
+          "XME-067": 3,
+          "XME-036": 3,
+          "XME-040": 3,
+          "XME-060": 2,
+          "XME-062": 2,
+          "XME-023": 2,
+          "XME-031": 2,
+          "XME-061": 1,
+          "XME-069": 1
+        }
+      },
+      {
+        "run": 3,
+        "hours": 75,
+        "alarms": 1691,
+        "warnings": 106,
+        "per_hour": [
+          2,
+          3,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          3,
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1,
+          0,
+          1,
+          3,
+          1,
+          3,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          5,
+          3,
+          0,
+          1,
+          3,
+          1,
+          2,
+          1,
+          4,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1,
+          0,
+          1,
+          3,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          2
+        ],
+        "by_tag": {
+          "XME-039": 11,
+          "XME-026": 10,
+          "XME-073": 8,
+          "XME-064": 8,
+          "XME-031": 7,
+          "XME-032": 6,
+          "XME-040": 5,
+          "XME-061": 5,
+          "XME-060": 4,
+          "XME-041": 4,
+          "XME-072": 4,
+          "XME-055": 4,
+          "XME-025": 3,
+          "XME-038": 3,
+          "XME-057": 3,
+          "XME-067": 3,
+          "XME-036": 3,
+          "XME-062": 3,
+          "XME-027": 3,
+          "XME-063": 3,
+          "XME-069": 2,
+          "XME-033": 2,
+          "XME-023": 1,
+          "XME-024": 1
+        }
+      }
+    ],
+    "hours": 225,
+    "alarms": 5102,
+    "warnings": 292,
+    "per_hour": 1.3,
+    "per_hour_median": 1.0,
+    "top_tags": [
+      {
+        "tag": "XME-039",
+        "desc": "产品 F 组分（XMEAS 39）",
+        "warnings": 29
+      },
+      {
+        "tag": "XME-064",
+        "desc": "E 进料 C 组分（XMEAS 64）",
+        "warnings": 19
+      },
+      {
+        "tag": "XME-073",
+        "desc": "A 和 C 进料 F 组分（XMEAS 73）",
+        "warnings": 17
+      },
+      {
+        "tag": "XME-031",
+        "desc": "放空气 C 组分（XMEAS 31）",
+        "warnings": 16
+      },
+      {
+        "tag": "XME-026",
+        "desc": "反应器进料 D 组分（XMEAS 26）",
+        "warnings": 16
+      },
+      {
+        "tag": "XME-036",
+        "desc": "放空气 H 组分（XMEAS 36）",
+        "warnings": 15
+      },
+      {
+        "tag": "XME-072",
+        "desc": "A 和 C 进料 E 组分（XMEAS 72）",
+        "warnings": 15
+      },
+      {
+        "tag": "XME-025",
+        "desc": "反应器进料 C 组分（XMEAS 25）",
+        "warnings": 15
+      },
+      {
+        "tag": "XME-038",
+        "desc": "产品 E 组分（XMEAS 38）",
+        "warnings": 14
+      },
+      {
+        "tag": "XME-032",
+        "desc": "放空气 D 组分（XMEAS 32）",
+        "warnings": 14
+      }
+    ],
+    "minutes": 0.8
+  },
+  "analysis_params": {
+    "forecast_window_min": 15,
+    "forecast_horizon_min": 60,
+    "warning_horizon_min": 30,
+    "replay_lookback_min": 45,
+    "replay_every_min": 1,
+    "minutes_after_first_alarm": 15,
+    "episode_gap_s": 3600,
+    "rootcause_lookback_min": 60,
+    "rootcause_baseline_min": 45,
+    "rootcause_sustain_samples": 18,
+    "default_episode": "first",
+    "manual": "tep_alarm_response_manual.md"
+  },
+  "generated": "2026-11-28 06:37"
+}

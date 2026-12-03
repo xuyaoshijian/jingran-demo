@@ -1,0 +1,330 @@
+{
+  "command": "python scripts/eval_warnings.py S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3",
+  "git_commit": "bcfaa9d",
+  "params": {
+    "MIN_T_STAT": 6.0,
+    "DECELERATION_RATIO": 0.7,
+    "DECELERATION_CHECK": true,
+    "SKIP_ESCALATION": true,
+    "MIN_DEVIATION_SD": 3.0
+  },
+  "cases": {
+    "S1": {
+      "at": "2026-11-20 10:12:25",
+      "episode_start": "2026-11-20 10:02:25",
+      "confirmed": [
+        {
+          "tag": "TT-104",
+          "desc": "冷却水回水温度",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:04:25",
+          "alarm_at": "2026-11-20 10:05:10",
+          "lead_min": 0.8,
+          "predicted_eta_min": 9.9
+        },
+        {
+          "tag": "PT-102",
+          "desc": "塔顶压力",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:05:25",
+          "alarm_at": "2026-11-20 10:07:55",
+          "lead_min": 2.5,
+          "predicted_eta_min": 16.4
+        },
+        {
+          "tag": "TT-102",
+          "desc": "塔顶温度",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:07:25",
+          "alarm_at": "2026-11-20 10:12:15",
+          "lead_min": 4.8,
+          "predicted_eta_min": 10.6
+        }
+      ],
+      "not_followed_by_alarm": [
+        {
+          "tag": "LT-103",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:11:25"
+        }
+      ],
+      "warned_before_first_alarm": false,
+      "best_lead_before_first_alarm_min": null
+    },
+    "S2": {
+      "at": "2026-11-20 10:16:40",
+      "episode_start": "2026-11-20 10:06:40",
+      "confirmed": [
+        {
+          "tag": "FT-101",
+          "desc": "进料泵出口流量",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:03:40",
+          "alarm_at": "2026-11-20 10:06:40",
+          "lead_min": 3.0,
+          "predicted_eta_min": 14.6
+        },
+        {
+          "tag": "II-101",
+          "desc": "进料泵电机电流",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:05:40",
+          "alarm_at": "2026-11-20 10:10:35",
+          "lead_min": 4.9,
+          "predicted_eta_min": 13.6
+        },
+        {
+          "tag": "TT-101",
+          "desc": "预热器出口温度",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:05:40",
+          "alarm_at": "2026-11-20 10:09:45",
+          "lead_min": 4.1,
+          "predicted_eta_min": 17.2
+        },
+        {
+          "tag": "TT-103",
+          "desc": "塔底温度",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:09:40",
+          "alarm_at": "2026-11-20 10:18:30",
+          "lead_min": 8.8,
+          "predicted_eta_min": 18.9
+        }
+      ],
+      "not_followed_by_alarm": [
+        {
+          "tag": "PDT-101",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:08:40"
+        },
+        {
+          "tag": "LT-102",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:13:40"
+        }
+      ],
+      "warned_before_first_alarm": true,
+      "best_lead_before_first_alarm_min": 4.9
+    },
+    "S3": {
+      "at": "2026-11-20 10:11:20",
+      "episode_start": "2026-11-20 10:01:20",
+      "confirmed": [
+        {
+          "tag": "TT-103",
+          "desc": "塔底温度",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:06:20",
+          "alarm_at": "2026-11-20 10:11:30",
+          "lead_min": 5.2,
+          "predicted_eta_min": 16.2
+        }
+      ],
+      "not_followed_by_alarm": [],
+      "warned_before_first_alarm": false,
+      "best_lead_before_first_alarm_min": null
+    },
+    "S4": {
+      "at": "2026-11-20 10:26:15",
+      "episode_start": "2026-11-20 10:16:15",
+      "confirmed": [
+        {
+          "tag": "LT-101",
+          "desc": "进料缓冲罐液位",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:06:15",
+          "alarm_at": "2026-11-20 10:16:15",
+          "lead_min": 10.0,
+          "predicted_eta_min": 15.7
+        },
+        {
+          "tag": "II-101",
+          "desc": "进料泵电机电流",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:20:15",
+          "alarm_at": "2026-11-20 10:21:20",
+          "lead_min": 1.1,
+          "predicted_eta_min": 10.2
+        },
+        {
+          "tag": "FT-101",
+          "desc": "进料泵出口流量",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:20:15",
+          "alarm_at": "2026-11-20 10:23:10",
+          "lead_min": 2.9,
+          "predicted_eta_min": 16.6
+        },
+        {
+          "tag": "TT-101",
+          "desc": "预热器出口温度",
+          "alarm": "H",
+          "warned_at": "2026-11-20 10:22:15",
+          "alarm_at": "2026-11-20 10:26:35",
+          "lead_min": 4.3,
+          "predicted_eta_min": 18.6
+        }
+      ],
+      "not_followed_by_alarm": [
+        {
+          "tag": "PDT-101",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:25:15"
+        }
+      ],
+      "warned_before_first_alarm": true,
+      "best_lead_before_first_alarm_min": 10.0
+    },
+    "S5": {
+      "at": "2026-11-20 10:21:20",
+      "episode_start": "2026-11-20 10:11:20",
+      "confirmed": [
+        {
+          "tag": "LT-102",
+          "desc": "塔底液位",
+          "alarm": "L",
+          "warned_at": "2026-11-20 10:05:20",
+          "alarm_at": "2026-11-20 10:11:20",
+          "lead_min": 6.0,
+          "predicted_eta_min": 15.4
+        }
+      ],
+      "not_followed_by_alarm": [],
+      "warned_before_first_alarm": true,
+      "best_lead_before_first_alarm_min": 6.0
+    },
+    "MANCA-T01-IDV1": {
+      "at": "2026-11-21 01:47:20",
+      "episode_start": "2026-11-21 01:32:20",
+      "confirmed": [
+        {
+          "tag": "XME-025",
+          "desc": "反应器进料 C 组分（XMEAS 25）",
+          "alarm": "H",
+          "warned_at": "2026-11-21 01:21:20",
+          "alarm_at": "2026-11-21 01:36:10",
+          "lead_min": 14.8,
+          "predicted_eta_min": 14.5
+        },
+        {
+          "tag": "XME-031",
+          "desc": "放空气 C 组分（XMEAS 31）",
+          "alarm": "H",
+          "warned_at": "2026-11-21 01:26:20",
+          "alarm_at": "2026-11-21 01:32:20",
+          "lead_min": 6.0,
+          "predicted_eta_min": 19.5
+        },
+        {
+          "tag": "XME-023",
+          "desc": "反应器进料 A 组分（XMEAS 23）",
+          "alarm": "L",
+          "warned_at": "2026-11-21 01:27:20",
+          "alarm_at": "2026-11-21 02:04:10",
+          "lead_min": 36.8,
+          "predicted_eta_min": 27.0
+        },
+        {
+          "tag": "XME-029",
+          "desc": "放空气 A 组分（XMEAS 29）",
+          "alarm": "L",
+          "warned_at": "2026-11-21 01:36:20",
+          "alarm_at": "2026-11-21 02:14:20",
+          "lead_min": 38.0,
+          "predicted_eta_min": 28.4
+        }
+      ],
+      "not_followed_by_alarm": [
+        {
+          "tag": "XME-068",
+          "alarm": "L",
+          "warned_at": "2026-11-21 01:09:20"
+        },
+        {
+          "tag": "XME-070",
+          "alarm": "H",
+          "warned_at": "2026-11-21 01:11:20"
+        }
+      ],
+      "warned_before_first_alarm": true,
+      "best_lead_before_first_alarm_min": 36.8
+    },
+    "MANCA-T10-IDV6": {
+      "at": "2026-11-21 02:07:00",
+      "episode_start": "2026-11-21 01:52:00",
+      "confirmed": [
+        {
+          "tag": "XMV-003",
+          "desc": "A 进料阀（XMV 3）",
+          "alarm": "H",
+          "warned_at": "2026-11-21 01:13:00",
+          "alarm_at": "2026-11-21 01:52:00",
+          "lead_min": 39.0,
+          "predicted_eta_min": 28.8
+        }
+      ],
+      "not_followed_by_alarm": [
+        {
+          "tag": "XME-001",
+          "alarm": "L",
+          "warned_at": "2026-11-21 01:07:00"
+        },
+        {
+          "tag": "XME-010",
+          "alarm": "L",
+          "warned_at": "2026-11-21 01:15:00"
+        },
+        {
+          "tag": "XMV-006",
+          "alarm": "L",
+          "warned_at": "2026-11-21 01:16:00"
+        }
+      ],
+      "warned_before_first_alarm": true,
+      "best_lead_before_first_alarm_min": 39.0
+    },
+    "MANCA-T11-XMV3": {
+      "at": "2026-11-24 19:35:10",
+      "episode_start": "2026-11-24 19:20:10",
+      "confirmed": [
+        {
+          "tag": "XMV-003",
+          "desc": "A 进料阀（XMV 3）",
+          "alarm": "L",
+          "warned_at": "2026-11-24 19:17:10",
+          "alarm_at": "2026-11-24 19:20:10",
+          "lead_min": 3.0,
+          "predicted_eta_min": 26.1
+        },
+        {
+          "tag": "XME-001",
+          "desc": "A 进料流量（XMEAS 1）",
+          "alarm": "L",
+          "warned_at": "2026-11-24 19:18:10",
+          "alarm_at": "2026-11-24 19:20:30",
+          "lead_min": 2.3,
+          "predicted_eta_min": 21.3
+        },
+        {
+          "tag": "XME-010",
+          "desc": "放空流量（XMEAS 10）",
+          "alarm": "L",
+          "warned_at": "2026-11-24 19:30:10",
+          "alarm_at": "2026-11-24 19:47:00",
+          "lead_min": 16.8,
+          "predicted_eta_min": 24.5
+        }
+      ],
+      "not_followed_by_alarm": [
+        {
+          "tag": "XMV-006",
+          "alarm": "L",
+          "warned_at": "2026-11-24 19:30:10"
+        }
+      ],
+      "warned_before_first_alarm": true,
+      "best_lead_before_first_alarm_min": 3.0
+    }
+  }
+}

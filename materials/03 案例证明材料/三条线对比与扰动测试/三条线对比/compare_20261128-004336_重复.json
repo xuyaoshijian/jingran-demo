@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "command": "alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3",
+    "started": "2026-11-28 00:43:36",
+    "finished": "2026-11-28 00:49:46",
+    "git_commit": "70d6d9f",
+    "llm": {
+      "url": "http://127.0.0.1:8020/v1",
+      "model": "gemma-4-31b"
+    },
+    "data_dir": "<仓库目录>\\data\\generated",
+    "runs_dir": "<仓库目录>\\runs"
+  },
+  "summary": {
+    "纯规则": {
+      "模拟装置": {
+        "n": 5,
+        "top1": 5,
+        "top3": 5,
+        "review_passed": 5,
+        "reviewed": 5,
+        "seconds_total": 2.3
+      },
+      "TEP 报警管理数据集（Manca）": {
+        "n": 3,
+        "top1": 3,
+        "top3": 3,
+        "review_passed": 3,
+        "reviewed": 3,
+        "seconds_total": 3.6
+      }
+    },
+    "纯大模型": {
+      "模拟装置": {
+        "n": 5,
+        "top1": 2,
+        "top3": 4,
+        "review_passed": 0,
+        "reviewed": 0,
+        "seconds_total": 36.9
+      },
+      "TEP 报警管理数据集（Manca）": {
+        "n": 3,
+        "top1": 3,
+        "top3": 3,
+        "review_passed": 0,
+        "reviewed": 0,
+        "seconds_total": 23.7
+      }
+    },
+    "本系统": {
+      "模拟装置": {
+        "n": 5,
+        "top1": 5,
+        "top3": 5,
+        "review_passed": 5,
+        "reviewed": 5,
+        "seconds_total": 156.0
+      },
+      "TEP 报警管理数据集（Manca）": {
+        "n": 3,
+        "top1": 3,
+        "top3": 3,
+        "review_passed": 3,
+        "reviewed": 3,
+        "seconds_total": 148.2
+      }
+    }
+  },
+  "rows": [
+    {
+      "scenario": "S1",
+      "dataset": "sim",
+      "line": "纯规则",
+      "at": "2026-11-20 10:12:25",
+      "truth": [
+        "FT-103"
+      ],
+      "predicted": [
+        "FT-103",
+        "TT-104",
+        "PT-102"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 6,
+      "disposal_by": "rules",
+      "seconds": 0.2,
+      "run_dir": "<仓库目录>\\runs\\20261128-004336_S1_rules",
+      "error": null
+    },
+    {
+      "scenario": "S1",
+      "dataset": "sim",
+      "line": "纯大模型",
+      "at": "2026-11-20 10:12:25",
+      "truth": [
+        "FT-103"
+      ],
+      "predicted": [
+        "FT-103",
+        "AI-101",
+        "TT-104"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 6.6,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_S1.json",
+      "error": null
+    },
+    {
+      "scenario": "S1",
+      "dataset": "sim",
+      "line": "本系统",
+      "at": "2026-11-20 10:12:25",
+      "truth": [
+        "FT-103"
+      ],
+      "predicted": [
+        "FT-103",
+        "TT-104",
+        "PT-102"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 3,
+      "disposal_by": "llm",
+      "seconds": 36.6,
+      "run_dir": "<仓库目录>\\runs\\20261128-004346_S1_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "S2",
+      "dataset": "sim",
+      "line": "纯规则",
+      "at": "2026-11-20 10:16:40",
+      "truth": [
+        "FT-101"
+      ],
+      "predicted": [
+        "FT-101",
+        "TT-101",
+        "II-101"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 6,
+      "disposal_by": "rules",
+      "seconds": 0.5,
+      "run_dir": "<仓库目录>\\runs\\20261128-004419_S2_rules",
+      "error": null
+    },
+    {
+      "scenario": "S2",
+      "dataset": "sim",
+      "line": "纯大模型",
+      "at": "2026-11-20 10:16:40",
+      "truth": [
+        "FT-101"
+      ],
+      "predicted": [
+        "AI-101",
+        "FT-101",
+        "LT-101"
+      ],
+      "top1": false,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 7.9,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_S2.json",
+      "error": null
+    },
+    {
+      "scenario": "S2",
+      "dataset": "sim",
+      "line": "本系统",
+      "at": "2026-11-20 10:16:40",
+      "truth": [
+        "FT-101"
+      ],
+      "predicted": [
+        "FT-101",
+        "II-101",
+        "TT-101"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 3,
+      "disposal_by": "llm",
+      "seconds": 31.1,
+      "run_dir": "<仓库目录>\\runs\\20261128-004427_S2_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "S3",
+      "dataset": "sim",
+      "line": "纯规则",
+      "at": "2026-11-20 10:11:20",
+      "truth": [
+        "FT-102"
+      ],
+      "predicted": [
+        "FT-102",
+        "TT-101",
+        "TT-103"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 6,
+      "disposal_by": "rules",
+      "seconds": 0.5,
+      "run_dir": "<仓库目录>\\runs\\20261128-004459_S3_rules",
+      "error": null
+    },
+    {
+      "scenario": "S3",
+      "dataset": "sim",
+      "line": "纯大模型",
+      "at": "2026-11-20 10:11:20",
+      "truth": [
+        "FT-102"
+      ],
+      "predicted": [
+        "AI-101",
+        "FT-102",
+        "TT-101"
+      ],
+      "top1": false,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 7.3,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_S3.json",
+      "error": null
+    },
+    {
+      "scenario": "S3",
+      "dataset": "sim",
+      "line": "本系统",
+      "at": "2026-11-20 10:11:20",
+      "truth": [
+        "FT-102"
+      ],
+      "predicted": [
+        "FT-102",
+        "TT-101",
+        "TT-103"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "llm",
+      "seconds": 30.1,
+      "run_dir": "<仓库目录>\\runs\\20261128-004506_S3_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "S4",
+      "dataset": "sim",
+      "line": "纯规则",
+      "at": "2026-11-20 10:26:15",
+      "truth": [
+        "LT-101"
+      ],
+      "predicted": [
+        "LT-101",
+        "FT-101",
+        "TT-101"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 6,
+      "disposal_by": "rules",
+      "seconds": 0.6,
+      "run_dir": "<仓库目录>\\runs\\20261128-004536_S4_rules",
+      "error": null
+    },
+    {
+      "scenario": "S4",
+      "dataset": "sim",
+      "line": "纯大模型",
+      "at": "2026-11-20 10:26:15",
+      "truth": [
+        "LT-101"
+      ],
+      "predicted": [
+        "LT-101",
+        "AI-101",
+        "FT-101"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 7.4,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_S4.json",
+      "error": null
+    },
+    {
+      "scenario": "S4",
+      "dataset": "sim",
+      "line": "本系统",
+      "at": "2026-11-20 10:26:15",
+      "truth": [
+        "LT-101"
+      ],
+      "predicted": [
+        "LT-101",
+        "FT-101",
+        "TT-101"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "llm",
+      "seconds": 36.4,
+      "run_dir": "<仓库目录>\\runs\\20261128-004544_S4_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "S5",
+      "dataset": "sim",
+      "line": "纯规则",
+      "at": "2026-11-20 10:21:20",
+      "truth": [
+        "LT-102"
+      ],
+      "predicted": [
+        "LT-102"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "rules",
+      "seconds": 0.5,
+      "run_dir": "<仓库目录>\\runs\\20261128-004621_S5_rules",
+      "error": null
+    },
+    {
+      "scenario": "S5",
+      "dataset": "sim",
+      "line": "纯大模型",
+      "at": "2026-11-20 10:21:20",
+      "truth": [
+        "LT-102"
+      ],
+      "predicted": [
+        "AI-101",
+        "FT-101",
+        "LT-101"
+      ],
+      "top1": false,
+      "top3": false,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 7.7,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_S5.json",
+      "error": null
+    },
+    {
+      "scenario": "S5",
+      "dataset": "sim",
+      "line": "本系统",
+      "at": "2026-11-20 10:21:20",
+      "truth": [
+        "LT-102"
+      ],
+      "predicted": [
+        "LT-102"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 2,
+      "disposal_by": "llm",
+      "seconds": 21.8,
+      "run_dir": "<仓库目录>\\runs\\20261128-004629_S5_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T01-IDV1",
+      "dataset": "tep_manca",
+      "line": "纯规则",
+      "at": "2026-11-21 01:47:20",
+      "truth": [
+        "XME-068",
+        "XME-070",
+        "XME-004",
+        "XMV-004"
+      ],
+      "predicted": [
+        "XME-068",
+        "XMV-006",
+        "XME-016"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 6,
+      "disposal_by": "rules",
+      "seconds": 1.4,
+      "run_dir": "<仓库目录>\\runs\\20261128-004651_MANCA-T01-IDV1_rules",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T01-IDV1",
+      "dataset": "tep_manca",
+      "line": "纯大模型",
+      "at": "2026-11-21 01:47:20",
+      "truth": [
+        "XME-068",
+        "XME-070",
+        "XME-004",
+        "XMV-004"
+      ],
+      "predicted": [
+        "XME-070",
+        "XME-025",
+        "XMV-004"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 8.4,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_MANCA-T01-IDV1.json",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T01-IDV1",
+      "dataset": "tep_manca",
+      "line": "本系统",
+      "at": "2026-11-21 01:47:20",
+      "truth": [
+        "XME-068",
+        "XME-070",
+        "XME-004",
+        "XMV-004"
+      ],
+      "predicted": [
+        "XME-068",
+        "XMV-006",
+        "XME-016"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "llm",
+      "seconds": 42.7,
+      "run_dir": "<仓库目录>\\runs\\20261128-004701_MANCA-T01-IDV1_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T10-IDV6",
+      "dataset": "tep_manca",
+      "line": "纯规则",
+      "at": "2026-11-21 02:07:00",
+      "truth": [
+        "XME-001",
+        "XMV-003"
+      ],
+      "predicted": [
+        "XME-001",
+        "XMV-003",
+        "XME-016"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "rules",
+      "seconds": 0.6,
+      "run_dir": "<仓库目录>\\runs\\20261128-004743_MANCA-T10-IDV6_rules",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T10-IDV6",
+      "dataset": "tep_manca",
+      "line": "纯大模型",
+      "at": "2026-11-21 02:07:00",
+      "truth": [
+        "XME-001",
+        "XMV-003"
+      ],
+      "predicted": [
+        "XMV-003",
+        "XMV-003",
+        "XME-001"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 7.4,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_MANCA-T10-IDV6.json",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T10-IDV6",
+      "dataset": "tep_manca",
+      "line": "本系统",
+      "at": "2026-11-21 02:07:00",
+      "truth": [
+        "XME-001",
+        "XMV-003"
+      ],
+      "predicted": [
+        "XME-001",
+        "XMV-003",
+        "XME-016"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "llm",
+      "seconds": 45.7,
+      "run_dir": "<仓库目录>\\runs\\20261128-004751_MANCA-T10-IDV6_jiuwen-llm",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T11-XMV3",
+      "dataset": "tep_manca",
+      "line": "纯规则",
+      "at": "2026-11-24 19:35:10",
+      "truth": [
+        "XMV-003",
+        "XME-001"
+      ],
+      "predicted": [
+        "XMV-003",
+        "XME-001",
+        "XME-016"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "rules",
+      "seconds": 1.6,
+      "run_dir": "<仓库目录>\\runs\\20261128-004837_MANCA-T11-XMV3_rules",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T11-XMV3",
+      "dataset": "tep_manca",
+      "line": "纯大模型",
+      "at": "2026-11-24 19:35:10",
+      "truth": [
+        "XMV-003",
+        "XME-001"
+      ],
+      "predicted": [
+        "XMV-003",
+        "XME-001",
+        "XME-001"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": null,
+      "actions": null,
+      "disposal_by": null,
+      "seconds": 7.9,
+      "run_dir": "<仓库目录>\\runs\\compare_20261128-004336\\llm_only_MANCA-T11-XMV3.json",
+      "error": null
+    },
+    {
+      "scenario": "MANCA-T11-XMV3",
+      "dataset": "tep_manca",
+      "line": "本系统",
+      "at": "2026-11-24 19:35:10",
+      "truth": [
+        "XMV-003",
+        "XME-001"
+      ],
+      "predicted": [
+        "XMV-003",
+        "XME-001",
+        "XME-016"
+      ],
+      "top1": true,
+      "top3": true,
+      "review_passed": true,
+      "actions": 4,
+      "disposal_by": "llm",
+      "seconds": 59.8,
+      "run_dir": "<仓库目录>\\runs\\20261128-004847_MANCA-T11-XMV3_jiuwen-llm",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>大模型说明 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../index.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AF%B4%E6%98%8E.md">原文 md</a></nav><main><h1>大模型：依赖说明（通用模型，不自研）</h1>
+<p>本作品<strong>没有自研或微调垂域模型</strong>，只依赖一个通用大模型。按 11/23 培训的说明，通用大模型不提交模型文件，这里写清来源、用途、部署方式和评测。</p>
+<h2>用途：模型做什么、不做什么</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>环节</th>
+<th>模型做的事</th>
+<th>不交给模型的事</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预警</td>
+<td>把工具结果写成给操作员的 3–5 句话</td>
+<td>统计、事件划分、趋势外推</td>
+</tr>
+<tr>
+<td>根因</td>
+<td>调 <code>get_trend</code>、<code>get_tag_info</code>、<code>query_data</code> 核对算法给出的候选，写判断理由</td>
+<td>偏离起点、打分排序</td>
+</tr>
+<tr>
+<td>处置</td>
+<td>检索手册、按“立即 / 短期 / 跟踪”组织建议并引用章节</td>
+<td>编造手册没有的步骤</td>
+</tr>
+<tr>
+<td>审核</td>
+<td>不用模型，全部是确定性检查</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>没有模型服务时可以用规则模式运行，结论相同，只是文字是模板生成的。</p>
+<h2>接入方式</h2>
+<ul>
+<li>所有模型调用都经过 openJiuwen 的 Model 客户端（<code>openjiuwen.core.foundation.llm.Model</code>），走 OpenAI 兼容接口。</li>
+<li>配置用 openJiuwen 的变量名：</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>变量</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>API_BASE</code></td>
+<td>模型服务地址，如 <code>http://&lt;910B 节点&gt;:8000/v1</code></td>
+</tr>
+<tr>
+<td><code>API_KEY</code></td>
+<td>服务密钥（本地服务可留空）</td>
+</tr>
+<tr>
+<td><code>MODEL_NAME</code></td>
+<td>模型名</td>
+</tr>
+<tr>
+<td><code>MODEL_PROVIDER</code></td>
+<td><code>OpenAI</code>（OpenAI 兼容）</td>
+</tr>
+<tr>
+<td><code>LLM_SSL_VERIFY</code></td>
+<td>自签证书时设 <code>false</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2>已验证的模型</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>环境</th>
+<th>模型</th>
+<th>服务</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开发机（本地 GPU）</td>
+<td>Gemma 4 31B</td>
+<td>llama.cpp（OpenAI 兼容接口）</td>
+<td>2026-11-24 用 openJiuwen 编排跑 S1–S5：根因首位命中 5/5，审核 5/5，5 个场景共 162 秒。2026-11-28 三条线对比（8 个工况）：首要根因 8/8、审核 8/8，单事件 21.9–59.5 秒，主案例 59.5 秒（<code>deliverables/eval/三条线对比/</code>）</td>
+</tr>
+<tr>
+<td>昇腾 910B</td>
+<td>尚未取得 910B 算力</td>
+<td>计划用 vLLM-Ascend 或 MindIE</td>
+<td>取得后按复跑清单实测：<code>alarmagent eval --jiuwen</code> 结果、单事件时延、显存占用、<code>npu-smi info</code> 截图。在此之前，所有大模型结果都来自上一行的开发机</td>
+</tr>
+</tbody>
+</table></div>
+<p>910B 上怎么复跑、留哪些证据、机时怎么控制，见 <a href="910B%E5%A4%8D%E8%B7%91%E6%B8%85%E5%8D%95.html">910B复跑清单.md</a>。</p>
+<h2>昇腾算力：现状、差距和补齐路径（截至 2026-11-30）</h2>
+<p>FAQ 要求“基于昇腾算力完成开发”。我们如实说明目前的情况。</p>
+<p><strong>现状</strong></p>
+<ul>
+<li>大模型现在跑在开发机上：llama.cpp b11429，Gemma 4 31B（Q4_K_M 量化），单张 RTX 5090（32 GB），上下文 32768，OpenAI 兼容接口。上表和《演示口径》里所有大模型模式的结果都来自这台机器。</li>
+<li>系统本身与硬件无关：模型只通过 openJiuwen 的 Model 客户端、按 OpenAI 兼容接口调用，换成 910B 上的服务只改 <code>.env</code> 里的 <code>API_BASE</code>、<code>MODEL_NAME</code> 两项，代码不改。</li>
+<li>规则模式不用模型，评测和演示都可以在任何机器上复现（291 个工况的正式评测就是规则模式）。</li>
+<li>910B 算力已由队员申请（任务卡 #12），截至提交时还没有到位。机下准备已经做完：复跑清单（PR #31）；队员按清单第 0 节准备机下事项，本机规则模式冒烟 5/5，主案例复现首要根因 XMV-003（0.773），见 #12 的 11/28 进展。</li>
+</ul>
+<p><strong>差距</strong></p>
+<ul>
+<li>还没有在昇腾上运行的证据：<code>npu-smi info</code> 截图、模型服务日志、910B 上主案例的耗时和结果、和开发机结果的对比。</li>
+<li>910B 上用哪个模型还没最终定：优先昇腾生态已适配、支持工具调用的开源模型（如 Qwen、DeepSeek 系列），以实际能部署的为准。</li>
+<li>开发机上的主案例耗时 59.5 秒，刚好在蓝图“≤ 60 秒”的指标内，余量很小；换硬件和模型后要重新测。</li>
+</ul>
+<p><strong>补齐路径</strong>（拿到 910B 后按 <a href="910B%E5%A4%8D%E8%B7%91%E6%B8%85%E5%8D%95.html">910B复跑清单.md</a> 执行，约 4 小时机时）</p>
+<ol>
+<li>环境检查：<code>npu-smi info</code>、驱动和 CANN 版本（清单第 1 节）。</li>
+<li>起模型服务：首选 vLLM-Ascend，备选 MindIE；冒烟通过再往下（第 2 节）。</li>
+<li>跑主案例：大模型模式分析 MANCA-T11-XMV3，记录耗时、模型调用次数，和开发机的 59.5 秒对比（第 3 节）。</li>
+<li>可选：三条线对比全量复跑（第 4 节）。</li>
+<li>留证据、停服务：截图、日志、结果 JSON 存进 <code>deliverables/llm/910B/</code>，更新本节和上表（第 5、7 节）。</li>
+<li>止损：任何一步超时就停，按清单第 6 节记录原因，不占用更多机时。</li>
+</ol>
+<p>到手前，演示和评测都用开发机的结果，文档里统一这样写；到手后补上证据，不改其他结论。</p>
+<h2>选型要求</h2>
+<ul>
+<li>支持原生工具调用（function calling）和较长上下文（≥ 16K）。</li>
+<li>中文能力好；优先昇腾生态已适配的开源模型（如 Qwen、DeepSeek 系列，以 910B 上实际部署的为准）。</li>
+<li>关闭思考输出（<code>ALARM_LLM_NO_THINKING=1</code>，默认开启），减少时延。</li>
+</ul>
+</main></body></html>
