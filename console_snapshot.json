@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03 05:11",
+ "built": "2026-12-03 06:52",
  "case": "MANCA-T11-XMV3",
  "tools": [
   {
@@ -439,7 +439,7 @@
      "priority_mix_high_medium_low": "约 5% / 15% / 80%"
     }
    },
-   "ms": 15
+   "ms": 13
   },
   "list_episodes": {
    "code": 0,
@@ -490,7 +490,7 @@
     "page": 1,
     "page_size": 50
    },
-   "ms": 8
+   "ms": 9
   },
   "forecast_limits": {
    "code": 0,
@@ -585,7 +585,7 @@
      "predicted_eta_min": 26.1
     }
    },
-   "ms": 518
+   "ms": 505
   },
   "rank_root_causes": {
    "code": 0,
@@ -906,7 +906,7 @@
     ],
     "method": "偏离起点（基线 z>4 持续 30 秒）+ 工艺影响图上下游覆盖 + 先后顺序一致性"
    },
-   "ms": 17
+   "ms": 19
   },
   "get_trend": {
    "code": 0,
@@ -2809,7 +2809,7 @@
      }
     }
    },
-   "ms": 32
+   "ms": 35
   },
   "get_tag_info": {
    "code": 0,
@@ -2833,7 +2833,7 @@
      }
     ]
    },
-   "ms": 2
+   "ms": 1
   },
   "search_procedures": {
    "code": 0,
@@ -2854,7 +2854,7 @@
      "score": 8.93
     }
    ],
-   "ms": 4
+   "ms": 3
   },
   "get_procedure": {
    "code": 0,
@@ -2900,7 +2900,7 @@
      "score": 7.61
     }
    ],
-   "ms": 21
+   "ms": 22
   },
   "query_data": {
    "code": 0,
@@ -2968,7 +2968,7 @@
     "total_rows": 10,
     "truncated": false
    },
-   "ms": 345
+   "ms": 260
   }
  },
  "testset": {

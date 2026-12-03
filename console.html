@@ -63,6 +63,10 @@
   h2 { font-size:16px; margin:4px 0 8px; }
   .row { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; }
   .card { border:1px solid var(--line); border-radius:6px; padding:14px; background:#071427; margin-bottom:16px; }
+  .alertbar { position:sticky; top:0; z-index:40; background:#450a0a; border-bottom:1px solid var(--red); padding:10px 20px; color:#fee2e2; line-height:1.6; }
+  .alertbar b { color:#fff; } .alertbar .acts { float:right; } .alertbar button { margin-left:6px; }
+  .alog { border:1px solid var(--line); border-radius:6px; background:#071427; padding:10px 14px; margin:12px 20px 0; }
+  .alog .it { border-bottom:1px solid var(--line); padding:6px 0; }
   @media (max-width: 900px) {
     .bench { grid-template-columns:1fr; } .tools { max-height:240px; }
     .form { grid-template-columns:1fr; } .form .hint { grid-column:1; }
@@ -76,6 +80,8 @@
   <h1>警然有序<small>在线问答 · 工具台 · 测试</small></h1>
   <nav id="nav"></nav>
 </header>
+<div class="alertbar" id="alertBar" role="alert" hidden></div>
+<div class="alog" id="alogBox" hidden></div>
 <div id="status"><span class="dot" id="dot"></span><span id="statusText">正在连接在线服务…（经公网转发，最长约 30 秒）</span></div>
 <div class="tabs" role="tablist">
   <button data-tab="ask" class="on">问智能体</button>
@@ -181,6 +187,36 @@ async function init() {
   }
   if (!LIVE) { try { SNAP = await (await fetch("console_snapshot.json")).json(); } catch (e) { SNAP = null; } }
   initAsk(); initBench(); initTests();
+  if (LIVE) initAlerts();
+}
+
+// ---------------------------------------------------------------- alerts (sent from the big screen after a person confirms)
+const alertLine = (a) => `<b>⚠ 警报</b>　${esc(a.dataset)} · 装置时间 ${esc(String(a.at || "").slice(11))}　首要根因 <b>${esc(a.root.tag)}</b> ${esc(a.root.desc || "")}`
+  + `（置信度${esc(a.root.confidence || "")}）` + (a.action ? `<br>第一步：${esc(a.action.text)}　<span class="eid">${esc((a.action.cite || []).join(" "))}</span>`
+  + (a.action.approval && a.action.approval !== "无" ? `　${esc(a.action.approval)}` : "") : "")
+  + `<br><span class="note">${esc(a.by)} 于 ${esc(new Date(a.sent).toLocaleString())} 发出 · 审核${a.review && a.review.passed ? "通过" : "未通过"}</span>`;
+function beep() {
+  try { const C = window.AudioContext || window.webkitAudioContext; const c = beep.c || (beep.c = new C()); if (c.state === "suspended") c.resume();
+    [0, 0.35].forEach((t) => { const o = c.createOscillator(), g = c.createGain(); o.type = "square"; o.frequency.value = 880; g.gain.value = 0.06;
+      o.connect(g); g.connect(c.destination); o.start(c.currentTime + t); o.stop(c.currentTime + t + 0.22); }); } catch (e) { /* no sound allowed yet */ }
+}
+async function openAlertLog() {
+  const box = $("#alogBox"); box.hidden = false; box.innerHTML = `<b>通知记录</b> <button class="ghost" id="alogX">收起</button><div class="note">正在读取…</div>`;
+  $("#alogX").onclick = () => { box.hidden = true; };
+  try { const j = await getJSON("/api/alerts", { cache: "no-store" }, 15000);
+    box.innerHTML = `<b>通知记录</b>（最近 ${j.alerts.length} 条，新的在上） <button class="ghost" id="alogX">收起</button>`
+      + (j.alerts.length ? j.alerts.map((a) => `<div class="it">${alertLine(a)}</div>`).join("") : `<div class="note">还没有发出过警报。在 3D 大屏上点“分析此刻”，看完分析后由人点“发出警报”。</div>`);
+  } catch (e) { box.insertAdjacentHTML("beforeend", `<div class="note">读取失败：${esc(String(e))}</div>`); }
+  $("#alogX").onclick = () => { box.hidden = true; };
+}
+function initAlerts() {
+  $("#nav").insertAdjacentHTML("beforeend", `<a href="#" id="alogGo">通知记录</a>`);
+  $("#alogGo").onclick = (e) => { e.preventDefault(); openAlertLog(); };
+  const es = new EventSource(API + "/api/alerts/stream");   // reconnects by itself after a drop
+  es.addEventListener("alert", (m) => { const a = JSON.parse(m.data), bar = $("#alertBar");
+    bar.innerHTML = `<span class="acts"><button class="ghost" id="abLog">通知记录</button><button class="ghost" id="abOk">知道了</button></span>` + alertLine(a);
+    bar.hidden = false; beep(); window.scrollTo(0, 0);
+    $("#abOk").onclick = () => { bar.hidden = true; }; $("#abLog").onclick = openAlertLog; });
 }
 
 // ---------------------------------------------------------------- Q&A
