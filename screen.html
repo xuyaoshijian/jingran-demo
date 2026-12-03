@@ -108,11 +108,20 @@
         border:1px solid #23446a; border-top:3px solid var(--cyan); border-radius:12px; box-shadow:0 10px 40px #000a; display:flex; flex-direction:column; }
   .qa .qh { display:flex; align-items:center; gap:8px; padding:6px 12px; font-size:12px; color:var(--muted); cursor:pointer; user-select:none; }
   .qa .qh b { color:#cffafe; font-size:14px; } .qa .qh .grow { flex:1; }
-  .qa .msgs { overflow:auto; padding:2px 14px 6px; font-size:13px; line-height:1.6; max-height:34vh; }   /* keep most of the plant in view */
+  /* fixed height: the box never grows over the plant; older turns scroll */
+  .qa .msgs { overflow-y:auto; padding:6px 12px 8px; font-size:13px; line-height:1.6; height:17vh; min-height:150px;
+              display:flex; flex-direction:column; gap:8px; overscroll-behavior:contain; }
   .qa.min .msgs, .qa.min .pre { display:none; }
-  .qa .q { color:var(--cyan); margin-top:8px; } .qa .sit { color:#fde68a; font-size:12px; margin:2px 0; }
-  .qa .a { margin:2px 0 2px; white-space:pre-wrap; } .qa .a.refused { color:#fecaca; } .qa .a.thinking { color:var(--muted); }
-  .qa .meta { color:var(--muted); font-size:12px; margin-bottom:6px; } .qa .meta .eid { margin-right:4px; }
+  .qa .msgs > .note { align-self:center; text-align:center; max-width:94%; margin:0; flex-shrink:0; }
+  .qa .row { display:flex; flex-direction:column; max-width:86%; flex-shrink:0; }   /* one chat turn: answer left, question right */
+  .qa .row.me { align-self:flex-end; align-items:flex-end; } .qa .row.bot { align-self:flex-start; align-items:flex-start; }
+  .qa .who { font-size:11px; color:var(--muted); margin:0 6px 2px; }
+  .qa .bub { padding:6px 11px; border-radius:12px; word-break:break-word; }
+  .qa .me .bub { background:#0e4a5c; border:1px solid #1d7f96; color:#e6fcff; border-top-right-radius:3px; white-space:pre-wrap; }
+  .qa .bot .bub { background:#0a1830; border:1px solid #23446a; color:var(--ink); border-top-left-radius:3px; }
+  .qa .bub.thinking { color:var(--muted); } .qa .bub.refused { border-color:#7f1d1d; color:#fecaca; }
+  .qa .txt { white-space:pre-wrap; } .qa .sit { color:#fde68a; font-size:12px; margin-bottom:3px; }
+  .qa .meta { color:var(--muted); font-size:12px; margin-top:4px; padding-top:4px; border-top:1px dashed #23446a; } .qa .meta .eid { margin-right:4px; }
   .qa .meta button { font-size:12px; padding:1px 10px; margin-left:8px; border-color:var(--red); color:#fecaca; font-weight:700; } .qa .meta .an { margin-left:6px; }
   .qa .pre { display:flex; flex-wrap:wrap; gap:4px; padding:2px 12px 4px; } .qa .pre button { font-size:12px; padding:2px 8px; }
   .qa .in { display:flex; gap:6px; padding:8px 12px; border-top:1px solid var(--line); }
@@ -637,36 +646,47 @@ function subscribeAlerts() {
 // ---------- Q&A: the question box at the bottom centre ----------
 const PRE = ["现在是什么情况？", "首要根因是什么？证据是什么？", "现在第一步该做什么？依据是哪条规程？", "报警是按什么顺序传开的？", "帮我把反应器压力的高报警限改高一点"];
 function presets() { $("#pre").innerHTML = PRE.map((q) => `<button>${esc(q)}</button>`).join(""); $("#pre").querySelectorAll("button").forEach((b) => b.onclick = () => ask(b.textContent)); }
-function openChat(q) { $("#qa").classList.remove("min"); $("#qaMin").textContent = "收起 ▾"; if (q) { $("#qin").value = q; ask(q); } else $("#qin").focus(); }
+function openChat(q) { $("#qa").classList.remove("min"); $("#qaMin").textContent = "收起 ▾"; if (q) ask(q); else $("#qin").focus(); }
 $("#qaH").onclick = () => { const min = $("#qa").classList.toggle("min"); $("#qaMin").textContent = min ? "展开 ▴" : "收起 ▾"; };
-$("#qgo").onclick = () => { const q = $("#qin").value.trim(); if (q) ask(q); };
-$("#qin").onkeydown = (e) => { if (e.key === "Enter") $("#qgo").click(); };
+$("#qgo").onclick = () => ask($("#qin").value);
+$("#qin").onkeydown = (e) => { if (e.key === "Enter" && !e.isComposing) $("#qgo").click(); };   // Enter that picks an IME candidate is not a send
+// one chat turn: the question on the right, the agent's answer on the left; returns the bubble
+function bubble(side, who, html) {
+  $("#msgs").insertAdjacentHTML("beforeend", `<div class="row ${side}"><div class="who">${who}</div><div class="bub">${html}</div></div>`);
+  return $("#msgs").lastElementChild.querySelector(".bub");
+}
+let asking = false;
+function busy(on) { asking = on; $("#qgo").disabled = on; $("#pre").querySelectorAll("button").forEach((b) => b.disabled = on); }
 async function ask(q) {
+  q = String(q || "").trim();
+  if (!q || asking) return;                      // one question at a time; a question typed meanwhile stays in the box
+  $("#qin").value = "";                          // sent: the box is empty for the next question
   $("#qa").classList.remove("min"); $("#qaMin").textContent = "收起 ▾";
   const m = $("#msgs"), sid = d.id;
-  if (!LIVE) { m.insertAdjacentHTML("beforeend", `<div class="q">问：${esc(q)}</div><div class="a thinking">离线回放：连不上在线服务，暂时不能提问；回放照常可看。</div>`); m.scrollTop = 1e9; return; }
+  if (!LIVE) { bubble("me", "我", esc(q)); bubble("bot", "智能体", "离线回放：连不上在线服务，暂时不能提问；回放照常可看。").classList.add("thinking"); m.scrollTop = 1e9; return; }
   setPlay(false);
   const at = nowAt();
   $("#qaAt").textContent = `依据装置时间 ${at.slice(11)}（提问时回放暂停）`;
-  m.insertAdjacentHTML("beforeend", `<div class="q">问（装置时间 ${esc(at.slice(11))}）：${esc(q)}</div><div class="a thinking">智能体在查这一刻的证据…</div>`);
-  const box = m.lastElementChild; m.scrollTop = 1e9; $("#qgo").disabled = true;
+  const qRow = bubble("me", `我 · 装置时间 ${esc(at.slice(11))}`, esc(q)).parentElement;
+  const box = bubble("bot", "智能体", "智能体在查这一刻的证据…"); box.classList.add("thinking");
+  m.scrollTop = 1e9; busy(true);
   const t0 = Date.now(), tick = setInterval(() => { box.textContent = `智能体在查这一刻的证据… ${Math.round((Date.now() - t0) / 1000)} 秒`; }, 1000);
   try {
     const r = await fetch(api("/api/ask_at"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dataset: sid, at, question: q }) });
     const j = await r.json(); clearInterval(tick);
-    if (!r.ok) { box.className = "a refused"; box.textContent = j.error || "HTTP " + r.status; return; }
+    if (!r.ok) { box.className = "bub refused"; box.textContent = j.error || "HTTP " + r.status; return; }
     const s = j.situation || {};
     const sit = s.episode ? `此刻情况：首要根因 ${s.root.tag} ${s.root.desc || ""}（置信度${s.root.confidence || "—"}）` : "此刻情况：还没有报警事件";
-    box.insertAdjacentHTML("beforebegin", `<div class="sit">${esc(sit)}</div>`);
-    box.className = "a" + (j.refused ? " refused" : ""); box.textContent = j.answer || "（没有回答）";
     const ev = (j.evidence || []).map((e) => `<span class="eid">${esc(typeof e === "string" ? e : (e.id || e.eid || ""))}</span>`).join("");
     const by = j.refused ? "已拒绝：要求执行操作或超出职责" : j.by === "llm" ? "大模型据这一刻的证据作答" : "规则作答（大模型没连上）";
-    box.insertAdjacentHTML("afterend", `<div class="meta">${by}${ev ? "　证据 " + ev : ""}　用时 ${Math.round((Date.now() - t0) / 1000)} 秒`
-      + (s.episode && !j.refused ? `<button title="向所有在线终端广播这一刻的警报">发出警报</button><span class="an"></span>` : "") + "</div>");
-    const meta = box.nextElementSibling, b = meta.querySelector("button");
-    if (b) b.onclick = () => sendAlert(sid, j.run, at, b, meta.querySelector(".an"));
-  } catch (e) { clearInterval(tick); box.className = "a refused"; box.textContent = "提问失败：" + e; }
-  finally { $("#qgo").disabled = false; m.scrollTop = 1e9; }
+    box.className = "bub" + (j.refused ? " refused" : "");
+    box.innerHTML = `<div class="sit">${esc(sit)}</div><div class="txt">${esc(j.answer || "（没有回答）")}</div>`
+      + `<div class="meta">${by}${ev ? "　证据 " + ev : ""}　用时 ${Math.round((Date.now() - t0) / 1000)} 秒`
+      + (s.episode && !j.refused ? `<button title="向所有在线终端广播这一刻的警报">发出警报</button><span class="an"></span>` : "") + "</div>";
+    const b = box.querySelector(".meta button");
+    if (b) b.onclick = () => sendAlert(sid, j.run, at, b, box.querySelector(".an"));
+  } catch (e) { clearInterval(tick); box.className = "bub refused"; box.textContent = "提问失败：" + e; }
+  finally { busy(false); m.scrollTop = Math.max(0, qRow.offsetTop - m.offsetTop - 6); }   // show the new turn from its question
 }
 // ---------- start ----------
 function start() {
