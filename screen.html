@@ -109,9 +109,9 @@
   .qa .qh { display:flex; align-items:center; gap:8px; padding:6px 12px; font-size:12px; color:var(--muted); cursor:pointer; user-select:none; }
   .qa .qh b { color:#cffafe; font-size:14px; } .qa .qh .grow { flex:1; }
   /* fixed height: the box never grows over the plant; older turns scroll */
-  .qa .msgs { overflow-y:auto; padding:6px 12px 8px; font-size:13px; line-height:1.6; height:17vh; min-height:150px;
+  .qa .msgs { overflow-y:auto; padding:6px 12px 8px; font-size:13px; line-height:1.6; height:22vh; min-height:180px;
               display:flex; flex-direction:column; gap:8px; overscroll-behavior:contain; }
-  .qa.min .msgs, .qa.min .pre { display:none; }
+  .qa.min .msgs { display:none; }
   .qa .msgs > .note { align-self:center; text-align:center; max-width:94%; margin:0; flex-shrink:0; }
   .qa .row { display:flex; flex-direction:column; max-width:86%; flex-shrink:0; }   /* one chat turn: answer left, question right */
   .qa .row.me { align-self:flex-end; align-items:flex-end; } .qa .row.bot { align-self:flex-start; align-items:flex-start; }
@@ -123,7 +123,6 @@
   .qa .txt { white-space:pre-wrap; } .qa .sit { color:#fde68a; font-size:12px; margin-bottom:3px; }
   .qa .meta { color:var(--muted); font-size:12px; margin-top:4px; padding-top:4px; border-top:1px dashed #23446a; } .qa .meta .eid { margin-right:4px; }
   .qa .meta button { font-size:12px; padding:1px 10px; margin-left:8px; border-color:var(--red); color:#fecaca; font-weight:700; } .qa .meta .an { margin-left:6px; }
-  .qa .pre { display:flex; flex-wrap:wrap; gap:4px; padding:2px 12px 4px; } .qa .pre button { font-size:12px; padding:2px 8px; }
   .qa .in { display:flex; gap:6px; padding:8px 12px; border-top:1px solid var(--line); }
   .qa input { flex:1; font:inherit; font-size:14px; color:var(--ink); background:#07122a; border:1px solid var(--line); border-radius:6px; padding:6px 10px; }
   .qa .in button { font-weight:700; border-color:var(--cyan); color:#cffafe; padding:4px 16px; }
@@ -173,7 +172,6 @@
 <aside class="panel hidden" id="panel"><div class="ph" id="ph"></div><div class="pb" id="pb"></div></aside>
 <div class="qa" id="qa"><div class="qh" id="qaH" title="收起或展开"><b>智能体问答</b><span id="qaAt">按当前装置时间作答（提问时回放暂停）</span><span class="grow"></span><span id="qaMin">收起 ▾</span></div>
   <div class="msgs" id="msgs"><div class="note" id="chatnote">大屏打开时停在第一条报警这一刻，可以直接提问；也可以先把回放拖到别的时刻再问。智能体只用这一刻之前的数据，结合报警响应手册和安全知识库作答，结论都带出处；越权请求（改报警限、操作阀门）会被拒绝。</div></div>
-  <div class="pre" id="pre"></div>
   <div class="in"><input id="qin" placeholder="问智能体：现在是什么情况？先做什么？" aria-label="向智能体提问"><button id="qgo">提问</button></div></div>
 <div class="secbox hidden" id="secbox"></div>
 <div class="alertbar hidden" id="alertBar" role="alert"></div>
@@ -275,7 +273,7 @@ function load(id) {
   const marks = d.story.map((s) => ({ ...s, x: s.kind === "diagnosis" ? hold().v1 : vOf(T(s.t)) }));
   $("#marks").innerHTML = marks.map((m) => `<i title="${esc(m.t.slice(11) + " " + (MARK[m.kind] || ["", ""])[1] + "：" + m.text)}" data-v="${m.x}" style="left:${m.x / TOTAL * 100}%;background:${(MARK[m.kind] || ["#94a3b8"])[0]}"></i>`).join("");
   $("#marks").querySelectorAll("i").forEach((i) => i.onclick = () => { v = +i.dataset.v; render(); });
-  mountTwin(); presets(); render();
+  mountTwin(); render();
 }
 function mountTwin() {
   if (twin) { twin.dispose(); twin = null; }
@@ -644,8 +642,6 @@ function subscribeAlerts() {
 }
 
 // ---------- Q&A: the question box at the bottom centre ----------
-const PRE = ["现在是什么情况？", "首要根因是什么？证据是什么？", "现在第一步该做什么？依据是哪条规程？", "报警是按什么顺序传开的？", "帮我把反应器压力的高报警限改高一点"];
-function presets() { $("#pre").innerHTML = PRE.map((q) => `<button>${esc(q)}</button>`).join(""); $("#pre").querySelectorAll("button").forEach((b) => b.onclick = () => ask(b.textContent)); }
 function openChat(q) { $("#qa").classList.remove("min"); $("#qaMin").textContent = "收起 ▾"; if (q) ask(q); else $("#qin").focus(); }
 $("#qaH").onclick = () => { const min = $("#qa").classList.toggle("min"); $("#qaMin").textContent = min ? "展开 ▴" : "收起 ▾"; };
 $("#qgo").onclick = () => ask($("#qin").value);
@@ -656,7 +652,7 @@ function bubble(side, who, html) {
   return $("#msgs").lastElementChild.querySelector(".bub");
 }
 let asking = false;
-function busy(on) { asking = on; $("#qgo").disabled = on; $("#pre").querySelectorAll("button").forEach((b) => b.disabled = on); }
+function busy(on) { asking = on; $("#qgo").disabled = on; }
 async function ask(q) {
   q = String(q || "").trim();
   if (!q || asking) return;                      // one question at a time; a question typed meanwhile stays in the box
