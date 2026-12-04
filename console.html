@@ -147,7 +147,7 @@ let LIVE = false, SNAP = null, TOOLS = [], CUR = null, DATASETS = [];
 // navigation: on the public site the pages sit next to each other; served by the live service they are routes
 $("#nav").innerHTML = SAME
   ? `<a href="/">3D 大屏</a><a href="/classic">经典视图</a><a href="/files/">交付物</a>`
-  : `<a href="index.html">作品首页</a><a href="screen.html">3D 大屏</a><a href="classic.html">经典视图</a>`;
+  : `<a href="home.html">作品首页</a><a href="index.html">3D 大屏</a><a href="classic.html">经典视图</a>`;
 $("#liveLink").href = SAME ? "/classic" : "classic.html";
 
 document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {

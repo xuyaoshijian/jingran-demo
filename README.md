@@ -2,8 +2,9 @@
 
 第二届石油和化工行业人工智能创新大赛，智能体赛道作品。团队：守夜人。
 
-- **作品首页**：https://xuyaoshijian.github.io/jingran-demo/ —— 按组委会《提交物清单格式》列出 01–23 和附1–附3：文档（PDF）、视频、典型案例、证明材料和资产说明
-- **3D 大屏**：https://xuyaoshijian.github.io/jingran-demo/screen.html（原来的首页；带大屏参数的旧链接，如 `?v=diag`、`?case=`，会自动跳到这里）
+- **3D 大屏**：https://xuyaoshijian.github.io/jingran-demo/ —— 打开就是 TEP 数字孪生，停在主案例的第一条报警；可以直接在底部向智能体提问
+- **作品首页**：https://xuyaoshijian.github.io/jingran-demo/home.html —— 按组委会《提交物清单格式》列出 01–23 和附1–附3：文档（PDF）、视频、典型案例、证明材料和资产说明
+- 3D 大屏也在 https://xuyaoshijian.github.io/jingran-demo/screen.html（同一个页面；带大屏参数的旧链接，如 `?v=diag`、`?case=`，照常可用）
 - **经典业务视图**：https://xuyaoshijian.github.io/jingran-demo/classic.html
 - **在线问答 · 工具台 · 测试**：https://xuyaoshijian.github.io/jingran-demo/console.html
 

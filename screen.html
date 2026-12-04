@@ -172,7 +172,7 @@
   <div class="note hidden" id="anaHint">连上在线服务后，可以在底部问答框向智能体提问</div></div>
 <aside class="panel hidden" id="panel"><div class="ph" id="ph"></div><div class="pb" id="pb"></div></aside>
 <div class="qa" id="qa"><div class="qh" id="qaH" title="收起或展开"><b>智能体问答</b><span id="qaAt">按当前装置时间作答（提问时回放暂停）</span><span class="grow"></span><span id="qaMin">收起 ▾</span></div>
-  <div class="msgs" id="msgs"><div class="note" id="chatnote">先把回放拖到想问的时刻（比如第一条报警 19:20 之后），再提问。智能体只用这一刻之前的数据，结合报警响应手册和安全知识库作答，结论都带出处；越权请求（改报警限、操作阀门）会被拒绝。</div></div>
+  <div class="msgs" id="msgs"><div class="note" id="chatnote">大屏打开时停在第一条报警这一刻，可以直接提问；也可以先把回放拖到别的时刻再问。智能体只用这一刻之前的数据，结合报警响应手册和安全知识库作答，结论都带出处；越权请求（改报警限、操作阀门）会被拒绝。</div></div>
   <div class="pre" id="pre"></div>
   <div class="in"><input id="qin" placeholder="问智能体：现在是什么情况？先做什么？" aria-label="向智能体提问"><button id="qgo">提问</button></div></div>
 <div class="secbox hidden" id="secbox"></div>
@@ -692,11 +692,22 @@ async function ask(q) {
 function start() {
   if (!window.Twin3D || !window.Twin3D.supported()) { $("#nogl").classList.remove("hidden"); return; }
   $("#case").innerHTML = DATA.map((x) => `<option value="${esc(x.id)}">${esc(x.id)} · ${esc(x.name.replace(/^TEP (报警数据|故障) /, ""))}</option>`).join("");
-  $("#case").onchange = (e) => load(e.target.value);
+  $("#case").onchange = (e) => { load(e.target.value); atFirstAlarm(); };
   load(DATA[0].id);
+  if (!deepLinked()) atFirstAlarm();
   deepLink();
   addEventListener("hashchange", deepLink);   // the 典型案例 deck embeds this page and steps it by changing the hash
   requestAnimationFrame((ts) => { last = ts; tick(ts); });
+}
+// opened plainly (no deep-link parameter): stand at the case's first alarm, so the plant's state at that moment is what
+// one sees first and the question box can be used at once; "▶ 播放" goes on from there, "↺ 重播" starts from the top
+const LINK_KEYS = ["v", "case", "twin", "tour", "open", "sel", "prop", "panel"];
+function deepLinked() { const Q = new URLSearchParams(location.search + "&" + location.hash.slice(1)); return LINK_KEYS.some((k) => Q.has(k)); }
+function atFirstAlarm() {
+  const f = d.story.find((s) => s.kind === "first"); if (!f) return;
+  const t = T(f.t); v = vOf(t);
+  for (let i = 0; i < 50 && plantAt(v) < t; i++) v += 1e-4;   // land on the alarm itself, not a hair before it
+  render();
 }
 // deep links for documentation screenshots: ?case=<id>&v=<seconds|diag|end>&sel=root&open=kb|mcp|skill|chain&tour=1&prop=1&panel=0
 // the same keys also work after "#" (a blob: URL inside an iframe cannot carry a query string)
@@ -713,8 +724,10 @@ function deepLink() {
   const g = Q.get("open"); if (g) setTimeout(() => { $("#basis") && ($("#basis").open = true); const b = document.querySelector(`#ghost button[data-g="${g}"]`);
     if (b) { b.click(); $("#pb").scrollTop = $("#ghost").offsetTop - 60; } }, 900);
 }
+// on the published site the root address is this big screen; every submitted file is on the work's front page
+if ("JR_API" in window) { const a = $("#files"); a.href = "home.html"; a.textContent = "作品首页 · 交付物"; a.title = "全部提交物：文档（PDF）、视频、典型案例、证明材料"; a.classList.remove("hidden"); }
 health().then((h) => { LIVE = !!h.live; $("#live").classList.toggle("hidden", !LIVE);
-  if (h.files || h.files_url) { $("#files").href = h.files ? api("/files/") : h.files_url; $("#files").classList.remove("hidden"); }
+  if (!("JR_API" in window) && (h.files || h.files_url)) { $("#files").href = h.files ? api("/files/") : h.files_url; $("#files").classList.remove("hidden"); }
   $("#acqGo").classList.toggle("hidden", !LIVE); $("#chatnote").textContent += h.model ? " 大模型在线。" : " 大模型离线：只返回分析里已有的依据。";
   $("#anaHint").classList.toggle("hidden", LIVE);
   if (LIVE && h.alerts) { $("#alogGo").classList.remove("hidden"); subscribeAlerts(); } })
