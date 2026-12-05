@@ -1,0 +1,30 @@
+﻿编号,名称,类别,来源 URL,DOI／文号,许可或文件性质,能否再分发入库,数字,口径,获取日期,摘要,核实状态
+IN-01,EEMUA 191：正常工况报警率,标准指标,https://www.chemengonline.com/alarm-management-numbers/,,期刊文章，引用数字,只引用,平均 ≤1 条／10 分钟；12 条／小时是操作员能处理的上限,每名操作员,2026-11-26,,已核实
+IN-02,报警泛滥的定义,标准指标,https://www.chemengonline.com/alarm-management-numbers/,,期刊文章,只引用,10 分钟内超过 10 条开始，降到 10 分钟少于 5 条结束,每名操作员,2026-11-26,,已核实
+IN-03,处于泛滥状态的时间占比,标准指标,https://www.automation.com/article/eemua-191-implications-of-revision-3-on-kpis,,行业文章,只引用,目标 <1%，超过 5% 需整改,EEMUA 191 第 3 版,2026-11-26,,已核实
+IN-04,前 10 个报警源占比,标准指标,https://www.chemengonline.com/alarm-management-numbers/,,期刊文章,只引用,超过 20% 说明存在骚扰报警,,2026-11-26,,已核实
+IN-05,抖动报警和陈旧报警,标准指标,https://www.chemengonline.com/alarm-management-numbers/,,期刊文章,只引用,抖动：1 分钟内动作 ≥3 次；陈旧：持续 24 小时,,2026-11-26,,已核实
+IN-06,优先级分布,标准指标,https://www.chemengonline.com/alarm-management-numbers/,,期刊文章,只引用,低／中／高约 80／15／5,,2026-11-26,,已核实
+IN-07,ASM 2005 年报警系统基准研究,联盟／研究,https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/white-papers/February%2028%202005%20-%20Acheiving%20Effective%20Alarm%20System%20Performance%20Benchmarking.pdf,,ASM 联盟白皮书,只引用,37 个操作台只有 2 个接近扰动工况下的报警率指标,,2026-11-26,,已核实
+IN-08,ASM 异常工况损失估算,联盟／研究,https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/white-papers/October%201%202014%20-%20Improve%20safety%20and%20performance%20Abnormal%20Situation%20Management%20Consortium%20celebrates%2020%20years.pdf,,联盟／Honeywell 资料,只引用,异常工况造成 3%–8% 的产能损失，其中 2%–6% 有可能挽回；仅美国每年约 100 亿美元（1992 年起的数据）；石化行业至少 200 亿美元/年,北美；100 亿为美国全行业，200 亿为石化行业，两数口径不同,2026-11-30,口径不一致,已核实
+IN-09,ABB：操作员每天报警数,厂商自述,https://library.e.abb.com/public/0d024150cfb0dfd0c125728b0036f2be/20-23%201M703_ENG72dpi.pdf,,厂商资料,只引用,每名操作员每天超过 2000 条报警在很多工厂是常态,,2026-11-26,,已核实
+IN-10,天津石化烯烃部报警率,企业新闻,http://www.sinopecnews.com.cn/news/content/2019-07/26/content_1759683.htm,,企业新闻稿,只引用,每套装置小时均报警降到 4.6 次，目标 ≤6 次,2019,,,待核实
+IN-11,镇海炼化二期报警率,企业新闻,http://www.sinopecnews.com.cn/xnews/content/2025-09/30/content_7134536.html,,企业新闻稿,只引用,5.8 次／小时降到 3.5 次／小时,2025-09,,,待核实
+IN-12,齐鲁石化工艺报警率,企业新闻,http://qlsh.sinopec.com/qlsh/media/front_page/20220713/news_20220713_326687898610.shtml,,企业新闻稿,只引用,比 1–3 月平均下降 95%,2022,,,待核实
+IN-13,兰州石化报警数量,企业新闻,http://news.cnpc.com.cn/system/2021/12/15/030053145.shtml,,企业新闻稿,只引用,下降 40%,2021,,,待核实
+IN-14,Emerson / Rompetrol Petromidia 炼厂,厂商自述,https://www.emerson.com/en/corporate/news/2026/emerson-helps-romanias-largest-refinery-rompetrol-rafinare,,厂商新闻稿,只引用,每月超过 200 万条降到不足 5 万条，降幅超过 95%,2026-07,2026-11-26,,已核实
+IN-15,Honeywell / Irving Oil,厂商自述,https://automationworld.com/products/software/article/13308325/35-percent-reduction-in-alarms-at-an-oil-refinery,,行业媒体,只引用,已组态报警减少 35%；DynAMo 宣称最高减少 80%,,2026-11-26,,已核实
+IN-16,横河 / 新加坡石化企业,厂商自述,https://yokogawa.com/library/resources/yokogawa-technical-reports/alarm-rationalization-for-improving-safety,,厂商技术报告,只引用,骚扰报警减少 66%,,2026-11-26,,已核实
+IN-17,中控 TPT / 镇海炼化 异常工况智能辅助决策智能体,厂商自述,https://www.sohu.com/a/1090001022_123028042,,厂商宣传稿（转载）,只引用,没有量化数字,,,能自动诊断报警根因（宣传口径）,待核实
+IN-18,中国石油昆仑大模型,企业新闻,https://www.stdaily.com/web/gdxw/2024-11/28/content_265862.html,,媒体报道,只引用,700 亿参数版本由中国石油与中国移动、华为、科大讯飞联合打造,2024-11,2026-11-26,,已核实
+IN-19,炼化工业炉安全联锁误停车损失算例,工程算例,https://www.chenzhu-inst.com/knowledge/530.html,,设计院技术文章（仪表厂商网站 2017 年转载）,只引用,约 200 万元/次（吹扫、重新点火约 6 小时）,单台工业炉 SIF 误停车,2026-11-30,原文：“此SIF回路联锁造成的损失为200万元”,已核实
+IN-20,中国石化 2025 年年报：炼油毛利和原油加工量,企业年报,https://stockmc.xueqiu.com/202603/600028_20260323_J1IG.pdf,,上市公司年报,只引用,炼油毛利 330 元/吨；原油加工量 250.33 百万吨,中国石化全公司，2025 年,2026-11-30,原文：“2025 年炼油毛利为人民币330 元/吨”,已核实
+IN-21,乙烯装置一次非计划停车的损失,技术文章,https://www.jishulink.com/post/1827575,,企业技术人员文章（原载《乙烯工业》，技术邻 2021 年转载）,只引用,几百万甚至上亿元/次,乙烯装置,2026-11-30,原文：“乙烯装置一次非计划停车会造成几百万甚至上亿元的损失”,已核实
+IN-22,神华包头煤制烯烃项目停产一天的损失,媒体报道,http://paper.people.com.cn/zgnyb/html/2013-01/28/content_1193236.htm,,中国能源报（人民网）2013-01-28,只引用,约 410 万元/天,环保责令停产，不是事故停车；业内人士估算,2026-11-30,原文：“该项目停产一天的损失约为410万元”,已核实
+IN-23,万华某基地操作工紧急停车 8 小时的损失,媒体报道,https://www.dzwww.com/news/sdnews/202609/t20260914_18112321.htm,,大众网 2026-09-14,只引用,整条产线停产 8 小时，直接损失数百万元,2023 年事件,2026-11-30,原文：“整条产线停产8小时，直接损失数百万元”,已核实
+IN-24,Nova Chemicals Corunna 乙烯厂误触停车,媒体报道,https://www.nbcnews.com/news/amp/wbna13462681,,美联社报道（NBC 转载）2006-06-21,只引用,停约两周，二季度利润减少约 800 万美元、三季度约 300 万美元,承包商误触停车开关,2026-11-30,原文：“shave profits by about $8 million in the second quarter and $3 million in the third”,已核实
+IN-25,中化泉州石化 1#轻烃回收装置燃爆事故调查报告,政府文件,https://yjj.quanzhou.gov.cn/zwgk/zfxxgkml/yjgl/202606/t20260615_3300456.htm,,泉州市应急管理局事故调查报告,只引用,直接经济损失约 835.32 万元；每班 1 名班长、2 名内操、4 名外操,2025-11-13 事故；事故口径不含停产损失,2026-11-30,原文：“直接经济损失约835.32万元”“每班设1名班长、2名内操、4名外操”,已核实
+IN-26,ASM 联盟 2005 年报警系统基准研究（Reising、Montgomery）,联盟／研究,https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/white-papers/February%2028%202005%20-%20Acheiving%20Effective%20Alarm%20System%20Performance%20Benchmarking.pdf,,CCPS 2005 年会论文（Honeywell 托管副本）,只引用,每条报警约 49 秒，负荷上限下约每条 1 分钟；37 个操作台平均每 10 分钟 2.3 条,高逼真仿真器扰动工况；北美炼油石化，约 2001–2003 年,2026-11-30,原文：“respond to an alarm at approximately 49 seconds”“2.3 alarms per 10-minute period”,已核实
+IN-27,GB/T 41261-2022《过程工业报警系统管理》报警率推荐值,国家标准,http://www.gzhxaq.com/mydata/law/202207/13/16576742390453.htm,GB/T 41261-2022,国家标准；网页为第三方转录,只引用，不入库,很可能可接受：每天 144 条、每小时 6 条、每 10 分钟 1 条；可管理的最大值：每天 288 条、每小时 12 条,每个操作员控制台,2026-11-30,页面里有“很可能可接受”“可管理的最大值”等原句,已核实
+IN-28,国家统计局 2024 年平均工资,政府统计,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202505/t20250516_1959826.html,,国家统计局公报,只引用,"规上制造业“生产制造及有关人员” 76,940 元/年；全国生产制造人员 78,561 元；非私营单位制造业 107,987 元",2024 年，全国,2026-11-30,表中有“生产制造及有关人员”及上述数字,已核实
+IN-29,惠州市 2024 年人力资源市场工资价位：化工总控工,政府统计,http://rsj.huizhou.gov.cn/attachment/0/273/273991/5375711.pdf,,惠州市人社局,只引用,"月工资 低位数 9,908 / 下四分位 11,254 / 中位数 15,020 / 上四分位 17,127 / 高位数 21,163 元",惠州（大亚湾石化基地所在地），2024 年 6 月抽样,2026-11-30,"表头“工资价位（元/月）”，“化工总控工S 9,908 11,254 15,020 17,127 21,163”",已核实

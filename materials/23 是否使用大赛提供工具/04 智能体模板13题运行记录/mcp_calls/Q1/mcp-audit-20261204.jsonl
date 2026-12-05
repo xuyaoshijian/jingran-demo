@@ -1,0 +1,5 @@
+{"time": "2026-12-04T10:01:59.455", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "list_episodes", "arguments": {"scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 124}
+{"time": "2026-12-04T10:02:07.953", "request_id": "3", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "rank_root_causes", "arguments": {"episode_id": "E1", "at": "2026-11-24 19:35:10", "scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 30}
+{"time": "2026-12-04T10:02:08.452", "request_id": "4", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "replay_early_warning", "arguments": {"episode_start": "2026-11-24 19:20:10", "until": "2026-11-24 19:35:10", "scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 494}
+{"time": "2026-12-04T10:02:08.467", "request_id": "5", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "forecast_limits", "arguments": {"at": "2026-11-24 19:35:10", "scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 9}
+{"time": "2026-12-04T10:02:18.441", "request_id": "6", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "search_procedures", "arguments": {"query": "XMV-003 A 进料阀 低", "scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 4}

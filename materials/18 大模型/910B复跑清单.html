@@ -12,10 +12,11 @@ img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{marg
 a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
 ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
 ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="910B%E5%A4%8D%E8%B7%91%E6%B8%85%E5%8D%95.md">原文 md</a></nav><main><h1>昇腾 910B 复跑清单</h1>
-<p>目的：在 910B 上起一个 OpenAI 兼容的模型服务，用本系统跑主案例 MANCA-T11-XMV3，留下可核查的证据（<code>npu-smi info</code> 截图、服务日志、耗时、显存），填回 <code>deliverables/llm/README.md</code> 的“昇腾 910B”一行和 Story 价值表的“单个事件全流程耗时”。</p>
+<p>目的：在 910B 上起一个 OpenAI 兼容的模型服务，用本系统跑主案例 MANCA-T11-XMV3，留下可核查的证据（<code>npu-smi info</code> 截图、服务日志、耗时、显存），填回同目录《大模型说明》的“昇腾 910B”一行和 Story 价值表的“单个事件全流程耗时”。</p>
 <ul>
-<li>910B 在队员的账号下，访问方式由队长去要。本清单只写步骤，不含任何地址和账号。</li>
-<li><strong>机时一共 100 小时</strong>。目标是一次上机 4 小时以内做完，余量留给正式演示和复核。能在机下做的事一律在机下做。</li>
+<li>现状：现有的大模型成绩全部是本机跑的，单张 RTX 5090，llama.cpp 上的 Gemma 4 31B（三条线对比和模板实测的运行记录里，模型都是本机服务上的 gemma-4-31b）。910B 还没有实测记录，本清单就是为补这份记录。</li>
+<li>910B 由团队申请，截至提交时还没有到位。本清单只写步骤，不含任何地址和账号。</li>
+<li><strong>按申请的 100 小时机时规划</strong>。目标是一次上机 4 小时以内做完，余量留给正式演示和复核。能在机下做的事一律在机下做。</li>
 <li>标【现场确认】的是要在机器上看过才能定的内容（版本号、路径、支持列表），不要凭记忆填。</li>
 </ul>
 <h2>0 机下准备（不占机时）</h2>
@@ -28,6 +29,11 @@ ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>清变量（第一步）</td>
+<td>开发机上先清掉 <code>ALARM_LLM_URL</code>、<code>ALARM_LLM_MODEL</code>、<code>ALARM_LLM_API_KEY</code>（环境变量和 <code>.env</code> 里都清）：它们非空时优先于 <code>API_BASE</code>、<code>MODEL_NAME</code>、<code>API_KEY</code>。<code>ALARM_LLM_ENABLED</code> 保持 1（设成 0 是规则模式，不调模型）</td>
+<td>第 3 节运行时连的是隧道地址 <code>127.0.0.1:8000</code></td>
+</tr>
 <tr>
 <td>选模型</td>
 <td>要求：原生工具调用（function calling）、上下文 ≥ 32K、中文好。首选和本机一致的 Gemma 4 31B；如果 vLLM-Ascend 支持列表里没有它，改用支持列表里的 Qwen 系列 32B 级模型【现场确认支持列表】</td>
@@ -50,7 +56,7 @@ ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><
 </tr>
 <tr>
 <td>本系统</td>
-<td>默认在开发机上跑本系统，经 SSH 隧道连 910B 上的服务，不在节点上装 Python 环境；需要在节点上跑时，按 <code>deliverables/app/运行说明.md</code> 准备 Python 3.12 和离线依赖</td>
+<td>默认在开发机上跑本系统，经 SSH 隧道连 910B 上的服务，不在节点上装 Python 环境；需要在节点上跑时，按可运行应用包里的《运行说明》准备 Python 3.12 和离线依赖</td>
 <td>开发机 <code>alarmagent analyze MANCA-T11-XMV3 --rules</code> 能跑通（不需要模型）</td>
 </tr>
 <tr>
@@ -105,9 +111,11 @@ curl -s http://127.0.0.1:8000/v1/chat/completions -H &quot;Content-Type: applica
 <pre><code class="language-powershell">ssh -N -L 8000:127.0.0.1:8000 &lt;账号&gt;@&lt;910B 节点&gt;
 </code></pre>
 <p>另开一个窗口：</p>
-<pre><code class="language-powershell">$env:API_BASE = &quot;http://127.0.0.1:8000/v1&quot;; $env:MODEL_NAME = &quot;alarm-llm&quot;; $env:MODEL_PROVIDER = &quot;OpenAI&quot;; $env:API_KEY = &quot;&quot;
+<pre><code class="language-powershell">Remove-Item Env:ALARM_LLM_URL, Env:ALARM_LLM_MODEL, Env:ALARM_LLM_API_KEY -ErrorAction SilentlyContinue   # 这三项优先于下面的变量，先清掉；ALARM_LLM_ENABLED 保持 1
+$env:API_BASE = &quot;http://127.0.0.1:8000/v1&quot;; $env:MODEL_NAME = &quot;alarm-llm&quot;; $env:MODEL_PROVIDER = &quot;OpenAI&quot;; $env:API_KEY = &quot;&quot;
 python -m alarmagent.jiuwen MANCA-T11-XMV3
 </code></pre>
+<p><code>.env</code> 里如果也写了 <code>ALARM_LLM_URL</code>、<code>ALARM_LLM_MODEL</code>、<code>ALARM_LLM_API_KEY</code>，同样删掉或清空：程序启动时会把 <code>.env</code> 读进环境变量，这三项不为空就压过 <code>API_BASE</code>、<code>MODEL_NAME</code>、<code>API_KEY</code>。</p>
 <ul>
 <li>连跑 3 次，记录每次的运行目录（输出最后一行的 <code>run_dir</code>）和耗时。</li>
 <li>第 2 次运行时在节点上截图③：任务进行中的 <code>npu-smi info</code>。</li>
@@ -117,7 +125,7 @@ python -m alarmagent.jiuwen MANCA-T11-XMV3
 <p>主案例 3 次都通过后再跑：</p>
 <pre><code class="language-powershell">alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3 --lines 纯大模型 本系统
 </code></pre>
-<p>输出的 <code>runs/compare_&lt;时间&gt;.json</code> 里有每个工况的根因命中、审核结论、耗时和运行目录，可以直接和本机结果（<code>deliverables/eval/三条线对比/</code>）对照。</p>
+<p>输出的 <code>runs/compare_&lt;时间&gt;.json</code> 里有每个工况的根因命中、审核结论、耗时和运行目录，可以直接和本机结果（提交包 03/05_三条线对比与扰动测试/三条线对比/）对照。</p>
 <h2>5 留证据、停服务（≤ 0.5 小时）</h2>
 <div class="tw"><table>
 <thead>
@@ -154,7 +162,7 @@ python -m alarmagent.jiuwen MANCA-T11-XMV3
 </tbody>
 </table></div>
 <ul>
-<li>全部放进 <code>deliverables/llm/910b_evidence/&lt;日期&gt;/</code> 提交。提交前把截图和日志里的 IP、主机名、账号打码。</li>
+<li>全部放进取得算力后新建的 <code>910b_evidence/&lt;日期&gt;/</code> 目录（和本清单放在一起）提交。提交前把截图和日志里的 IP、主机名、账号打码。</li>
 <li>停服务：<code>docker rm -f alarm-llm</code>（MindIE 则停 daemon），再按平台要求释放节点，确认不再计机时。</li>
 </ul>
 <h2>6 止损规则</h2>
@@ -174,15 +182,15 @@ python -m alarmagent.jiuwen MANCA-T11-XMV3
 </thead>
 <tbody>
 <tr>
-<td><code>deliverables/llm/README.md</code> 的“昇腾 910B”一行</td>
+<td>《大模型说明》的“昇腾 910B”一行</td>
 <td>模型名、版本、来源与许可证；服务框架与版本；主案例 3 次耗时、审核结论、HBM 峰值；证据目录</td>
 </tr>
 <tr>
 <td>Story 价值表“单个事件全流程耗时”</td>
-<td>910B 上 3 次耗时的中位数，注明是否含隧道开销（Story 由主会话改，数字报给它）</td>
+<td>910B 上 3 次耗时的中位数，注明是否含隧道开销</td>
 </tr>
 <tr>
-<td><code>docs/实施文档.md</code> 表 6</td>
+<td>《实施文档》的硬件估算表</td>
 <td>把 910B 一行从“估算”改成实测显存</td>
 </tr>
 </tbody>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>说明 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E8%AF%B4%E6%98%8E.md">原文 md</a></nav><main><h1>01　Tennessee-Eastman-Process Alarm Management Dataset（Manca）</h1>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发布方</td>
+<td>G. Manca，IEEE DataPort（2020）</td>
+</tr>
+<tr>
+<td>出处</td>
+<td>DOI：10.21227/326k-qr90；网址：https://ieee-dataport.org/open-access/tennessee-eastman-process-alarm-management-case-study</td>
+</tr>
+<tr>
+<td>论文</td>
+<td>数据集附带的 Technical Report V1.2（附录 C 报警限、附录 D 各试验注入的故障）</td>
+</tr>
+<tr>
+<td>许可</td>
+<td>CC BY 4.0（IEEE DataPort Open Access）</td>
+</tr>
+<tr>
+<td>许可怎么核实的</td>
+<td>读发布方的数据集页面或接口（Zenodo、figshare、DataCite、Dataverse、IEEE DataPort、UCI、GitHub、Hugging Face），登记在资料登记表 DS-03；见 01_公开数据集/许可核实记录.md</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>1_Tests.zip 含 100 次试验，每次试验 3 个报警处理版本（1_Original、2_Filter、3_Deadband），每个版本有 TOUT、XMV、SIMOUT、ALARMS 四个表；试验 11 每个表 35431 行（10 秒一个点，约 98.4 试验小时），XMV 12 列、SIMOUT 73 列、ALARMS 81 列；2nd_Alarm_Dataset_5Classes.zip 含 1000 个报警时序 CSV（5 类）</td>
+</tr>
+<tr>
+<td>本机文件</td>
+<td>data/raw/tep_alarm_manca/，下载记录 5 个文件、合计 16.99 GB；大小和哈希见 MANIFEST.csv</td>
+</tr>
+<tr>
+<td>我们怎么用</td>
+<td>已接入：主案例 MANCA-T11-XMV3 和另外两个演示工况；291 个没参与调参的工况的正式评测；三个报警治理版本的报警统计</td>
+</tr>
+<tr>
+<td>结果在哪</td>
+<td>03_主案例运行记录、04_291工况正式评测；Story、典型案例的全部主案例数字</td>
+</tr>
+</tbody>
+</table></div>
+<h2>原始样例</h2>
+<ul>
+<li>样例_试验11_死区版本_XMV前200行.csv</li>
+<li>样例_试验11_死区版本_SIMOUT前200行.csv</li>
+<li>样例_试验11_死区版本_ALARMS前200行.csv</li>
+</ul>
+<p>原始 xlsx 没有表头，列名按技术报告补：SIMOUT 是 XMEAS(1–73)，XMV 是 XMV(1–12)，ALARMS 是 XMEAS(1–73，不含 19) 和 XMV(1、2、3、4、6、7、8、10、11) 的报警变量。数值原样，没有改动。</p>
+<h2>图</h2>
+<ul>
+<li>图1_试验11_原始趋势.png</li>
+<li>图2_试验11_报警变量个数.png</li>
+</ul>
+<p>图里是原始数值直接画出来的，没有滤波、重采样或归一化；报警分布图只做计数。</p>
+<h2>处理链路</h2>
+<ol>
+<li>从 IEEE DataPort 登录下载 5 个文件，放进 data/raw/tep_alarm_manca/，按 MANIFEST.csv 核对 SHA-256</li>
+<li>alarmagent manca-import --check-tests 1-2：先用试验 1、2 逐列核对报警限，再把试验 1、10、11 写成 data/generated/MANCA-*</li>
+<li>python -m alarmagent.jiuwen MANCA-T11-XMV3：分析主案例，运行记录写到 runs/（入库副本见 03_主案例运行记录）</li>
+<li>alarmagent manca-eval：试验 1、10、11 以外的全部异常工况，规则模式，结果见 04_291工况正式评测</li>
+<li>alarmagent manca-versions：三个报警处理版本从故障到停车的报警次数</li>
+</ol>
+</main></body></html>

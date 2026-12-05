@@ -1,0 +1,28 @@
+﻿编号,名称,类别,来源 URL,DOI／文号,许可或文件性质,能否再分发入库,装置类型,规模,有报警日志,有操作日志,故障类别,用途,获取日期,摘要,核实状态
+DS-01,Cranfield Three-Phase Flow Facility,过程数据,https://ieee-dataport.org/documents/three-phase-flow-facility,10.21227/0b7j-q780,CC BY 4.0（第三方 Xiangrui Zhang 上传）,可入库,油、水、气三相流分离装置,22 MB，xlsx,无,无,"6 种：空气管线堵塞、水管线堵塞、顶部分离器入口堵塞、旁路打开、段塞流、2"" 管线憋压",不用,,,待核实
+DS-02,PRONTO heterogeneous benchmark,过程＋报警数据,https://zenodo.org/records/1341583,10.5281/zenodo.1341583,CC BY 4.0,可入库,Cranfield 多相流装置,3 个文件，1.72 GB,有（DeltaV 报警、事件、变更日志）,有,air leakage、air blockage 等，完整清单在其技术报告里,可用，未接入,2026-11-26,唯一同时有报警日志和操作员日志的公开数据,已核实
+DS-03,Tennessee-Eastman-Process Alarm Management Dataset（Manca）,过程＋报警数据,https://ieee-dataport.org/open-access/tennessee-eastman-process-alarm-management-case-study,10.21227/326k-qr90,CC BY 4.0,可入库,TEP（反应、分离、压缩）,5 个文件，16.99 GB,有,无,各次试验的异常工况、正常稳态，另有 ETFA2025 五分类数据,已接入：主案例和另外两个演示工况；291 个未调参工况的正式评测,2026-11-26,和现有 TEP 同源，可做报警洪水,已核实
+DS-04,3W Dataset 2.0.0（Petrobras）,过程数据,https://github.com/petrobras/3W,10.6084/m9.figshare.29205836.v1,数据 CC BY 4.0，代码 Apache-2.0,可入库,海上油井,1 个文件，1.79 GB,无,无,10 类：正常、BSW 突增、DHSV 误关、严重段塞流、流动不稳定、产能快速下降、PCK 快速节流、PCK 结垢、生产管线水合物、服务管线水合物,只登记,2026-11-26,真实油气井异常事件,已核实
+DS-05,CSTR / 煤化工 / 铝电解数据（Fan）,过程数据,https://ieee-dataport.org/documents/datasets-aluminum-electrolysis-process-coal-chemical-process-and-cstr,10.21227/06zb-7m23,CC BY 4.0,可入库,连续搅拌釜反应器、炼焦,32 MB,无,无,CSTR：正常加 12 种故障（催化剂失活、换热结垢、传感器漂移等）,不用,,补反应器故障,待核实
+DS-06,Extended TEP（Reinartz 2021）,过程数据,https://data.dtu.dk/articles/dataset/Tennessee_Eastman_Reference_Data_for_Fault-Detection_and_Decision_Support_Systems/13385936,10.11583/DTU.13385936.v1,CC0,可入库,TEP 多工况,6 × 约 24 GB,无,无,6 种工况 × 28 种故障 × 500 次重复,只登记,2026-11-26,只取 1 个模式,已核实
+DS-07,IndPenSim 100 批次,过程数据,https://data.mendeley.com/datasets/pdnjz7zz5x/2,10.17632/pdnjz7zz5x.2,数据 CC BY 4.0（配套论文 CC BY-NC-ND）,可入库,间歇发酵,1 个文件，0.50 GB,无,有（第 31–60 批手动控制）,第 91–100 批含故障,只登记,2026-11-26,,已核实
+DS-08,Nuclear Power Plant Alarm Dataset,报警日志,https://ieee-dataport.org/open-access/nuclear-power-plant-alarm-dataset,10.21227/g2fa-9y43,CC BY 4.0,可入库,核电（仿真）,3 个文件，0.03 GB,有,无,报警洪泛分类,只登记,2026-11-26,可验证报警洪泛方法,已核实
+DS-09,ALPI 报警日志（包装行业）,报警日志,https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi,10.21227/nfv6-k750,CC BY 4.0,可入库,20 台包装机（非流程工业）,2 个文件，0.01 GB,有（真实，154 种报警码）,无,,只登记,2026-11-26,相关度低,已核实
+DS-10,TEP（Rieth 2017）,过程数据,https://doi.org/10.7910/DVN/6C3JR1,10.7910/DVN/6C3JR1,公共领域,可入库,TEP,原始 RData 518.74 MB（按 MANIFEST）；全量评测 610 个事件,无（报警由 ±4σ 生成）,无,IDV01–20 加无故障运行,已接入,2026-11-26,,已核实
+DS-11,"批式精馏（Arweiler et al., RPTU）",过程数据,https://doi.org/10.5281/zenodo.17395543,10.5281/zenodo.17395543,CC BY 4.0,可入库,实验室间歇精馏塔,119 次实验，导入后 105 个事件,无（报警由 ±4σ 生成）,无,再沸器加热、漏入、冷凝、夹套加热、真空、起泡、回流等,已接入,2026-11-26,,已核实
+DS-12,SWaT / WADI（iTrust）,过程数据,https://www.sutd.edu.sg/itrust/itrust-labs/datasets/terms-of-usage/,,条款禁止转给他人,不可用,水处理（网络攻击）,,,,,不用,,,不可用
+DS-13,DAMADICS,过程数据,https://iair.mchtr.pw.edu.pl/Damadics,,没写许可，只有版权声明,不可用,糖厂执行机构,约 83 MB,,,,不用,,,不可用
+DS-14,Debutanizer / SRU（Fortuna）,过程数据,https://home.deec.uc.pt/~rui/publications/datasets.html,,没写许可,不可用,脱丁烷塔、硫回收,,无,无,只能做软测量,不用,,,不可用
+DS-15,SKAB,过程数据,https://github.com/waico/SKAB,,GPL-3.0,只引用,水泵回路,35 个 CSV,无,无,,不用,,,不可用
+DS-16,HAI,过程数据,https://github.com/icsdataset/hai,,README 写 CC BY-SA 4.0，元数据写 CC BY 4.0，按 SA 处理,只引用,锅炉、汽轮机、水处理,,,,标签是网络攻击,不用,,,不可用
+DS-18,FailureSensorIQ（IBM）,过程数据,https://huggingface.co/datasets/ibm-research/FailureSensorIQ,,Apache-2.0,可入库,10 类工业设备（故障模式—传感器问答）,9 个文件，约 11.8 MB（8296 道题）,无,无,,只登记,2026-11-26,,已核实
+DS-19,UCI Condition Monitoring of Hydraulic Systems,过程数据,https://archive.ics.uci.edu/dataset/447,10.24432/C5CW21,CC BY 4.0,可入库,液压系统（冷却器、阀、泵、蓄能器）,1 个文件，0.08 GB,无,无,,只登记,2026-11-26,,已核实
+DS-20,UCI MetroPT-3,过程数据,https://archive.ics.uci.edu/dataset/791,10.24432/C5VW3R,CC BY 4.0,可入库,空压机,1 个文件，0.22 GB,无,无,,只登记,2026-11-26,,已核实
+DS-22,模拟装置扩展集（10 类故障 × 500，本团队生成）,过程＋报警数据,alarm-agent: alarmagent import sim --per-type 500,,本团队自有，随作品开源,可入库,模拟精馏装置,5000 个事件，约 1.3 GB,有,无,,只登记,2026-11-26,含新增的泵汽蚀、预热器结垢两类故障；不进交付数据集,已核实
+DS-23,TEP 混合故障数据集（天津大学 HybridFaultDataset）,过程数据,https://github.com/TJU-SMART-Lab/HybridFaultDataset,,MIT,可入库,TEP,20 个 .npy，3.56 GB,无,无,正常、单故障、2/3/4 个故障同时发生,只登记,2026-11-26,,已核实
+DS-24,TEP 报警文本数据（tep_alarms_text）,报警日志,https://github.com/andreenko-repo/tep_alarms_text,,CC0-1.0,可入库,TEP,仓库压缩包约 18 MB,有,无,,只登记,2026-11-26,,已核实
+DS-25,TE-GvA（TEP 证据收集与处置决策数据集）,衍生决策数据,https://zenodo.org/records/23830595,10.5281/zenodo.23830595,CC BY 4.0,可入库,TEP（仿真）,1 个 zip，211 MB,无,无,TEP 故障驱动的处置决策；每个候选动作带反事实代价标签,只登记,2026-11-26,为“先收集证据还是直接处置”加工的张量，不是原始过程数据,已核实
+DS-26,油气输送多相流实验台架数据（Mazzuto 2025）,过程数据,https://zenodo.org/records/16978349,10.5281/zenodo.15977125（总 DOI；v1 为 15977126，v2 为 16978349）,CC BY 4.0,可入库,油气输送多相流实验台架,约 64 MB，JSON,无,无,7 类异常（泄漏、堵塞等）× 3 档严重度，另有 46 个正常工况,只登记,2026-11-26,8 个传感器、3 个 PID，0.1 秒采样，每次约 3 分钟；可作预警的小型补充测试集,已核实
+DS-27,TEP 因果有向图（TE_General_Digraph_Vs01.m）,工艺拓扑,https://zenodo.org/records/5171869,10.5281/zenodo.5171869,CC BY 4.0,可入库,TEP,63 KB，MATLAB 源码,无,无,,只登记（候选：根因的工艺拓扑约束）,2026-11-26,约 475 个顶点的符号有向图，邻接矩阵按模型方程导出，附根因候选表和效应表,已核实
+DS-28,Dataset of Manipulations on the Tennessee Eastman Process（CMU）,过程数据,https://doi.org/10.1184/R1/23805552,10.1184/R1/23805552,CC BY 4.0,可入库,TEP（仿真）,286 个 CSV，解压约 23 GB,无,无,对单个传感器或执行器施加偏移、累加、漂移三类操纵，各四种幅度,只登记,2026-11-26,约 1.8 秒采样，可把预警提前量算细；单点异常的全流程响应可用于学传播关系,已核实
+DS-29,经典 TEP 数据（MIT Braatz 课题组 TE_process.zip）,过程数据,http://web.mit.edu/braatzgroup/links.html,,原发布页没写许可；第三方 GitHub 镜像的 readme 是 University of Illinois 宽松许可，文字指软件，是否覆盖数据不明确,只引用,TEP（仿真）,48 个文件，26 MB,无,无,正常工况 + 21 类故障，训练集和测试集,不用,2026-11-26,论文里最常用的 TEP 基准,待核实

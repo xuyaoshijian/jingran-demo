@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>说明 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E8%AF%B4%E6%98%8E.md">原文 md</a></nav><main><h1>04　PRONTO heterogeneous benchmark dataset（多相流实验装置）</h1>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发布方</td>
+<td>Stief、Tan、Cao、Ottewill、Thornhill、Baranowski，Zenodo（2019）</td>
+</tr>
+<tr>
+<td>出处</td>
+<td>DOI：10.5281/zenodo.1341583；网址：https://zenodo.org/records/1341583</td>
+</tr>
+<tr>
+<td>论文</td>
+<td>Stief 等，A heterogeneous benchmark dataset for data analytics: Multiphase flow facility case study，Journal of Process Control 79 (2019) 41–55</td>
+</tr>
+<tr>
+<td>许可</td>
+<td>CC BY 4.0</td>
+</tr>
+<tr>
+<td>许可怎么核实的</td>
+<td>读发布方的数据集页面或接口（Zenodo、figshare、DataCite、Dataverse、IEEE DataPort、UCI、GitHub、Hugging Face），登记在资料登记表 DS-02；见 01_公开数据集/许可核实记录.md</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>解压后 9 个子目录，其中 4 个工况（C0 Normal and Slugging conditions、C1 Air Blockage、C2 Air Leakage、C3 Diverted flow），其余为附加数据、操作记录、照片、预处理数据和技术文档；报警与事件日志 6 份（DeltaV，毫秒时间戳）；过程数据 1 秒一个点，高频压力 5 kHz，超声 10 kHz，另有试验录像</td>
+</tr>
+<tr>
+<td>本机文件</td>
+<td>data/raw/pronto/，下载记录 3 个文件、合计 1.72 GB；大小和哈希见 MANIFEST.csv</td>
+</tr>
+<tr>
+<td>我们怎么用</td>
+<td>已下载、核实许可，未接入：有真实 DeltaV 报警和事件日志，可作报警序列分析的参考</td>
+</tr>
+<tr>
+<td>结果在哪</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2>原始样例</h2>
+<ul>
+<li>样例_报警与事件日志前200行.csv</li>
+<li>样例_过程数据前200行.csv</li>
+</ul>
+<p>报警样例取自 C1 Air Blockage/Test2/Alarm and Events/0907Testday2_AlmEvt.txt；数据集自带的 README 含作者联系方式，没有随附，引用信息写在本说明里。</p>
+<h2>图</h2>
+<ul>
+<li>图1_报警按模块计数.png</li>
+<li>图2_过程变量原始趋势.png</li>
+</ul>
+<p>图里是原始数值直接画出来的，没有滤波、重采样或归一化；报警分布图只做计数。</p>
+<h2>处理链路</h2>
+<ol>
+<li>从 Zenodo 下载，按 MANIFEST.csv 核对 md5，解压到 data/raw/pronto/extracted/</li>
+<li>未接入（没有导入程序，评测集里没有它的事件）</li>
+</ol>
+</main></body></html>

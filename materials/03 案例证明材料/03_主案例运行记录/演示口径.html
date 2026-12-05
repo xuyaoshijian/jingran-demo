@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>演示口径 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E6%BC%94%E7%A4%BA%E5%8F%A3%E5%BE%84.md">原文 md</a></nav><main><h1>演示口径：主案例 MANCA-T11-XMV3</h1>
+<p>由 <code>scripts/demo_facts.py</code> 从数据和分析结果自动生成（运行 <code>20261128-005602_MANCA-T11-XMV3_jiuwen-llm</code>）。Story、视频脚本、蓝图文档和大屏只引用这张表里的数字；重新分析后先重跑这个脚本，再改文档。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>口径</th>
+<th>出处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>案例</td>
+<td>MANCA-T11-XMV3：TEP 报警数据 试验 11：A 进料阀关闭（100%（阀门全关））</td>
+<td>Manca 技术报告附录 D（试验 11），Manca, TEP alarm management dataset (Technical Report V1.2)，CC BY 4.0</td>
+</tr>
+<tr>
+<td>故障发生</td>
+<td>19:15</td>
+<td>附录 D：第 3 段异常的 ARC 起点；时间轴从 2026-11-21 00:00 起按试验小时换算</td>
+</tr>
+<tr>
+<td>最早预警</td>
+<td>19:17 提示 XMV-003 将越 L 限，比实际报警（19:20）提前 3.0 分钟</td>
+<td><code>deliverables/eval/三条线对比/运行目录/20261128-005602_MANCA-T11-XMV3_jiuwen-llm/result.json</code> 预警阶段 replay_early_warning</td>
+</tr>
+<tr>
+<td>第一条报警</td>
+<td>19:20　XMV-003 A 进料阀（XMV 3） L</td>
+<td><code>data/generated/MANCA-T11-XMV3/alarms.parquet</code>（数据集自带报警变量，3_Deadband 版本）</td>
+</tr>
+<tr>
+<td>分析截点（演示设定）</td>
+<td>19:35:10（首报后 15 分钟）；距故障 20 分钟；截取到这一刻的数据开始分析，59.5 秒后给出结论（见下一行）</td>
+<td><code>deliverables/eval/三条线对比/运行目录/20261128-005602_MANCA-T11-XMV3_jiuwen-llm/result.json</code>；分析时刻由 analysis.json 的 minutes_after_first_alarm 决定</td>
+</tr>
+<tr>
+<td>分析耗时</td>
+<td>59.5 秒（openJiuwen WorkflowAgent，大模型模式；模型调用 8 次、工具调用 19 次）</td>
+<td><code>deliverables/eval/三条线对比/运行目录/20261128-005602_MANCA-T11-XMV3_jiuwen-llm/trace.jsonl</code>，本地开发机 Gemma 4 31B</td>
+</tr>
+<tr>
+<td>首要根因</td>
+<td>XMV-003（工艺/设备异常，置信度高，算法得分 0.773）；第二名 XME-001</td>
+<td><code>deliverables/eval/三条线对比/运行目录/20261128-005602_MANCA-T11-XMV3_jiuwen-llm/result.json</code>；真值 XMV-003, XME-001（附录 D 注入的故障）</td>
+</tr>
+<tr>
+<td>处置建议</td>
+<td>4 条（立即 2、短期 1、跟踪 1），引用 §2.1、§2.2；排查步骤 2 条</td>
+<td><code>deliverables/eval/三条线对比/运行目录/20261128-005602_MANCA-T11-XMV3_jiuwen-llm/result.json</code>；手册 <code>src/alarmagent/knowledge/tep_alarm_response_manual.md</code></td>
+</tr>
+<tr>
+<td>审核</td>
+<td>通过：核对数字 20 个、引用 11 处、建议 4 条</td>
+<td><code>deliverables/eval/三条线对比/运行目录/20261128-005602_MANCA-T11-XMV3_jiuwen-llm/result.json</code></td>
+</tr>
+<tr>
+<td>后果 1</td>
+<td>22:57　汽提塔液位（XMEAS 15） L 报警</td>
+<td><code>data/generated/MANCA-T11-XMV3/alarms.parquet</code></td>
+</tr>
+<tr>
+<td>后果 2</td>
+<td>00:04　汽提塔液位（XMEAS 15） LL 报警</td>
+<td><code>data/generated/MANCA-T11-XMV3/alarms.parquet</code></td>
+</tr>
+<tr>
+<td>后果 3</td>
+<td>01:51　反应器压力（XMEAS 7） H 报警</td>
+<td><code>data/generated/MANCA-T11-XMV3/alarms.parquet</code></td>
+</tr>
+<tr>
+<td>紧急停车</td>
+<td>02:25（故障后 7 小时 10 分；距智能体给出结论约 6.8 小时）</td>
+<td>过程数据在此结束（Manca 数据集中停车即仿真结束）；数据集记录的是无人干预时的结果</td>
+</tr>
+</tbody>
+</table></div>
+<h2>说明</h2>
+<ul>
+<li>这是演示口径，不是评测成绩：3 个演示工况的分析参数是看着这 3 个工况调的。评测成绩看没参与调参的 291 个工况（<code>deliverables/manca_eval/</code>，规则模式，首要根因第 1 名命中 217/291）和三条线对比（<code>deliverables/eval/三条线对比/</code>）。</li>
+<li>数据为仿真（TEP），不是企业生产数据；数据集中无人干预，所以停车是“不处置的后果”，不是本系统的结果。</li>
+<li>系统只建议、不执行；页面上的“确认 / 驳回”只记录在页面内，不下发 DCS。</li>
+<li>这次运行有 3 次工具调用返回了分析时刻 19:35:10 之后的数据：T3 预警阶段 replay_early_warning 返回了一次 19:47:00 的后续报警确认（XME-010 19:30:10 预警后报警）；T6 根因阶段 get_trend 没给时间范围，返回了到次日 02:25:00 的数据，含停车；T7 根因阶段 get_trend 的终点（end）为 20:00:00。T4 forecast_limits 里的 19:45、19:48 是预测的越限时刻，不算。最终根因前三名（XMV-003、XME-001、XME-016）与算法排序（rank_root_causes，只用分析时刻之前的数据）一致，越过的数据只用在模型写的根因说明里。2026-12-03 起代码把每次工具调用的时间截到分析时刻（<code>agents/base.py</code> 的 <code>bound_to</code>），之后的运行不再越过。</li>
+</ul>
+</main></body></html>

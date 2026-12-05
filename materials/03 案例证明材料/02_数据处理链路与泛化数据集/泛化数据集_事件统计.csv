@@ -1,0 +1,32 @@
+﻿来源,故障性质,评测角色,划分,真值来源,事件数
+Manca TEP 演示工况,process,locate,demo,injected,1
+Manca TEP 演示工况,process,locate,demo,literature,2
+TEP 仿真（Rieth 2017）,none,negative,test,injected,110
+TEP 仿真（Rieth 2017）,process,abstain,dev,literature,21
+TEP 仿真（Rieth 2017）,process,abstain,test,literature,9
+TEP 仿真（Rieth 2017）,process,detect_only,dev,literature,35
+TEP 仿真（Rieth 2017）,process,detect_only,test,literature,15
+TEP 仿真（Rieth 2017）,process,locate,dev,literature,84
+TEP 仿真（Rieth 2017）,process,locate,test,literature,336
+批式精馏实验装置（真实）,instrument,detect_only,test,derived,1
+批式精馏实验装置（真实）,instrument,locate,test,expert_annotation,2
+批式精馏实验装置（真实）,none,negative,dev,expert_annotation,10
+批式精馏实验装置（真实）,none,negative,test,expert_annotation,28
+批式精馏实验装置（真实）,process,detect_only,dev,expert_annotation,2
+批式精馏实验装置（真实）,process,detect_only,test,expert_annotation,15
+批式精馏实验装置（真实）,process,locate,dev,derived,5
+批式精馏实验装置（真实）,process,locate,dev,expert_annotation,5
+批式精馏实验装置（真实）,process,locate,test,derived,11
+批式精馏实验装置（真实）,process,locate,test,expert_annotation,26
+模拟精馏装置,instrument,locate,demo,injected,1
+模拟精馏装置,instrument,locate,dev,injected,50
+模拟精馏装置,instrument,locate,test,injected,200
+模拟精馏装置,instrument,nuisance,dev,injected,6
+模拟精馏装置,instrument,nuisance,test,injected,24
+模拟精馏装置,multiple,locate,dev,injected,14
+模拟精馏装置,multiple,locate,test,injected,56
+模拟精馏装置,none,negative,dev,injected,8
+模拟精馏装置,none,negative,test,injected,32
+模拟精馏装置,process,locate,demo,injected,4
+模拟精馏装置,process,locate,dev,injected,34
+模拟精馏装置,process,locate,test,injected,136

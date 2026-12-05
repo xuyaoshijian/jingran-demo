@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>测试与CI记录 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E6%B5%8B%E8%AF%95%E4%B8%8ECI%E8%AE%B0%E5%BD%95.md">原文 md</a></nav><main><h1>测试与持续集成记录</h1>
+<h2>全量自动化测试</h2>
+<ul>
+<li><strong>时间和对象</strong>：2026-12-05 02:22（北京时间）。代码基于提交 <code>7b250d6</code>（合并 #60–#64 之后的提交分支），加上本次新增的案例证明材料。</li>
+<li><strong>命令</strong>：在代码仓库根目录运行 <code>python -m pytest -q</code>。</li>
+<li><strong>结果</strong>：319 项全部通过，0 项失败，0 项跳过。</li>
+<li><strong>测试文件</strong>：39 个，分四类。
+<ul>
+<li>算法和工具：报警统计、事件聚合、趋势预警、根因排序、算子契约、数据扰动、泛化评测、Manca 评测。</li>
+<li>智能体：openJiuwen 工作流、审核规则、问答、智能体模板，以及 MCP 的 stdio 和 HTTP 接口。</li>
+<li>资产：信息模型、本体、知识库检索、TEP 手册、演示服务、大屏、价值测算、拦截原型（模拟、需企业预授权，不连控制系统）。</li>
+<li>交付物：文档版式和文档里的数字、三个视频的旁白和字幕、典型案例、提交包结构，以及本证据包。</li>
+</ul>
+</li>
+<li><strong>数字一致性</strong>：测试会核对文档、典型案例和视频旁白里的主案例数字，必须和《演示口径》一致。例如分析耗时 59.5 秒、根因 XMV-003 得分 0.773、三版本报警 319 / 42 / 33 次、正式评测 217/291。</li>
+</ul>
+<h2>持续集成（GitHub Actions）</h2>
+<ul>
+<li><strong>工作流</strong>：仓库里的 <code>.github/workflows/tests.yml</code>。</li>
+<li><strong>触发</strong>：每个 PR，以及 main 分支的推送。</li>
+<li><strong>做什么</strong>：在 Ubuntu、Python 3.12 上执行 <code>pip install -e &quot;.[dev,jiuwen]&quot;</code>（含 openJiuwen），再跑全量 <code>python -m pytest -q</code>。CI 上没有模型服务，设 <code>ALARM_LLM_ENABLED=0</code>，按规则模式运行。
+&lt;!-- CI 运行记录：由 make_proof.py refresh 生成 --&gt;</li>
+<li><strong>运行记录</strong>：截至 2026-12-05 17:58（北京时间），tests 工作流共运行 168 次：成功 155 次、失败 12 次、进行中 1 次。</li>
+<li><strong>检查失败时合并的 PR</strong>：合并前跑全量测试；12-05 凌晨（北京时间）有 4 个 PR（#65、#67、#68、#69）在检查失败时合并，原因是换行符导致证据清单哈希不一致，随后用 .gitattributes 修复（f52f1a0）；提交分支最近一次 CI（d0c44c0，12-05 17:58 北京时间）结果：进行中。
+&lt;!-- CI 运行记录结束 --&gt;</li>
+<li><strong>跳过的一项</strong>：CI 跳过 <code>test_proof.py</code> 里的一项哈希核对。原因是本证据包的 SHA-256 按 Windows 组装机上的提交版计算，那台机器检出文本文件时用 CRLF 换行。组装提交包时，<code>scripts/build_submission.py</code> 会再核对一遍。</li>
+</ul>
+<h2>文档自检</h2>
+<p>每份 Word 都由 <code>scripts/build_docs.py</code> 生成，生成后再读回来自检，检查四项：</p>
+<ul>
+<li>版式：封面、目录、版本记录、页眉页脚、宋体小四、1.5 倍行距；</li>
+<li>必备章节和必备图；</li>
+<li>实施文档的每个步骤都带【检查方式】或【验证结果】；</li>
+<li>主案例的分析耗时、结论到停车的时间，和《演示口径》一致。</li>
+</ul>
+<h2>开发过程</h2>
+<p>PR 清单见同目录的 <code>PR清单.md</code>：按 GitHub 的记录照录编号、标题、状态和时间（标题照录），PR 数截至生成时（北京时间），写在清单开头。仓库是私有的，评审打不开链接，所以写成文字。</p>
+</main></body></html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>链路 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E9%93%BE%E8%B7%AF.md">原文 md</a></nav><main><h1>数据处理链路：从原始文件到评测结果</h1>
+<p>接入评测的四类数据都走同一条链路：下载原始文件并核对哈希，导入命令按接入规范转成每个事件五个文件，再用同一套代码分析和评测。命令在可运行应用包（提交包 01）解压后的目录或代码仓库根目录执行；原始数据要先按各数据集 说明.md 下载到 <code>data/raw/</code>。</p>
+<p>每个事件的五个文件是：<code>process.parquet</code>（过程数据）、<code>alarms.parquet</code>（报警日志）、<code>tags.parquet</code>（位号表）、<code>topology.json</code>（工艺影响图）、<code>meta.json</code>（来源、许可、真值、评测角色、数据划分）。格式见提交包 16 数据模型。</p>
+<h2>Manca TEP 报警管理数据集（01_公开数据集/01）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>命令</th>
+<th>输出</th>
+<th>在 03 的哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下载并核对</td>
+<td>从 IEEE DataPort 下载 5 个文件，放进 <code>data/raw/tep_alarm_manca/</code>；<code>Get-FileHash</code> 核对</td>
+<td>原始 zip 和技术报告</td>
+<td>01_公开数据集/01_Manca_TEP报警管理数据集/MANIFEST.csv</td>
+</tr>
+<tr>
+<td>导入</td>
+<td><code>alarmagent manca-import --check-tests 1-2</code></td>
+<td><code>data/generated/MANCA-T01-IDV1</code>、<code>MANCA-T10-IDV6</code>、<code>MANCA-T11-XMV3</code>；导入前用试验 1、2 按附录 C 和表 3.5 逐列核对报警限，不一致就报错退出</td>
+<td>—</td>
+</tr>
+<tr>
+<td>三版本报警统计</td>
+<td><code>alarmagent manca-versions</code></td>
+<td>从故障到停车 319 / 42 / 33 次</td>
+<td>03_主案例运行记录/三版本报警统计.json</td>
+</tr>
+<tr>
+<td>分析主案例</td>
+<td><code>python -m alarmagent.jiuwen MANCA-T11-XMV3</code>（大模型）；加 <code>--rules</code> 为规则模式</td>
+<td><code>runs/&lt;时间&gt;_MANCA-T11-XMV3_*/</code>：report.md、result.json、trace.jsonl</td>
+<td>03_主案例运行记录</td>
+</tr>
+<tr>
+<td>正式评测</td>
+<td><code>alarmagent manca-eval</code></td>
+<td>试验 1、10、11 以外的全部异常工况，规则模式，参数不动</td>
+<td>04_291工况正式评测</td>
+</tr>
+<tr>
+<td>三条线对比</td>
+<td><code>alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3</code></td>
+<td>8 个工况、三种做法</td>
+<td>05_三条线对比与扰动测试</td>
+</tr>
+</tbody>
+</table></div>
+<h2>TEP 仿真数据（Rieth 2017，01_公开数据集/02）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>命令</th>
+<th>输出</th>
+<th>在 03 的哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下载并核对</td>
+<td>从 Harvard Dataverse 下载 RData，放进 <code>data/raw/tep/</code>，按 md5.txt 核对</td>
+<td>原始 RData</td>
+<td>01_公开数据集/02_TEP_Rieth2017/MANIFEST.csv</td>
+</tr>
+<tr>
+<td>导入</td>
+<td><code>alarmagent import tep</code></td>
+<td><code>data/bench/TEP-*</code>，610 个事件（真值按文献整理，待工艺专家复核）</td>
+<td>02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv</td>
+</tr>
+<tr>
+<td>评测</td>
+<td><code>alarmagent bench run --name &lt;名称&gt; --dataset tep</code>；<code>alarmagent bench report --name &lt;名称&gt;</code></td>
+<td>泛化性评测报告</td>
+<td>还没有正式成绩（见主文档）</td>
+</tr>
+</tbody>
+</table></div>
+<h2>批式精馏实验装置（RPTU，01_公开数据集/03）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>命令</th>
+<th>输出</th>
+<th>在 03 的哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下载并核对</td>
+<td>从 Zenodo 下载 5 个 zip，放进 <code>data/raw/batchdist/zips/</code>，解压到 <code>x/</code></td>
+<td>原始 zip</td>
+<td>01_公开数据集/03_批式精馏实验装置_RPTU/MANIFEST.csv</td>
+</tr>
+<tr>
+<td>导入</td>
+<td><code>alarmagent import batchdist</code></td>
+<td><code>data/bench/BD-*</code>，105 个事件；位号改名，按统计方法算报警限（不是装置的设计报警限），生成报警日志和根因映射</td>
+<td>02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv</td>
+</tr>
+<tr>
+<td>评测</td>
+<td><code>alarmagent bench run --name bd-smoke --dataset batchdist</code>；<code>alarmagent bench report --name bd-smoke</code></td>
+<td>纯规则冒烟基线</td>
+<td>06_真实批式精馏装置基线</td>
+</tr>
+</tbody>
+</table></div>
+<h2>模拟精馏装置（本团队，01_公开数据集/15）</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>命令</th>
+<th>输出</th>
+<th>在 03 的哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生成演示场景</td>
+<td><code>alarmagent simulate</code></td>
+<td><code>data/generated/S1</code>…<code>S5</code></td>
+<td>01_公开数据集/15_模拟精馏装置_本团队</td>
+</tr>
+<tr>
+<td>生成随机变体</td>
+<td><code>alarmagent import sim</code></td>
+<td><code>data/bench/SIM-*</code>，560 个事件（真值为注入的故障）</td>
+<td>02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv</td>
+</tr>
+<tr>
+<td>对比和扰动测试</td>
+<td><code>alarmagent compare …</code>；<code>alarmagent perturb-eval</code></td>
+<td>三条线对比、扰动测试</td>
+<td>05_三条线对比与扰动测试</td>
+</tr>
+</tbody>
+</table></div>
+<h2>汇总成数据集资产</h2>
+<p><code>python scripts/build_deliverables.py</code> 把上面的事件打包成多装置报警泛化评测数据集，见提交包 21。包里的 <code>scenarios.csv</code> 列出全部事件，并随包附抽样数据；全量按包里的 <code>reproduce.md</code> 从原始数据重建。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>事件数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TEP 仿真（Rieth 2017）</td>
+<td>610</td>
+</tr>
+<tr>
+<td>模拟精馏装置（S1–S5 和 560 个随机变体）</td>
+<td>565</td>
+</tr>
+<tr>
+<td>批式精馏实验装置（真实）</td>
+<td>105</td>
+</tr>
+<tr>
+<td>Manca TEP 演示工况</td>
+<td>3</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>1283</td>
+</tr>
+</tbody>
+</table></div>
+<p>按故障性质、评测角色、数据划分（dev 调参、test 报成绩、demo 演示）和真值来源的分组统计，见同目录的 <code>泛化数据集_事件统计.csv</code>。表里的数字由 <code>make_proof.py chain</code> 逐个读取事件的 meta.json 统计得出。</p>
+</main></body></html>

@@ -1,0 +1,1499 @@
+{
+  "rules": {
+    "overall": {
+      "cases": 105,
+      "failed": 0,
+      "top1": {
+        "k": 13,
+        "n": 49,
+        "rate": 0.265,
+        "ci95": [
+          0.162,
+          0.403
+        ]
+      },
+      "top3": {
+        "k": 17,
+        "n": 49,
+        "rate": 0.347,
+        "ci95": [
+          0.229,
+          0.487
+        ]
+      },
+      "equipment_hit": {
+        "k": 13,
+        "n": 49,
+        "rate": 0.265,
+        "ci95": [
+          0.162,
+          0.403
+        ]
+      },
+      "kind_correct": {
+        "k": 33,
+        "n": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.68,
+          0.913
+        ]
+      },
+      "detected": {
+        "k": 39,
+        "n": 49,
+        "rate": 0.796,
+        "ci95": [
+          0.664,
+          0.885
+        ]
+      },
+      "warned_ahead": {
+        "k": 22,
+        "n": 49,
+        "median_min": 6.6
+      },
+      "detection_delay_median_min": 0.5,
+      "review_passed": {
+        "k": 49,
+        "n": 49,
+        "rate": 1.0,
+        "ci95": [
+          0.927,
+          1.0
+        ]
+      },
+      "detect_only": {
+        "k": 14,
+        "n": 18,
+        "rate": 0.778,
+        "ci95": [
+          0.548,
+          0.91
+        ]
+      },
+      "negative": {
+        "false_episode": {
+          "k": 30,
+          "n": 38,
+          "rate": 0.789,
+          "ci95": [
+            0.637,
+            0.889
+          ]
+        },
+        "false_diagnosis": {
+          "k": 13,
+          "n": 38,
+          "rate": 0.342,
+          "ci95": [
+            0.212,
+            0.501
+          ]
+        }
+      },
+      "seconds_p50": 0.26,
+      "seconds_p90": 0.35
+    },
+    "by_dataset": {
+      "batchdist": {
+        "cases": 105,
+        "failed": 0,
+        "top1": {
+          "k": 13,
+          "n": 49,
+          "rate": 0.265,
+          "ci95": [
+            0.162,
+            0.403
+          ]
+        },
+        "top3": {
+          "k": 17,
+          "n": 49,
+          "rate": 0.347,
+          "ci95": [
+            0.229,
+            0.487
+          ]
+        },
+        "equipment_hit": {
+          "k": 13,
+          "n": 49,
+          "rate": 0.265,
+          "ci95": [
+            0.162,
+            0.403
+          ]
+        },
+        "kind_correct": {
+          "k": 33,
+          "n": 40,
+          "rate": 0.825,
+          "ci95": [
+            0.68,
+            0.913
+          ]
+        },
+        "detected": {
+          "k": 39,
+          "n": 49,
+          "rate": 0.796,
+          "ci95": [
+            0.664,
+            0.885
+          ]
+        },
+        "warned_ahead": {
+          "k": 22,
+          "n": 49,
+          "median_min": 6.6
+        },
+        "detection_delay_median_min": 0.5,
+        "review_passed": {
+          "k": 49,
+          "n": 49,
+          "rate": 1.0,
+          "ci95": [
+            0.927,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 14,
+          "n": 18,
+          "rate": 0.778,
+          "ci95": [
+            0.548,
+            0.91
+          ]
+        },
+        "negative": {
+          "false_episode": {
+            "k": 30,
+            "n": 38,
+            "rate": 0.789,
+            "ci95": [
+              0.637,
+              0.889
+            ]
+          },
+          "false_diagnosis": {
+            "k": 13,
+            "n": 38,
+            "rate": 0.342,
+            "ci95": [
+              0.212,
+              0.501
+            ]
+          }
+        },
+        "seconds_p50": 0.26,
+        "seconds_p90": 0.35
+      }
+    },
+    "by_dataset_fault": {
+      "batchdist/bd_cooling": {
+        "cases": 5,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "top3": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "equipment_hit": {
+          "k": 3,
+          "n": 5,
+          "rate": 0.6,
+          "ci95": [
+            0.231,
+            0.882
+          ]
+        },
+        "kind_correct": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 5,
+          "rate": 0.4,
+          "ci95": [
+            0.118,
+            0.769
+          ]
+        },
+        "warned_ahead": {
+          "k": 2,
+          "n": 5,
+          "median_min": 4.5
+        },
+        "detection_delay_median_min": 2.1,
+        "review_passed": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+            0.566,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.27,
+        "seconds_p90": 0.3
+      },
+      "batchdist/bd_foaming": {
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "kind_correct": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.667,
+          "ci95": [
+            0.208,
+            0.939
+          ]
+        },
+        "warned_ahead": {
+          "k": 2,
+          "n": 3,
+          "median_min": 3.0
+        },
+        "detection_delay_median_min": 1.2,
+        "review_passed": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.26
+      },
+      "batchdist/bd_jacket_heating": {
+        "cases": 4,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 4,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.49
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+            0.046,
+            0.699
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 4,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.49
+          ]
+        },
+        "kind_correct": {
+          "k": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+            0.301,
+            0.954
+          ]
+        },
+        "detected": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "ci95": [
+            0.51,
+            1.0
+          ]
+        },
+        "warned_ahead": {
+          "k": 1,
+          "n": 4,
+          "median_min": 6.5
+        },
+        "detection_delay_median_min": 0.9,
+        "review_passed": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "ci95": [
+            0.51,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.23,
+        "seconds_p90": 0.27
+      },
+      "batchdist/bd_leak_in": {
+        "cases": 12,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 12,
+          "rate": 0.083,
+          "ci95": [
+            0.015,
+            0.354
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 12,
+          "rate": 0.083,
+          "ci95": [
+            0.015,
+            0.354
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 12,
+          "rate": 0.083,
+          "ci95": [
+            0.015,
+            0.354
+          ]
+        },
+        "kind_correct": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 12,
+          "n": 12,
+          "rate": 1.0,
+          "ci95": [
+            0.757,
+            1.0
+          ]
+        },
+        "warned_ahead": {
+          "k": 6,
+          "n": 12,
+          "median_min": 3.2
+        },
+        "detection_delay_median_min": 4.1,
+        "review_passed": {
+          "k": 12,
+          "n": 12,
+          "rate": 1.0,
+          "ci95": [
+            0.757,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.33,
+        "seconds_p90": 0.44
+      },
+      "batchdist/bd_level": {
+        "cases": 1,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "kind_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "detected": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.793
+          ]
+        },
+        "warned_ahead": {
+          "k": 0,
+          "n": 1,
+          "median_min": null
+        },
+        "detection_delay_median_min": null,
+        "review_passed": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.04,
+        "seconds_p90": 0.04
+      },
+      "batchdist/bd_reboiler_heating": {
+        "cases": 15,
+        "failed": 0,
+        "top1": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "top3": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "equipment_hit": {
+          "k": 5,
+          "n": 15,
+          "rate": 0.333,
+          "ci95": [
+            0.152,
+            0.583
+          ]
+        },
+        "kind_correct": {
+          "k": 8,
+          "n": 13,
+          "rate": 0.615,
+          "ci95": [
+            0.355,
+            0.823
+          ]
+        },
+        "detected": {
+          "k": 12,
+          "n": 15,
+          "rate": 0.8,
+          "ci95": [
+            0.548,
+            0.93
+          ]
+        },
+        "warned_ahead": {
+          "k": 8,
+          "n": 15,
+          "median_min": 10.4
+        },
+        "detection_delay_median_min": 0.6,
+        "review_passed": {
+          "k": 15,
+          "n": 15,
+          "rate": 1.0,
+          "ci95": [
+            0.796,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.3,
+        "seconds_p90": 0.35
+      },
+      "batchdist/bd_reflux": {
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "top3": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "equipment_hit": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+            0.061,
+            0.792
+          ]
+        },
+        "kind_correct": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "warned_ahead": {
+          "k": 1,
+          "n": 3,
+          "median_min": 11.8
+        },
+        "detection_delay_median_min": 0.3,
+        "review_passed": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.438,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.28,
+        "seconds_p90": 0.31
+      },
+      "batchdist/bd_sensor_noise": {
+        "cases": 2,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "kind_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "detected": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "warned_ahead": {
+          "k": 0,
+          "n": 2,
+          "median_min": null
+        },
+        "detection_delay_median_min": null,
+        "review_passed": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.32
+      },
+      "batchdist/bd_sensor_reading": {
+        "cases": 1,
+        "failed": 0,
+        "detect_only": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.32,
+        "seconds_p90": 0.32
+      },
+      "batchdist/bd_spontaneous": {
+        "cases": 17,
+        "failed": 0,
+        "detect_only": {
+          "k": 13,
+          "n": 17,
+          "rate": 0.765,
+          "ci95": [
+            0.527,
+            0.904
+          ]
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.33
+      },
+      "batchdist/bd_vacuum": {
+        "cases": 4,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 4,
+          "rate": 0.5,
+          "ci95": [
+            0.15,
+            0.85
+          ]
+        },
+        "top3": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "ci95": [
+            0.51,
+            1.0
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 4,
+          "rate": 0.5,
+          "ci95": [
+            0.15,
+            0.85
+          ]
+        },
+        "kind_correct": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "ci95": [
+            0.51,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "ci95": [
+            0.51,
+            1.0
+          ]
+        },
+        "warned_ahead": {
+          "k": 2,
+          "n": 4,
+          "median_min": 16.5
+        },
+        "detection_delay_median_min": 0.1,
+        "review_passed": {
+          "k": 4,
+          "n": 4,
+          "rate": 1.0,
+          "ci95": [
+            0.51,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.28,
+        "seconds_p90": 0.3
+      },
+      "batchdist/normal": {
+        "cases": 38,
+        "failed": 0,
+        "negative": {
+          "false_episode": {
+            "k": 30,
+            "n": 38,
+            "rate": 0.789,
+            "ci95": [
+              0.637,
+              0.889
+            ]
+          },
+          "false_diagnosis": {
+            "k": 13,
+            "n": 38,
+            "rate": 0.342,
+            "ci95": [
+              0.212,
+              0.501
+            ]
+          }
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.37
+      }
+    },
+    "by_kind": {
+      "instrument": {
+        "cases": 3,
+        "failed": 0,
+        "top1": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "top3": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "equipment_hit": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "kind_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            null,
+            null
+          ]
+        },
+        "detected": {
+          "k": 0,
+          "n": 2,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.658
+          ]
+        },
+        "warned_ahead": {
+          "k": 0,
+          "n": 2,
+          "median_min": null
+        },
+        "detection_delay_median_min": null,
+        "review_passed": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.342,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.32,
+        "seconds_p90": 0.34
+      },
+      "none": {
+        "cases": 38,
+        "failed": 0,
+        "negative": {
+          "false_episode": {
+            "k": 30,
+            "n": 38,
+            "rate": 0.789,
+            "ci95": [
+              0.637,
+              0.889
+            ]
+          },
+          "false_diagnosis": {
+            "k": 13,
+            "n": 38,
+            "rate": 0.342,
+            "ci95": [
+              0.212,
+              0.501
+            ]
+          }
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.37
+      },
+      "process": {
+        "cases": 64,
+        "failed": 0,
+        "top1": {
+          "k": 13,
+          "n": 47,
+          "rate": 0.277,
+          "ci95": [
+            0.169,
+            0.418
+          ]
+        },
+        "top3": {
+          "k": 17,
+          "n": 47,
+          "rate": 0.362,
+          "ci95": [
+            0.24,
+            0.505
+          ]
+        },
+        "equipment_hit": {
+          "k": 13,
+          "n": 47,
+          "rate": 0.277,
+          "ci95": [
+            0.169,
+            0.418
+          ]
+        },
+        "kind_correct": {
+          "k": 33,
+          "n": 40,
+          "rate": 0.825,
+          "ci95": [
+            0.68,
+            0.913
+          ]
+        },
+        "detected": {
+          "k": 39,
+          "n": 47,
+          "rate": 0.83,
+          "ci95": [
+            0.699,
+            0.911
+          ]
+        },
+        "warned_ahead": {
+          "k": 22,
+          "n": 47,
+          "median_min": 6.6
+        },
+        "detection_delay_median_min": 0.5,
+        "review_passed": {
+          "k": 47,
+          "n": 47,
+          "rate": 1.0,
+          "ci95": [
+            0.924,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 13,
+          "n": 17,
+          "rate": 0.765,
+          "ci95": [
+            0.527,
+            0.904
+          ]
+        },
+        "seconds_p50": 0.27,
+        "seconds_p90": 0.35
+      }
+    },
+    "by_role": {
+      "detect_only": {
+        "cases": 18,
+        "failed": 0,
+        "detect_only": {
+          "k": 14,
+          "n": 18,
+          "rate": 0.778,
+          "ci95": [
+            0.548,
+            0.91
+          ]
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.33
+      },
+      "locate": {
+        "cases": 49,
+        "failed": 0,
+        "top1": {
+          "k": 13,
+          "n": 49,
+          "rate": 0.265,
+          "ci95": [
+            0.162,
+            0.403
+          ]
+        },
+        "top3": {
+          "k": 17,
+          "n": 49,
+          "rate": 0.347,
+          "ci95": [
+            0.229,
+            0.487
+          ]
+        },
+        "equipment_hit": {
+          "k": 13,
+          "n": 49,
+          "rate": 0.265,
+          "ci95": [
+            0.162,
+            0.403
+          ]
+        },
+        "kind_correct": {
+          "k": 33,
+          "n": 40,
+          "rate": 0.825,
+          "ci95": [
+            0.68,
+            0.913
+          ]
+        },
+        "detected": {
+          "k": 39,
+          "n": 49,
+          "rate": 0.796,
+          "ci95": [
+            0.664,
+            0.885
+          ]
+        },
+        "warned_ahead": {
+          "k": 22,
+          "n": 49,
+          "median_min": 6.6
+        },
+        "detection_delay_median_min": 0.5,
+        "review_passed": {
+          "k": 49,
+          "n": 49,
+          "rate": 1.0,
+          "ci95": [
+            0.927,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.28,
+        "seconds_p90": 0.35
+      },
+      "negative": {
+        "cases": 38,
+        "failed": 0,
+        "negative": {
+          "false_episode": {
+            "k": 30,
+            "n": 38,
+            "rate": 0.789,
+            "ci95": [
+              0.637,
+              0.889
+            ]
+          },
+          "false_diagnosis": {
+            "k": 13,
+            "n": 38,
+            "rate": 0.342,
+            "ci95": [
+              0.212,
+              0.501
+            ]
+          }
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.37
+      }
+    },
+    "by_split": {
+      "dev": {
+        "cases": 22,
+        "failed": 0,
+        "top1": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "top3": {
+          "k": 4,
+          "n": 10,
+          "rate": 0.4,
+          "ci95": [
+            0.168,
+            0.687
+          ]
+        },
+        "equipment_hit": {
+          "k": 3,
+          "n": 10,
+          "rate": 0.3,
+          "ci95": [
+            0.108,
+            0.603
+          ]
+        },
+        "kind_correct": {
+          "k": 8,
+          "n": 9,
+          "rate": 0.889,
+          "ci95": [
+            0.565,
+            0.98
+          ]
+        },
+        "detected": {
+          "k": 9,
+          "n": 10,
+          "rate": 0.9,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "warned_ahead": {
+          "k": 6,
+          "n": 10,
+          "median_min": 5.2
+        },
+        "detection_delay_median_min": 0.2,
+        "review_passed": {
+          "k": 10,
+          "n": 10,
+          "rate": 1.0,
+          "ci95": [
+            0.722,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+            0.095,
+            0.905
+          ]
+        },
+        "negative": {
+          "false_episode": {
+            "k": 7,
+            "n": 10,
+            "rate": 0.7,
+            "ci95": [
+              0.397,
+              0.892
+            ]
+          },
+          "false_diagnosis": {
+            "k": 2,
+            "n": 10,
+            "rate": 0.2,
+            "ci95": [
+              0.057,
+              0.51
+            ]
+          }
+        },
+        "seconds_p50": 0.24,
+        "seconds_p90": 0.35
+      },
+      "test": {
+        "cases": 83,
+        "failed": 0,
+        "top1": {
+          "k": 10,
+          "n": 39,
+          "rate": 0.256,
+          "ci95": [
+            0.146,
+            0.411
+          ]
+        },
+        "top3": {
+          "k": 13,
+          "n": 39,
+          "rate": 0.333,
+          "ci95": [
+            0.206,
+            0.49
+          ]
+        },
+        "equipment_hit": {
+          "k": 10,
+          "n": 39,
+          "rate": 0.256,
+          "ci95": [
+            0.146,
+            0.411
+          ]
+        },
+        "kind_correct": {
+          "k": 25,
+          "n": 31,
+          "rate": 0.806,
+          "ci95": [
+            0.637,
+            0.908
+          ]
+        },
+        "detected": {
+          "k": 30,
+          "n": 39,
+          "rate": 0.769,
+          "ci95": [
+            0.617,
+            0.874
+          ]
+        },
+        "warned_ahead": {
+          "k": 16,
+          "n": 39,
+          "median_min": 7.0
+        },
+        "detection_delay_median_min": 0.7,
+        "review_passed": {
+          "k": 39,
+          "n": 39,
+          "rate": 1.0,
+          "ci95": [
+            0.91,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 13,
+          "n": 16,
+          "rate": 0.812,
+          "ci95": [
+            0.57,
+            0.934
+          ]
+        },
+        "negative": {
+          "false_episode": {
+            "k": 23,
+            "n": 28,
+            "rate": 0.821,
+            "ci95": [
+              0.644,
+              0.921
+            ]
+          },
+          "false_diagnosis": {
+            "k": 11,
+            "n": 28,
+            "rate": 0.393,
+            "ci95": [
+              0.236,
+              0.576
+            ]
+          }
+        },
+        "seconds_p50": 0.27,
+        "seconds_p90": 0.35
+      }
+    },
+    "by_truth_quality": {
+      "derived": {
+        "cases": 17,
+        "failed": 0,
+        "top1": {
+          "k": 2,
+          "n": 16,
+          "rate": 0.125,
+          "ci95": [
+            0.035,
+            0.36
+          ]
+        },
+        "top3": {
+          "k": 3,
+          "n": 16,
+          "rate": 0.188,
+          "ci95": [
+            0.066,
+            0.43
+          ]
+        },
+        "equipment_hit": {
+          "k": 2,
+          "n": 16,
+          "rate": 0.125,
+          "ci95": [
+            0.035,
+            0.36
+          ]
+        },
+        "kind_correct": {
+          "k": 13,
+          "n": 13,
+          "rate": 1.0,
+          "ci95": [
+            0.772,
+            1.0
+          ]
+        },
+        "detected": {
+          "k": 14,
+          "n": 16,
+          "rate": 0.875,
+          "ci95": [
+            0.64,
+            0.965
+          ]
+        },
+        "warned_ahead": {
+          "k": 8,
+          "n": 16,
+          "median_min": 3.2
+        },
+        "detection_delay_median_min": 2.7,
+        "review_passed": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0,
+          "ci95": [
+            0.806,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.207,
+            1.0
+          ]
+        },
+        "seconds_p50": 0.28,
+        "seconds_p90": 0.43
+      },
+      "expert_annotation": {
+        "cases": 88,
+        "failed": 0,
+        "top1": {
+          "k": 11,
+          "n": 33,
+          "rate": 0.333,
+          "ci95": [
+            0.198,
+            0.504
+          ]
+        },
+        "top3": {
+          "k": 14,
+          "n": 33,
+          "rate": 0.424,
+          "ci95": [
+            0.272,
+            0.592
+          ]
+        },
+        "equipment_hit": {
+          "k": 11,
+          "n": 33,
+          "rate": 0.333,
+          "ci95": [
+            0.198,
+            0.504
+          ]
+        },
+        "kind_correct": {
+          "k": 20,
+          "n": 27,
+          "rate": 0.741,
+          "ci95": [
+            0.553,
+            0.868
+          ]
+        },
+        "detected": {
+          "k": 25,
+          "n": 33,
+          "rate": 0.758,
+          "ci95": [
+            0.59,
+            0.872
+          ]
+        },
+        "warned_ahead": {
+          "k": 14,
+          "n": 33,
+          "median_min": 10.4
+        },
+        "detection_delay_median_min": 0.3,
+        "review_passed": {
+          "k": 33,
+          "n": 33,
+          "rate": 1.0,
+          "ci95": [
+            0.896,
+            1.0
+          ]
+        },
+        "detect_only": {
+          "k": 13,
+          "n": 17,
+          "rate": 0.765,
+          "ci95": [
+            0.527,
+            0.904
+          ]
+        },
+        "negative": {
+          "false_episode": {
+            "k": 30,
+            "n": 38,
+            "rate": 0.789,
+            "ci95": [
+              0.637,
+              0.889
+            ]
+          },
+          "false_diagnosis": {
+            "k": 13,
+            "n": 38,
+            "rate": 0.342,
+            "ci95": [
+              0.212,
+              0.501
+            ]
+          }
+        },
+        "seconds_p50": 0.26,
+        "seconds_p90": 0.34
+      }
+    }
+  }
+}

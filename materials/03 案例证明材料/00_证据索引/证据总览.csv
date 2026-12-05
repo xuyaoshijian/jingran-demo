@@ -1,0 +1,24 @@
+﻿编号,结论,证据文件（03 内路径）,复现命令
+D01,收集了 14 套公开数据集，下载到本机并按下载记录核对大小和哈希，另有本团队的模拟装置 1 套；每套都写明发布方、出处（DOI 或网址）、许可和规模，13 套附原始样例、11 套附原始数值画的图（缺的在各自的说明.md 里写明原因）,01_公开数据集/数据集总表.md；01_公开数据集/各数据集文件夹（说明.md、MANIFEST.csv、样例、图）,按各数据集 说明.md 的“处理链路”下载并核对哈希
+D02,每套数据集的许可都读自发布方的页面或接口并登记；没写许可、禁止转给他人或要求相同方式共享的不用或只引用,01_公开数据集/许可核实记录.md；10_公开资料_法规事故论文/资料登记表（提交版）.xlsx,—
+D03,接入评测的 4 类数据从原始文件到结果的链路：泛化数据集 1283 个事件，其中 TEP 仿真 610、模拟精馏装置 565、批式精馏实验装置 105、Manca 演示工况 3,02_数据处理链路与泛化数据集/链路.md；02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv,alarmagent manca-import --check-tests 1-2；alarmagent import tep；alarmagent import batchdist；alarmagent import sim
+E01,主案例：19:17 预警 XMV-003 将越 L 限，比 19:20 的第一条报警提前 3.0 分钟,03_主案例运行记录/大模型运行_20261128-005602/result.json（预警阶段）；03_主案例运行记录/演示口径.md,alarmagent manca-import --check-tests 1-2；python -m alarmagent.jiuwen MANCA-T11-XMV3 --rules
+E02,主案例：19:35:10 截取数据开始分析（首报后 15 分钟，演示设定），59.5 秒给出结论；模型调用 8 次、工具调用 19 次,03_主案例运行记录/大模型运行_20261128-005602/trace.jsonl,python -m alarmagent.jiuwen MANCA-T11-XMV3（需 OpenAI 兼容模型服务，耗时随硬件和模型变化）
+E03,主案例：首要根因 XMV-003（算法得分 0.773），第二名 XME-001，与数据集注入的故障一致,03_主案例运行记录/大模型运行_20261128-005602/result.json；03_主案例运行记录/规则运行_20261128-005552/result.json,"alarmagent rootcause MANCA-T11-XMV3 --at ""2026-11-24 19:35:10"""
+E04,主案例：4 条处置建议（立即 2、短期 1、跟踪 1），引用手册 §2.1、§2.2；审核核对数字 20 个、引用 11 处，通过,03_主案例运行记录/大模型运行_20261128-005602/report.md；03_主案例运行记录/大模型运行_20261128-005602/result.json,同 E02；规则模式同样给出 4 条建议并通过审核
+E05,主案例：数据集里无人干预，02:25 紧急停车，距结论约 6.8 小时（不处置的后果，不是本系统的结果）,03_主案例运行记录/演示口径.md,python scripts/demo_facts.py（只在要用本机运行替换口径时运行，脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）
+E06,报警治理三个版本：从故障到停车 319 / 42 / 33 次报警，洪水段 13 / 0 / 0 个,03_主案例运行记录/三版本报警统计.json,alarmagent manca-versions（需原始数据 1_Tests.zip）
+E07,291 个没参与调参的工况：首要根因第 1 名 217/291（74.6%，可接受位号，95% 区间 69.3%–79.2%），严格口径 204/291（70.1%）；前 3 名 240/291,04_291工况正式评测/summary_full.json；04_291工况正式评测/评测结果_full.md,alarmagent manca-eval（规则模式，参数不动）
+E08,291 个工况：首报前预警 153/291（53%），提前量中位数 12 分钟；预警误报平均每个工况 2.3 次；检测 290/291；组合扰动 12/40,04_291工况正式评测/summary_full.json,同 E07
+E09,三条线对比（8 个工况，含 3 个演示工况，不计成绩）：本系统首要根因 8/8、审核 8/8；纯规则 8/8；纯大模型 5/8（前三 7/8）,05_三条线对比与扰动测试/三条线对比/compare_20261128-005052.json；05_三条线对比与扰动测试/三条线对比/README.md,alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3
+E10,处置建议引用抽查：分层抽 30 条，预标注引用章节支持建议 30/30（人工复核栏待填）,05_三条线对比与扰动测试/三条线对比/引用标注.csv,python scripts/sample_citations.py <compare.json> <输出.csv>（固定随机种子 20261128，脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）
+E11,预警算法改进前后：误报模拟装置 13 → 4 次，Manca 3 个工况 61 → 6 次，首报前预警仍 3/3,05_三条线对比与扰动测试/三条线对比/预警回放_*.json,python scripts/eval_warnings.py S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3（脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）
+E12,数据扰动测试：噪声 2σ 以内、整行缺失 10% 或 30% 时首要根因 80/80；单点缺失 30% 时 51/80,05_三条线对比与扰动测试/扰动测试/结果.md；05_三条线对比与扰动测试/扰动测试/summary.json,alarmagent perturb-eval
+E13,真实批式精馏实验装置 105 个事件的纯规则冒烟基线：根因首位 13/49，前三 17/49，工艺/仪表判断 33/40，反例误报 13/38,06_真实批式精馏装置基线/泛化性评测报告.md；06_真实批式精馏装置基线/summary.json；06_真实批式精馏装置基线/rows.csv,alarmagent import batchdist；alarmagent bench run --name bd-smoke --dataset batchdist；alarmagent bench report --name bd-smoke
+E14,智能体模板 13 条测试问题的逐题记录：判据、回答全文、每题的 MCP 调用,07_智能体模板13题记录/结果.md；07_智能体模板13题记录/openjiuwen_run.json；07_智能体模板13题记录/mcp_calls/,alarmagent template-run（只重判已保存的回答时加 --rejudge，可运行应用包里带有模板和已保存的回答，结果文件已在 03 对应目录）
+E15,openJiuwen Studio 重建、导出并导回验证：第 1 题首要根因 XMV-003（0.773），第 10 题越权请求拒答,08_Studio导出验证记录/验证记录.md；08_Studio导出验证记录/截图/,按“22 智能体模板”里导出包的 README 导入 Studio
+E16,主案例数据：Manca 五个原始文件的大小和 SHA-256（原始数据不随附，下载后可逐个核对）,01_公开数据集/数据集总表.md；01_公开数据集/01_Manca_TEP报警管理数据集/MANIFEST.csv,Get-FileHash data\raw\tep_alarm_manca\*.zip -Algorithm SHA256
+E17,演示环境：大屏、经典视图、终端和 Studio 的截图,09_系统界面截图/,alarmagent demo；alarmagent serve
+E18,公开资料：资料登记表（提交版）、可再分发的法规和论文原件、Story 引用的 5 份事故调查报告原件、索引和结构化表、资料库全部文件的 SHA-256 清单,10_公开资料_法规事故论文/,python scripts/build_submission.py --materials <资料目录>（组装提交包时生成，脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）
+E19,开发与测试：PR 清单、全量自动化测试和持续集成记录,11_开发与测试记录/PR清单.md；11_开发与测试记录/测试与CI记录.md,python -m pytest -q
+E20,价值测算（预估）和超时升级与预授权拦截原型（模拟、需企业预授权，不连控制系统）,附3 价值测算与拦截原型（不在 03 重复）,python -I scripts/value_estimate.py（脚本在团队代码仓库、未随提交包，结果在提交包附3）；alarmagent intervention

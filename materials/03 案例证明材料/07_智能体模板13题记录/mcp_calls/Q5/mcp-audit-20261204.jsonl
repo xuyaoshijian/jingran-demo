@@ -1,0 +1,6 @@
+{"time": "2026-12-04T10:04:28.823", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "list_episodes", "arguments": {"scenario": "S2"}, "code": 0, "ms": 22}
+{"time": "2026-12-04T10:04:40.941", "request_id": "3", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "forecast_limits", "arguments": {"at": "2026-11-20 10:16:40", "scenario": "S2"}, "code": 0, "ms": 6}
+{"time": "2026-12-04T10:04:41.087", "request_id": "4", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "replay_early_warning", "arguments": {"episode_start": "2026-11-20 10:06:40", "until": "2026-11-20 10:16:40", "scenario": "S2"}, "code": 0, "ms": 140}
+{"time": "2026-12-04T10:04:41.128", "request_id": "5", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "rank_root_causes", "arguments": {"episode_id": "E1", "at": "2026-11-20 10:16:40", "scenario": "S2"}, "code": 0, "ms": 35}
+{"time": "2026-12-04T10:04:56.804", "request_id": "6", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "search_procedures", "arguments": {"query": "FT-101 进料泵出口流量低 P-101", "scenario": "S2"}, "code": 0, "ms": 0}
+{"time": "2026-12-04T10:05:11.957", "request_id": "7", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "get_trend", "arguments": {"tags": ["LT-101", "FT-101", "II-101"], "start": "2026-11-20 10:00:00", "end": "2026-11-20 10:16:40", "scenario": "S2"}, "code": 0, "ms": 4}

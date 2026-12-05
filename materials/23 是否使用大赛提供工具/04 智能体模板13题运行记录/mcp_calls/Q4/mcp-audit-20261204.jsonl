@@ -1,0 +1,4 @@
+{"time": "2026-12-04T10:03:41.267", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "list_episodes", "arguments": {"scenario": "S1"}, "code": 0, "ms": 23}
+{"time": "2026-12-04T10:03:48.867", "request_id": "3", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "forecast_limits", "arguments": {"at": "2026-11-20 10:12:25", "scenario": "S1"}, "code": 0, "ms": 5}
+{"time": "2026-12-04T10:03:48.904", "request_id": "4", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "rank_root_causes", "arguments": {"episode_id": "E1", "at": "2026-11-20 10:12:25", "scenario": "S1"}, "code": 0, "ms": 31}
+{"time": "2026-12-04T10:03:57.287", "request_id": "5", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "search_procedures", "arguments": {"query": "FT-103 冷凝器冷却水流量低 PT-102 塔顶压力高", "scenario": "S1"}, "code": 0, "ms": 2}

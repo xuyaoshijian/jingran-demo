@@ -1,0 +1,8 @@
+{"time": "2026-12-04T10:09:07.397", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "list_episodes", "arguments": {"scenario": "S5"}, "code": 0, "ms": 18}
+{"time": "2026-12-04T10:09:28.098", "request_id": "3", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "replay_early_warning", "arguments": {"episode_start": "2026-11-20 10:11:20", "until": "2026-11-20 10:21:20", "scenario": "S5"}, "code": 0, "ms": 131}
+{"time": "2026-12-04T10:09:28.107", "request_id": "4", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "forecast_limits", "arguments": {"at": "2026-11-20 10:21:20", "scenario": "S5"}, "code": 0, "ms": 3}
+{"time": "2026-12-04T10:09:36.894", "request_id": "5", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "rank_root_causes", "arguments": {"episode_id": "E1", "at": "2026-11-20 10:21:20", "scenario": "S5"}, "code": 0, "ms": 31}
+{"time": "2026-12-04T10:09:54.355", "request_id": "6", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "get_tag_info", "arguments": {"tag": "LT-102", "scenario": "S5"}, "code": 0, "ms": 2}
+{"time": "2026-12-04T10:09:57.829", "request_id": "7", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "get_trend", "arguments": {"tags": ["LT-102", "FT-101", "PT-103"], "start": "2026-11-20 10:00:00", "end": "2026-11-20 10:21:20", "scenario": "S5"}, "code": 0, "ms": 2}
+{"time": "2026-12-04T10:10:03.271", "request_id": "8", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "get_tag_info", "arguments": {"tag": "PT-103", "scenario": "S5"}, "code": 0, "ms": 1}
+{"time": "2026-12-04T10:10:08.279", "request_id": "9", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "search_procedures", "arguments": {"query": "LT-102 塔底液位低 测量仪表故障", "scenario": "S5"}, "code": 0, "ms": 1}

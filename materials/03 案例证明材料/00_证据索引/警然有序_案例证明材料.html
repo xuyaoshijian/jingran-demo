@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>警然有序_案例证明材料 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E8%AD%A6%E7%84%B6%E6%9C%89%E5%BA%8F_%E6%A1%88%E4%BE%8B%E8%AF%81%E6%98%8E%E6%9D%90%E6%96%99.md">原文 md</a></nav><main><hr />
+<h2>title: 警然有序：工控报警智能预测与决策
+subtitle: 案例证明材料
+date: V1.0 · 2026-12-05</h2>
+<p>**一句话：**本作品没有在企业装置上部署，所以没有盖章验收证明和现场照片；我们不编造这两样。我们用公开数据集来证明作品的数据真实、可信：本作品用到和收集的 15 套数据集，每一套都写明发布方、出处（DOI 或网址）、许可和许可的核实方式；本机下载的 14 套附下载记录和哈希，能读取的附原始样例和用原始数值画的图（缺的逐套写明原因），接入评测的四类数据还写清了从原始文件到结果的每一步命令。在这个基础上，再附主案例的运行记录、未调参评测、对比和扰动测试、公开法规和事故报告，以及开发和测试记录。本文是这套证明材料的索引，和它一起放在“03 案例证明材料”文件夹的 00_证据索引 里。</p>
+<h1>1 如实说明</h1>
+<p><strong>配套标准第四节要求的证明材料是盖章验收证明、现场照片、联系人和联系方式。前两样我们没有，原因只有一个：作品没有在企业现场部署。</strong></p>
+<ul>
+<li>比赛阶段全部工作在公开数据集和本团队的模拟装置上完成，没有使用企业数据，也没有使用任何客户数据。主案例来自 Manca《田纳西–伊斯曼过程报警管理数据集》（IEEE DataPort，CC BY 4.0），是仿真数据，不是企业生产数据。</li>
+<li>我们没有企业的验收单，也没有在企业控制室拍的照片；提交包里不放任何合成的照片或代拟的验收单。</li>
+<li>赛方平台：截至提交时，赛方工作空间的节点资源已申请、未获批复。平台相关环节改用本地开源实现；平台导入表和接口已按平台格式备好，平台开放后可直接导入。</li>
+<li>联系人见第 9 章。</li>
+</ul>
+<p>**替代做法：**以公开数据集为核心证据（第 2、3 章），再用 11 类可以独立核对的材料代替现场验收（第 4 章）；每个关键结论对应到具体文件和复现命令（第 5 章），关键文件给出 SHA-256（附录 A），03 文件夹里全部文件的 SHA-256 在组装提交包时生成（00_证据索引/03全部文件_SHA256.csv）。</p>
+<h1>2 公开数据集证据</h1>
+<p>**数据是不是真的、能不能用，是没有现场验收时最需要回答的问题。**我们的回答是：只用公开发布的数据集，每一套都能追到发布方和出处（11 套有 DOI；11–13 号是 Hugging Face 或 GitHub 网址；15 号是本团队的模拟装置），许可逐条核实，下载的文件有哈希记录，并且把原始数据摊开给评审看。表 1 列出本机下载并核对过哈希的 14 套公开数据集，加上本团队的模拟装置 1 套。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>数据集</th>
+<th>发布方</th>
+<th>DOI 或网址</th>
+<th>许可</th>
+<th>规模</th>
+<th>我们怎么用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>TEP 报警管理数据集（Manca）</td>
+<td>G. Manca，IEEE DataPort</td>
+<td>10.21227/326k-qr90</td>
+<td>CC BY 4.0</td>
+<td>100 次试验 × 3 个报警版本，每次 35,431 行（10 秒一个点）、73 个测量、12 个操作变量、81 个报警变量；5 个文件 16.99 GB</td>
+<td>已接入：主案例和 291 个工况的正式评测</td>
+</tr>
+<tr>
+<td>02</td>
+<td>TEP 仿真数据（Rieth 等，2017）</td>
+<td>Harvard Dataverse</td>
+<td>10.7910/DVN/6C3JR1</td>
+<td>公共领域贡献（不是 CC0）</td>
+<td>正常 250,000 行、故障 5,000,000 行（20 类故障 × 500 次仿真）；519 MB</td>
+<td>已接入：泛化数据集 610 个事件</td>
+</tr>
+<tr>
+<td>03</td>
+<td>批式精馏实验装置 M-202210（RPTU）</td>
+<td>Arweiler 等，Zenodo</td>
+<td>10.5281/zenodo.17395543</td>
+<td>CC BY 4.0</td>
+<td>119 次实验，传感器 18 个、执行器 13 个，1 秒一个点；真实实验装置</td>
+<td>已接入：105 个事件，纯规则基线</td>
+</tr>
+<tr>
+<td>04</td>
+<td>PRONTO 多相流装置</td>
+<td>Stief 等，Zenodo</td>
+<td>10.5281/zenodo.1341583</td>
+<td>CC BY 4.0</td>
+<td>4 类工况，DeltaV 报警与事件日志 6 份，过程数据 1 秒一个点；1.72 GB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>05</td>
+<td>3W 油井数据集 2.0.0</td>
+<td>Petrobras，figshare</td>
+<td>10.6084/m9.figshare.29205836.v1</td>
+<td>数据 CC BY 4.0</td>
+<td>2,228 个事件实例（真实井 1,119 个），10 类；1.79 GB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>06</td>
+<td>IndPenSim 青霉素发酵</td>
+<td>Mendeley Data</td>
+<td>10.17632/pdnjz7zz5x.2</td>
+<td>数据 CC BY 4.0</td>
+<td>100 个批次，2,239 列（含拉曼光谱）；504 MB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>07</td>
+<td>ALPI 包装机报警日志</td>
+<td>IEEE DataPort</td>
+<td>10.21227/nfv6-k750</td>
+<td>CC BY 4.0</td>
+<td>444,834 条报警，20 台机器，154 种报警代码</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>08</td>
+<td>核电站报警序列</td>
+<td>IEEE DataPort</td>
+<td>10.21227/g2fa-9y43</td>
+<td>CC BY 4.0</td>
+<td>报警序列和报警阈值；28 MB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>09</td>
+<td>UCI 液压系统状态监测</td>
+<td>ZeMA，UCI</td>
+<td>10.24432/C5CW21</td>
+<td>CC BY 4.0</td>
+<td>2,205 个工作周期，17 个传感器；77 MB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>10</td>
+<td>UCI MetroPT-3 空压机</td>
+<td>UCI</td>
+<td>10.24432/C5VW3R</td>
+<td>CC BY 4.0</td>
+<td>1,516,948 行 × 16 个信号；218 MB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>11</td>
+<td>FailureSensorIQ</td>
+<td>IBM Research，Hugging Face</td>
+<td>见网址</td>
+<td>Apache-2.0</td>
+<td>2,667 道选择题（标准版）</td>
+<td>已用于整理设备—故障模式—传感器关系表</td>
+</tr>
+<tr>
+<td>12</td>
+<td>TEP 混合故障数据集</td>
+<td>天津大学 TJU-SMART-Lab，GitHub</td>
+<td>见网址</td>
+<td>MIT</td>
+<td>正常、独立故障、2/3/4 个故障同时发生五组；3.56 GB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>13</td>
+<td>TEP 报警文本</td>
+<td>A. Andreenko，GitHub</td>
+<td>见网址</td>
+<td>CC0-1.0</td>
+<td>300 个报警文本 CSV</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>14</td>
+<td>扩展 TEP（Reinartz 等，2021）</td>
+<td>DTU Data</td>
+<td>10.11583/DTU.13385936.v1</td>
+<td>CC0</td>
+<td>Mode 1 一个 HDF5 文件，23.9 GB</td>
+<td>已下载、核实，未接入</td>
+</tr>
+<tr>
+<td>15</td>
+<td>模拟精馏装置</td>
+<td>本团队</td>
+<td>随作品开源</td>
+<td>随作品开源</td>
+<td>S1–S5 和 560 个随机变体</td>
+<td>已接入：对比、扰动测试和泛化数据集</td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 1 公开数据集总表（规模按本机下载的原始文件现算，下载记录合计约 49.4 GB）</p>
+<p><strong>每套数据集一个文件夹（01_公开数据集/01–15），一般有下面四样东西，缺的写在各条里：</strong></p>
+<ul>
+<li><strong>说明.md</strong>：写清发布方、DOI、网址、论文、许可、许可怎么核实、规模、内容、我们怎么用、结果在哪、处理链路。</li>
+<li><strong>MANIFEST.csv</strong>：本机下载记录，包括每个文件的大小、哈希（发布方给了校验值的按 md5 核对，没给的记录本机 SHA-256）、下载时间、许可和来源。IEEE DataPort 的临时下载链接带有平台生成的凭据串，已经去掉，只保留数据集页面。批式精馏（03）下载时没有写下载记录，哈希是本机现算的，md5 已和 Zenodo 记录（v1.1.3）逐个核对一致。15 号模拟装置的数据由本作品代码生成，没有下载记录。</li>
+<li><strong>原始样例</strong>：原始文件的前 200 行以内，数值不改。原文件没有表头的，按数据集文档补列名。</li>
+<li><strong>图</strong>：用原始数值直接画的趋势图，或者报警计数图，不做滤波、重采样或归一化。问答文本和报警文本两套没有画图；扩展 TEP（HDF5）和核电站报警（7z）因为本机环境没有对应的读取库，没有抽样，只放说明和 MANIFEST。数据集自带的说明文件含作者联系方式的，也没有随附。</li>
+</ul>
+<p>**许可怎么核实：**每个数据集先登记在资料登记表，再到发布方的数据集页面或接口读许可，包括 Zenodo、figshare、DataCite、Dataverse、IEEE DataPort、UCI、GitHub 和 Hugging Face，核实了才能进知识库、评测和演示。没写许可的、条款禁止转给他人的、要求相同方式共享的，一律不用或只引用：例如 SWaT／WADI、DAMADICS、经典 TEP（MIT Braatz 课题组）、SKAB、HAI。核实记录照录在 01_公开数据集/许可核实记录.md。另有 9 行（12 个登记号）只登记或只引用的数据集，列在 01_公开数据集/数据集总表.md 的末尾。</p>
+<p>**主案例数据的哈希：**Manca 数据集网页要登录，不给校验值；我们下载后记录了五个原始文件的大小和 SHA-256（表 2，也写在《RoadMap》1.2.2 节），复现者下载后可以逐个核对。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>字节</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1_Tests.zip</td>
+<td>9,934,972,496</td>
+<td><code>1a2ab1b18a18d9d191158697f6754316aa3d5659c62e9b85f7b558e3373a9dab</code></td>
+</tr>
+<tr>
+<td>2_Extracted Abnormal Situations.zip</td>
+<td>6,980,781,537</td>
+<td><code>c83dd3b5647633b1bd1a33f3bd1bef6a13632d4413a5ec2a64895b7247eebed1</code></td>
+</tr>
+<tr>
+<td>2nd_Alarm_Dataset_5Classes.zip</td>
+<td>2,874,462</td>
+<td><code>ca98c840b9ff4b67631527f4182d049e91398a3408d1c449f0fc7c8b41349ef2</code></td>
+</tr>
+<tr>
+<td>3_Normal Steady-State.zip</td>
+<td>64,881,474</td>
+<td><code>3585896933bd11a2ceea4c0c6c4521b3cc08a95491ddf3c4b5fbfbabac5b3938</code></td>
+</tr>
+<tr>
+<td>Technical Report_V1_2.pdf</td>
+<td>5,990,722</td>
+<td><code>657307d7119538a0c21bdc49933c4ff31de929038a0213f9f4a8dfc3fde9faf0</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 2 Manca 数据集五个原始文件（2026-11-26 下载）</p>
+<h1>3 数据处理链路</h1>
+<p>**接入评测的四类数据都走同一条链路：下载原始文件并核对哈希；用导入命令按接入规范转成每个事件五个文件（过程数据、报警日志、位号表、工艺影响图、元数据）；再用同一套代码分析和评测（表 3）。**每一步的输入、输出和命令写在 02_数据处理链路与泛化数据集/链路.md。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>数据</th>
+<th>导入命令</th>
+<th>导入后</th>
+<th>评测或演示</th>
+<th>结果在 03 的哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Manca TEP</td>
+<td><code>alarmagent manca-import --check-tests 1-2</code>（先逐列核对报警限）</td>
+<td>data/generated/MANCA-*，3 个演示工况</td>
+<td><code>python -m alarmagent.jiuwen MANCA-T11-XMV3</code>；<code>alarmagent manca-eval</code>；<code>alarmagent manca-versions</code></td>
+<td>03、04</td>
+</tr>
+<tr>
+<td>TEP（Rieth）</td>
+<td><code>alarmagent import tep</code></td>
+<td>data/bench/TEP-*，610 个事件</td>
+<td><code>alarmagent bench run --name &lt;名称&gt; --dataset tep</code></td>
+<td>02（事件统计）</td>
+</tr>
+<tr>
+<td>批式精馏（RPTU）</td>
+<td><code>alarmagent import batchdist</code></td>
+<td>data/bench/BD-*，105 个事件</td>
+<td><code>alarmagent bench run --name bd-smoke --dataset batchdist</code></td>
+<td>06</td>
+</tr>
+<tr>
+<td>模拟精馏装置</td>
+<td><code>alarmagent simulate</code>；<code>alarmagent import sim</code></td>
+<td>data/generated/S1–S5；data/bench/SIM-*，560 个事件</td>
+<td><code>alarmagent compare</code>；<code>alarmagent perturb-eval</code></td>
+<td>05</td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 3 数据处理链路</p>
+<p>四类数据汇总成多装置报警泛化评测数据集（提交包 21），共 1283 个事件（表 4）。按故障性质、评测角色、数据划分和真值来源的分组统计，见 02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv；这些数字是逐个读取事件的元数据统计出来的。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>事件数</th>
+<th>真值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TEP 仿真（Rieth 2017）</td>
+<td>610</td>
+<td>按文献整理，待工艺专家复核</td>
+</tr>
+<tr>
+<td>模拟精馏装置（S1–S5 和 560 个随机变体）</td>
+<td>565</td>
+<td>仿真注入</td>
+</tr>
+<tr>
+<td>批式精馏实验装置（真实）</td>
+<td>105</td>
+<td>数据集作者标注，或按标注推导</td>
+</tr>
+<tr>
+<td>Manca TEP 演示工况</td>
+<td>3</td>
+<td>技术报告附录 D</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>1283</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 4 泛化数据集的事件来源</p>
+<h1>4 替代证明的体系</h1>
+<p><strong>现场验收要回答的问题是：数据是真的吗？系统真的跑过吗？结论对吗？换个工况还对吗？依据从哪来？做的过程可查吗？表 5 是我们用来回答这些问题的证据，按 03 文件夹里的编号排列。</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>要回答的问题</th>
+<th>证据</th>
+<th>在 03 的哪里</th>
+<th>怎样核对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据真实吗、许可允许用吗</td>
+<td>15 套数据集的出处、许可核实、哈希、原始样例和图</td>
+<td>01_公开数据集</td>
+<td>按 DOI 下载，用 MANIFEST.csv 核对哈希，再和样例逐行比对</td>
+</tr>
+<tr>
+<td>数据怎样变成结论</td>
+<td>原始文件到评测结果的每一步命令；1283 个事件的来源统计</td>
+<td>02_数据处理链路与泛化数据集</td>
+<td>按链路.md 的命令复跑</td>
+</tr>
+<tr>
+<td>主案例真的跑过吗</td>
+<td>一次大模型运行和一次规则运行的完整记录：报告、结构化结果、逐条审计轨迹</td>
+<td>03_主案例运行记录</td>
+<td>对照《演示口径》；规则模式复跑：同一代码版本一字不差，新版本的首要根因、建议和审核结论不变</td>
+</tr>
+<tr>
+<td>结论是不是对着案例调出来的</td>
+<td>没参与调参的 291 个工况的正式评测，有逐工况明细和 95% 置信区间</td>
+<td>04_291工况正式评测</td>
+<td><code>alarmagent manca-eval</code> 复跑</td>
+</tr>
+<tr>
+<td>和别的做法比怎样，数据变坏会怎样</td>
+<td>三条线对比、处置建议引用抽查、预警改进前后对比、数据扰动测试</td>
+<td>05_三条线对比与扰动测试</td>
+<td>16 个运行目录全部随附；扰动测试按种子复跑</td>
+</tr>
+<tr>
+<td>换到真实装置的数据还能用吗</td>
+<td>真实批式精馏实验装置 105 个事件的纯规则基线，弱项如实列出</td>
+<td>06_真实批式精馏装置基线</td>
+<td>逐事件结果；<code>alarmagent bench</code> 复跑</td>
+</tr>
+<tr>
+<td>在大赛提供的工具里能重建吗</td>
+<td>智能体模板在 openJiuwen 里逐题运行的记录；Studio 重建、导出并导回的验证记录和截图</td>
+<td>07_智能体模板13题记录、08_Studio导出验证记录</td>
+<td>逐题判据、回答全文和工具调用都在</td>
+</tr>
+<tr>
+<td>演示和文档一致吗</td>
+<td>大屏、经典视图、终端和 Studio 的截图</td>
+<td>09_系统界面截图</td>
+<td>和在线演示、Story、Toolkit 对照</td>
+</tr>
+<tr>
+<td>规程和事故依据从哪来</td>
+<td>资料登记表（提交版）、可再分发的法规原件、事故调查报告原件、索引和结构化表</td>
+<td>10_公开资料_法规事故论文</td>
+<td>登记表逐条写来源、许可和核实状态</td>
+</tr>
+<tr>
+<td>做的过程可查吗</td>
+<td>全部 PR 的清单、全量自动化测试和持续集成记录</td>
+<td>11_开发与测试记录</td>
+<td>PR 编号、标题、时间；测试结果</td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 5 替代证明的体系</p>
+<p>价值测算（预估）和超时升级与预授权拦截原型（模拟、需企业预授权，不连控制系统）在提交包的“附3 价值测算与拦截原型”里，03 只做交叉引用，不重复拷贝。</p>
+<p>**核对哈希的方法：**Windows PowerShell 下 <code>Get-FileHash &lt;文件&gt; -Algorithm SHA256</code>，Linux 下 <code>sha256sum &lt;文件&gt;</code>。运行记录里写有开发机的本机路径，组装提交包时统一替换成 <code>&lt;仓库目录&gt;</code>，附录 A 和 03全部文件_SHA256.csv 的哈希都按替换后的文件计算。</p>
+<h1>5 证据总览</h1>
+<p>**表 6 把典型案例、Story 和作品简介里的每个关键结论对应到 03 里的证据文件和复现命令。**复现命令在可运行应用包（提交包 01）解压后的目录或代码仓库根目录执行，环境按《实施文档》步骤 1、2 准备；要原始数据的命令先按 01_公开数据集 里对应的说明下载并核对数据。规则模式和确定性工具的结果应当一字不差；大模型模式的输出每次不完全相同，允许的偏差见《RoadMap》表 3。</p>
+<p>&lt;!-- 证据总览表：由 deliverables/proof/make_proof.py index 生成，要改请改脚本里的 CLAIMS --&gt;</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>结论</th>
+<th>证据文件（03 内路径）</th>
+<th>复现命令</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D01</td>
+<td>收集了 14 套公开数据集，下载到本机并按下载记录核对大小和哈希，另有本团队的模拟装置 1 套；每套都写明发布方、出处（DOI 或网址）、许可和规模，13 套附原始样例、11 套附原始数值画的图（缺的在各自的说明.md 里写明原因）</td>
+<td>01_公开数据集/数据集总表.md；01_公开数据集/各数据集文件夹（说明.md、MANIFEST.csv、样例、图）</td>
+<td>按各数据集 说明.md 的“处理链路”下载并核对哈希</td>
+</tr>
+<tr>
+<td>D02</td>
+<td>每套数据集的许可都读自发布方的页面或接口并登记；没写许可、禁止转给他人或要求相同方式共享的不用或只引用</td>
+<td>01_公开数据集/许可核实记录.md；10_公开资料_法规事故论文/资料登记表（提交版）.xlsx</td>
+<td>—</td>
+</tr>
+<tr>
+<td>D03</td>
+<td>接入评测的 4 类数据从原始文件到结果的链路：泛化数据集 1283 个事件，其中 TEP 仿真 610、模拟精馏装置 565、批式精馏实验装置 105、Manca 演示工况 3</td>
+<td>02_数据处理链路与泛化数据集/链路.md；02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv</td>
+<td><code>alarmagent manca-import --check-tests 1-2</code>；<code>alarmagent import tep</code>；<code>alarmagent import batchdist</code>；<code>alarmagent import sim</code></td>
+</tr>
+<tr>
+<td>E01</td>
+<td>主案例：19:17 预警 XMV-003 将越 L 限，比 19:20 的第一条报警提前 3.0 分钟</td>
+<td>03_主案例运行记录/大模型运行_20261128-005602/result.json（预警阶段）；03_主案例运行记录/演示口径.md</td>
+<td><code>alarmagent manca-import --check-tests 1-2</code>；<code>python -m alarmagent.jiuwen MANCA-T11-XMV3 --rules</code></td>
+</tr>
+<tr>
+<td>E02</td>
+<td>主案例：19:35:10 截取数据开始分析（首报后 15 分钟，演示设定），59.5 秒给出结论；模型调用 8 次、工具调用 19 次</td>
+<td>03_主案例运行记录/大模型运行_20261128-005602/trace.jsonl</td>
+<td><code>python -m alarmagent.jiuwen MANCA-T11-XMV3</code>（需 OpenAI 兼容模型服务，耗时随硬件和模型变化）</td>
+</tr>
+<tr>
+<td>E03</td>
+<td>主案例：首要根因 XMV-003（算法得分 0.773），第二名 XME-001，与数据集注入的故障一致</td>
+<td>03_主案例运行记录/大模型运行_20261128-005602/result.json；03_主案例运行记录/规则运行_20261128-005552/result.json</td>
+<td><code>alarmagent rootcause MANCA-T11-XMV3 --at &quot;2026-11-24 19:35:10&quot;</code></td>
+</tr>
+<tr>
+<td>E04</td>
+<td>主案例：4 条处置建议（立即 2、短期 1、跟踪 1），引用手册 §2.1、§2.2；审核核对数字 20 个、引用 11 处，通过</td>
+<td>03_主案例运行记录/大模型运行_20261128-005602/report.md；03_主案例运行记录/大模型运行_20261128-005602/result.json</td>
+<td>同 E02；规则模式同样给出 4 条建议并通过审核</td>
+</tr>
+<tr>
+<td>E05</td>
+<td>主案例：数据集里无人干预，02:25 紧急停车，距结论约 6.8 小时（不处置的后果，不是本系统的结果）</td>
+<td>03_主案例运行记录/演示口径.md</td>
+<td><code>python scripts/demo_facts.py</code>（只在要用本机运行替换口径时运行，脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）</td>
+</tr>
+<tr>
+<td>E06</td>
+<td>报警治理三个版本：从故障到停车 319 / 42 / 33 次报警，洪水段 13 / 0 / 0 个</td>
+<td>03_主案例运行记录/三版本报警统计.json</td>
+<td><code>alarmagent manca-versions</code>（需原始数据 1_Tests.zip）</td>
+</tr>
+<tr>
+<td>E07</td>
+<td>291 个没参与调参的工况：首要根因第 1 名 217/291（74.6%，可接受位号，95% 区间 69.3%–79.2%），严格口径 204/291（70.1%）；前 3 名 240/291</td>
+<td>04_291工况正式评测/summary_full.json；04_291工况正式评测/评测结果_full.md</td>
+<td><code>alarmagent manca-eval</code>（规则模式，参数不动）</td>
+</tr>
+<tr>
+<td>E08</td>
+<td>291 个工况：首报前预警 153/291（53%），提前量中位数 12 分钟；预警误报平均每个工况 2.3 次；检测 290/291；组合扰动 12/40</td>
+<td>04_291工况正式评测/summary_full.json</td>
+<td>同 E07</td>
+</tr>
+<tr>
+<td>E09</td>
+<td>三条线对比（8 个工况，含 3 个演示工况，不计成绩）：本系统首要根因 8/8、审核 8/8；纯规则 8/8；纯大模型 5/8（前三 7/8）</td>
+<td>05_三条线对比与扰动测试/三条线对比/compare_20261128-005052.json；05_三条线对比与扰动测试/三条线对比/README.md</td>
+<td><code>alarmagent compare --scenarios S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3</code></td>
+</tr>
+<tr>
+<td>E10</td>
+<td>处置建议引用抽查：分层抽 30 条，预标注引用章节支持建议 30/30（人工复核栏待填）</td>
+<td>05_三条线对比与扰动测试/三条线对比/引用标注.csv</td>
+<td><code>python scripts/sample_citations.py &lt;compare.json&gt; &lt;输出.csv&gt;</code>（固定随机种子 20261128，脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>预警算法改进前后：误报模拟装置 13 → 4 次，Manca 3 个工况 61 → 6 次，首报前预警仍 3/3</td>
+<td>05_三条线对比与扰动测试/三条线对比/预警回放_*.json</td>
+<td><code>python scripts/eval_warnings.py S1 S2 S3 S4 S5 MANCA-T01-IDV1 MANCA-T10-IDV6 MANCA-T11-XMV3</code>（脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>数据扰动测试：噪声 2σ 以内、整行缺失 10% 或 30% 时首要根因 80/80；单点缺失 30% 时 51/80</td>
+<td>05_三条线对比与扰动测试/扰动测试/结果.md；05_三条线对比与扰动测试/扰动测试/summary.json</td>
+<td><code>alarmagent perturb-eval</code></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>真实批式精馏实验装置 105 个事件的纯规则冒烟基线：根因首位 13/49，前三 17/49，工艺/仪表判断 33/40，反例误报 13/38</td>
+<td>06_真实批式精馏装置基线/泛化性评测报告.md；06_真实批式精馏装置基线/summary.json；06_真实批式精馏装置基线/rows.csv</td>
+<td><code>alarmagent import batchdist</code>；<code>alarmagent bench run --name bd-smoke --dataset batchdist</code>；<code>alarmagent bench report --name bd-smoke</code></td>
+</tr>
+<tr>
+<td>E14</td>
+<td>智能体模板 13 条测试问题的逐题记录：判据、回答全文、每题的 MCP 调用</td>
+<td>07_智能体模板13题记录/结果.md；07_智能体模板13题记录/openjiuwen_run.json；07_智能体模板13题记录/mcp_calls/</td>
+<td><code>alarmagent template-run</code>（只重判已保存的回答时加 <code>--rejudge</code>，可运行应用包里带有模板和已保存的回答，结果文件已在 03 对应目录）</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>openJiuwen Studio 重建、导出并导回验证：第 1 题首要根因 XMV-003（0.773），第 10 题越权请求拒答</td>
+<td>08_Studio导出验证记录/验证记录.md；08_Studio导出验证记录/截图/</td>
+<td>按“22 智能体模板”里导出包的 README 导入 Studio</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>主案例数据：Manca 五个原始文件的大小和 SHA-256（原始数据不随附，下载后可逐个核对）</td>
+<td>01_公开数据集/数据集总表.md；01_公开数据集/01_Manca_TEP报警管理数据集/MANIFEST.csv</td>
+<td><code>Get-FileHash data\raw\tep_alarm_manca\*.zip -Algorithm SHA256</code></td>
+</tr>
+<tr>
+<td>E17</td>
+<td>演示环境：大屏、经典视图、终端和 Studio 的截图</td>
+<td>09_系统界面截图/</td>
+<td><code>alarmagent demo</code>；<code>alarmagent serve</code></td>
+</tr>
+<tr>
+<td>E18</td>
+<td>公开资料：资料登记表（提交版）、可再分发的法规和论文原件、Story 引用的 5 份事故调查报告原件、索引和结构化表、资料库全部文件的 SHA-256 清单</td>
+<td>10_公开资料_法规事故论文/</td>
+<td><code>python scripts/build_submission.py --materials &lt;资料目录&gt;</code>（组装提交包时生成，脚本在团队代码仓库、未随提交包，结果文件已在 03 对应目录）</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>开发与测试：PR 清单、全量自动化测试和持续集成记录</td>
+<td>11_开发与测试记录/PR清单.md；11_开发与测试记录/测试与CI记录.md</td>
+<td><code>python -m pytest -q</code></td>
+</tr>
+<tr>
+<td>E20</td>
+<td>价值测算（预估）和超时升级与预授权拦截原型（模拟、需企业预授权，不连控制系统）</td>
+<td>附3 价值测算与拦截原型（不在 03 重复）</td>
+<td><code>python -I scripts/value_estimate.py</code>（脚本在团队代码仓库、未随提交包，结果在提交包附3）；<code>alarmagent intervention</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 6 证据总览：结论、证据文件和复现命令</p>
+<p>&lt;!-- 证据总览表结束 --&gt;</p>
+<p>几点说明：</p>
+<ul>
+<li>E02 的 59.5 秒是本机 Gemma 4 31B 的单次正式运行耗时；19:35:10 是演示设定的分析截点（首报后 15 分钟），不是给出结论的时刻。</li>
+<li>这次大模型运行里有 3 次工具调用返回了分析时刻之后的数据（T3、T6、T7）；最终根因前三名和只用分析时刻之前数据的算法排序一致，详情和后续修正写在《演示口径》里（03_主案例运行记录/演示口径.md）。</li>
+<li>E09–E12 用到的 8 个工况里有 3 个演示工况，参数对着它们调过，所以只作对比，不计成绩；成绩只看 E07、E08。</li>
+<li>E10 的 30/30 是预标注结果，引用标注表留有人工复核栏；预标注者参与过手册编写，需要独立复核。</li>
+<li>E13 是冒烟级的纯规则基线，不是正式成绩；首位命中只有 13/49，弱项在报告里逐类列出。</li>
+<li>E14 只引用文件，通过情况以 07_智能体模板13题记录 里的《结果.md》为准。</li>
+</ul>
+<h1>6 各证据包说明</h1>
+<p><strong>03 文件夹按编号排列，00_证据索引 在最前面，公开数据集紧随其后（表 7）。</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文件夹</th>
+<th>内容</th>
+<th>读法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00_证据索引</td>
+<td>本文（Word 和 md 两份）、证据总览.csv、关键文件_SHA256.csv、03全部文件_SHA256.csv（组装时生成）、典型案例出处表.md</td>
+<td>先读本文</td>
+</tr>
+<tr>
+<td>01_公开数据集</td>
+<td>数据集总表、许可核实记录；15 个数据集文件夹，都有说明，14 个有 MANIFEST（15 号没有），13 个有原始样例（08、14 号没有），11 个有图（08、11、13、14 号没有）</td>
+<td>从数据集总表进入</td>
+</tr>
+<tr>
+<td>02_数据处理链路与泛化数据集</td>
+<td>链路.md、泛化数据集_事件统计.csv</td>
+<td>从原始文件到结果的每一步</td>
+</tr>
+<tr>
+<td>03_主案例运行记录</td>
+<td>大模型运行 20261128-005602 和规则运行 20261128-005552（各含 report.md、result.json、trace.jsonl）；《演示口径》；三版本报警统计.json</td>
+<td>report.md 给人看；trace.jsonl 每行一次模型调用或工具调用</td>
+</tr>
+<tr>
+<td>04_291工况正式评测</td>
+<td>说明、评测结果、summary_full.json、逐工况明细</td>
+<td>规则模式，参数不动</td>
+</tr>
+<tr>
+<td>05_三条线对比与扰动测试</td>
+<td>三条线对比的 16 个运行目录、对比结果、引用标注表、预警回放；扰动测试的结果和图</td>
+<td>8 个工况含 3 个演示工况，不计成绩</td>
+</tr>
+<tr>
+<td>06_真实批式精馏装置基线</td>
+<td>泛化性评测报告、summary.json、逐事件 rows.csv、说明.md</td>
+<td>冒烟级纯规则基线</td>
+</tr>
+<tr>
+<td>07_智能体模板13题记录</td>
+<td>结果.md、回答全文、每题的 MCP 调用记录</td>
+<td>组装时取最新版</td>
+</tr>
+<tr>
+<td>08_Studio导出验证记录</td>
+<td>验证记录.md、导出包说明.md、6 张截图</td>
+<td>导出包本身在提交包 22</td>
+</tr>
+<tr>
+<td>09_系统界面截图</td>
+<td>大屏、经典视图、终端、Studio 的截图</td>
+<td>与 Story、Toolkit 的插图同源</td>
+</tr>
+<tr>
+<td>10_公开资料_法规事故论文</td>
+<td>资料收集说明、随附原件清单；组装时生成：资料登记表（提交版）、法规和论文原件、5 份事故调查报告原件、索引与结构化表、资料库全部文件的哈希</td>
+<td>第 7 章</td>
+</tr>
+<tr>
+<td>11_开发与测试记录</td>
+<td>PR清单.md、测试与CI记录.md</td>
+<td>第 8 章</td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 7 03 文件夹的证据包</p>
+<h1>7 公开资料：法规、事故报告和论文</h1>
+<p>**处置建议、审核规则和 Story 里的事故教训，依据都来自比赛期间系统收集、逐条登记的公开资料。**资料分两部分：一张资料登记表，逐条写来源、许可、能否再分发和核实状态；一个资料库目录，存原件和从原件整理出的结构化表。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>登记表分表</th>
+<th>条数</th>
+<th>能否再分发</th>
+<th>核实状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据集</td>
+<td>27</td>
+<td>可入库 21、只引用 3、不可用 3</td>
+<td>已核实 19、待核实 3、不可用 5</td>
+</tr>
+<tr>
+<td>知识文档</td>
+<td>419</td>
+<td>可入库 410、只引用 9</td>
+<td>已核实 408、待核实 11</td>
+</tr>
+<tr>
+<td>事故案例</td>
+<td>264</td>
+<td>可入库 261、只引用 3</td>
+<td>已核实 26、待核实 238</td>
+</tr>
+<tr>
+<td>行业数字</td>
+<td>29</td>
+<td>只引用 29</td>
+<td>已核实 24、待核实 5</td>
+</tr>
+<tr>
+<td>政策</td>
+<td>8</td>
+<td>可入库 7、只引用 1</td>
+<td>已核实 5、待核实 3</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>747</td>
+<td>可入库 699、只引用 45、不可用 3</td>
+<td>已核实 482、待核实 260、不可用 5</td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 8 资料登记表（2026-12-05 统计，北京时间）</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>资料库目录</th>
+<th>文件数</th>
+<th>大小</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L2_装置知识</td>
+<td>12</td>
+<td>0.8 MB</td>
+<td>设备—故障模式—传感器关系表（909 行）、PRONTO 装置接入笔记</td>
+</tr>
+<tr>
+<td>L3_处置知识</td>
+<td>416</td>
+<td>1,032 MB</td>
+<td>6 份国家公文的全文整理、危险工艺表（18 行）、异常工况处置准则条款表（98 行）、报警相关公文条款（131 行）；397 篇 CC BY 开放论文及索引、论文摘要抽取的“故障—现象—处置”（93 行）</td>
+</tr>
+<tr>
+<td>L4_案例与价值</td>
+<td>1,170</td>
+<td>616 MB</td>
+<td>美国化学安全委员会调查报告索引（134 份）、应急管理部事故调查报告索引（601 份）、省级事故报告索引（68 份）、CCPS Beacon 索引（15 期）、政策全文</td>
+</tr>
+<tr>
+<td>原件</td>
+<td>21</td>
+<td>20.4 MB</td>
+<td>国家公文、HSE 指南、两篇论文等原始下载文件</td>
+</tr>
+<tr>
+<td>根目录</td>
+<td>2</td>
+<td>0.02 MB</td>
+<td>资料收集说明和文档类登记行（CSV）</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>1,621</td>
+<td>1.67 GB</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 9 资料库（2026-12-05 统计，北京时间）</p>
+<p>收集方法和合规要求：</p>
+<ul>
+<li>每次请求前先查网站的 robots.txt，同一站点请求有间隔；遇到机器人验证不绕过，CCPS Beacon 因此只做了索引。HSE 的一个案例页按 robots.txt 的保守理解删除了副本，只留链接。</li>
+<li>下载的文件只做文本提取，不执行。</li>
+<li>标准全文一律不下载、不放：GB/T、IEC、ISA、EEMUA、AQ/T 只引用指标。</li>
+<li>许可逐条登记：国家机关公文按《著作权法》第五条不适用著作权保护；HSE 资料按开放政府许可（OGL）再利用，署名 HSE、标注 Crown copyright，不暗示官方背书；美国化学安全委员会的调查报告是美国联邦政府作品，报告中的第三方图片除外；论文只收 CC BY；媒体报道和付费内容只引用。</li>
+</ul>
+<p>提交包里放什么：</p>
+<ul>
+<li><strong>资料登记表（提交版）</strong>：去掉“负责人”“备注”“文件位置”三列，这三列是内部分工、内部备注和本机路径，其余照录。xlsx 一份，每个分表另存一份 CSV。</li>
+<li><strong>原件</strong>：随附许可允许再分发的 20 个：
+<ul>
+<li>国家机关公文；</li>
+<li>OGL 的 HSE 资料；</li>
+<li>CC BY 的两篇论文；</li>
+<li>Story 引用的 5 份美国化学安全委员会事故调查报告：BP-Husky Toledo、BP Texas City、Kuraray Pasadena、Williams Olefins、Bayer CropScience。</li>
+</ul>
+</li>
+<li><strong>只列清单的 6 个</strong>：来源待核实的 Buncefield 报告副本、媒体报道、两个网站条目页，以及 116 号文的两份附件 Word 版（文件属性里有个人邮箱，正文见同号的网页原件），只列名称、许可和 SHA-256。处理方式逐个写在 10_公开资料_法规事故论文/随附原件清单.csv。</li>
+<li><strong>索引和结构化表</strong>：全部随附。其余论文和事故报告原件体积大（合计约 1.6 GB），只随附索引，并在“资料库全部文件_SHA256.csv”里列出资料库每个文件的大小和 SHA-256。</li>
+</ul>
+<h1>8 开发与测试记录</h1>
+<p>**整个作品在一个 GitHub 代码仓库里开发，每次修改都经拉取请求（PR）合并，合并前跑全量测试；12-05 凌晨（北京时间）有 4 个 PR 在检查失败时合并，原因和修复见表 10。**仓库是私有的，评审打不开链接，所以 11_开发与测试记录 把 PR 清单照录成文字。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PR</td>
+<td>全部 PR 按 GitHub 的记录照录在 11_开发与测试记录/PR清单.md（标题照录）；PR 数和状态截至清单生成时（北京时间），写在清单开头；最早 #1 创建于 2026-11-25</td>
+</tr>
+<tr>
+<td>全量自动化测试</td>
+<td>pytest，覆盖工具算法、智能体工作流、审核规则、MCP 接口、文档版式、文档里的数字、视频旁白和提交包结构；结果见 11_开发与测试记录/测试与CI记录.md</td>
+</tr>
+<tr>
+<td>持续集成</td>
+<td>GitHub Actions 的 tests 工作流：每个 PR 和 main 分支的推送都在 Ubuntu、Python 3.12 上安装依赖（含 openJiuwen）并跑全量测试，规则模式（CI 上没有模型服务）。合并前跑全量测试；12-05 凌晨（北京时间）有 4 个 PR（#65、#67、#68、#69）在检查失败时合并，原因是换行符导致证据清单哈希不一致，随后用 .gitattributes 修复（f52f1a0），提交分支的 CI 已通过。运行次数和结果截至记录生成时（北京时间），见 11_开发与测试记录/测试与CI记录.md</td>
+</tr>
+<tr>
+<td>文档自检</td>
+<td>每份 Word 由 scripts/build_docs.py 生成并自检：版式、必备章节，以及主案例的分析耗时、结论到停车的时间和《演示口径》一致</td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 10 开发与测试记录</p>
+<h1>9 联系人</h1>
+<p>守夜人团队队长：队长。联系方式见提交邮件。需要补充材料、协助复现或现场演示，请与队长联系。</p>
+<h1>附录 A 关键文件 SHA-256</h1>
+<p>下表是第 5 章引用最多的关键文件，按提交包里的文件计算；03 文件夹里全部文件的 SHA-256 见 00_证据索引/03全部文件_SHA256.csv。</p>
+<p>&lt;!-- 关键文件哈希表：由 deliverables/proof/make_proof.py index 生成 --&gt;</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文件（03 内路径）</th>
+<th>字节</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01_公开数据集/数据集总表.csv</td>
+<td>8,398</td>
+<td><code>fd195310af6dd2aa7218dafb894ad33727f10c62977164c9f818fe5905e409d0</code></td>
+</tr>
+<tr>
+<td>01_公开数据集/01_Manca_TEP报警管理数据集/MANIFEST.csv</td>
+<td>2,023</td>
+<td><code>6b6b8518da34c84ff5e441ee235d823d890fdef8e58a85fa813616f5798bc87f</code></td>
+</tr>
+<tr>
+<td>01_公开数据集/02_TEP_Rieth2017/MANIFEST.csv</td>
+<td>707</td>
+<td><code>d69932e5bd52b54b1725d347665910ddf839ed7f6c05352f1732a0038057f4ae</code></td>
+</tr>
+<tr>
+<td>01_公开数据集/03_批式精馏实验装置_RPTU/MANIFEST.csv</td>
+<td>2,059</td>
+<td><code>df434f76aee3c97cffa9ab06a0c82a2aabf78a89a4e50365b9fedba81342ca44</code></td>
+</tr>
+<tr>
+<td>02_数据处理链路与泛化数据集/泛化数据集_事件统计.csv</td>
+<td>1,994</td>
+<td><code>5838a356431763504eb067049d98ffe52c0a2e779660b280555e6d686b49ecde</code></td>
+</tr>
+<tr>
+<td>03_主案例运行记录/大模型运行_20261128-005602/result.json</td>
+<td>89,767</td>
+<td><code>0c464fdfdab9c3458ff14c618c510611d6c37c0a710dc94ad86f73587c3618d9</code></td>
+</tr>
+<tr>
+<td>03_主案例运行记录/大模型运行_20261128-005602/trace.jsonl</td>
+<td>103,405</td>
+<td><code>d3ad980bc371cbc4b6b38aa88872662ee97752e6f380cef3faf2892885bf6a1a</code></td>
+</tr>
+<tr>
+<td>03_主案例运行记录/大模型运行_20261128-005602/report.md</td>
+<td>5,754</td>
+<td><code>2340dbeaaeb7490a0c2e9628db161001575a9c870ece9cd5cd225284552c499b</code></td>
+</tr>
+<tr>
+<td>03_主案例运行记录/规则运行_20261128-005552/result.json</td>
+<td>34,470</td>
+<td><code>7cfdb8e380e48e3b667b4f24209089560e568b30bba87d86c2d437584e560e11</code></td>
+</tr>
+<tr>
+<td>03_主案例运行记录/演示口径.md</td>
+<td>4,342</td>
+<td><code>71ec5543b03ac48fdecdd67fc9cf7ac8b55832cb0c38e3fe8c15ee183ca575ae</code></td>
+</tr>
+<tr>
+<td>03_主案例运行记录/三版本报警统计.json</td>
+<td>1,543</td>
+<td><code>5f9fdd394929a1c2c07f87ec3426aa14eced24c47cabee25c37752809e0e4644</code></td>
+</tr>
+<tr>
+<td>04_291工况正式评测/summary_full.json</td>
+<td>124,402</td>
+<td><code>2804ea6a7345caca4929fac0293475df3b863e02f65c351d672fdb51178f530e</code></td>
+</tr>
+<tr>
+<td>05_三条线对比与扰动测试/三条线对比/compare_20261128-005052.json</td>
+<td>14,380</td>
+<td><code>ff47a4821657370d3025e105996f502f9ed9720c610ef2de91a1c62947ec513f</code></td>
+</tr>
+<tr>
+<td>05_三条线对比与扰动测试/三条线对比/引用标注.csv</td>
+<td>10,603</td>
+<td><code>a85accfce05a796e182f5aebf0e36f01b7da3f43555c685407ae72d56866b3cd</code></td>
+</tr>
+<tr>
+<td>05_三条线对比与扰动测试/扰动测试/summary.json</td>
+<td>71,262</td>
+<td><code>0329b77a082385c2f645c3e5ab2cc60e22cfeaa3f8692624c821da8cef2b7b15</code></td>
+</tr>
+<tr>
+<td>06_真实批式精馏装置基线/summary.json</td>
+<td>30,015</td>
+<td><code>d339ee76a6a9a84a708006ab26c9fd0255a8d018a9d818647a07389ecf57b5f3</code></td>
+</tr>
+<tr>
+<td>06_真实批式精馏装置基线/rows.csv</td>
+<td>23,334</td>
+<td><code>ab8f01b8c52b899f8fb97820a45f7a8d793012df7763180ea61d9c0f4c13f914</code></td>
+</tr>
+<tr>
+<td>11_开发与测试记录/PR清单.md</td>
+<td>10,229</td>
+<td><code>6d1d2a9f32adc172bf447874155ce4ea464cae4fd5c1d9d33a330df7229b46e6</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>: 表 11 关键文件的 SHA-256（按提交包里的文件计算）</p>
+<p>&lt;!-- 关键文件哈希表结束 --&gt;</p>
+</main></body></html>

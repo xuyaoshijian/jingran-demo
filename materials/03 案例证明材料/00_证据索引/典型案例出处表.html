@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>典型案例出处表 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E5%85%B8%E5%9E%8B%E6%A1%88%E4%BE%8B%E5%87%BA%E5%A4%84%E8%A1%A8.md">原文 md</a></nav><main><h1>警然有序 · 典型案例证明材料</h1>
+<p>配套标准要求典型案例附证明材料：盖章验收证明、现场照片、联系人、联系方式。</p>
+<p><strong>如实说明</strong>：本作品基于公开仿真数据（Manca TEP 报警管理数据集，CC BY 4.0），没有企业现场部署，因此没有盖章验收证明和现场照片。下面的材料可以替代，并且都能按《实施文档》的命令复现。</p>
+<p>位置都写成提交包里的编号文件夹（12-05 审核：评委拿到的是提交包，不是代码仓库）。</p>
+<p>完整的证据清单见同目录的《警然有序_案例证明材料》（表 6 是结论、证据文件和复现命令的对照）。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>内容</th>
+<th>在提交包哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>运行记录（大模型模式）</td>
+<td>主案例 MANCA-T11-XMV3 的分析报告、结构化结果、审计轨迹（每次模型调用和工具调用）</td>
+<td><code>03 案例证明材料/03_主案例运行记录/大模型运行_20261128-005602/</code></td>
+</tr>
+<tr>
+<td>演示口径</td>
+<td>对外使用的全部时间和数字，以及每个数字的出处</td>
+<td><code>03 案例证明材料/03_主案例运行记录/演示口径.md</code></td>
+</tr>
+<tr>
+<td>演示稿数据</td>
+<td>典型案例里所有图表和原文的数据，带出处</td>
+<td>内嵌在 <code>02 典型案例总结/警然有序_典型案例.html</code> 里（生成脚本在代码仓库，未随提交包）</td>
+</tr>
+<tr>
+<td>验收用例</td>
+<td>已知故障回放、故障前时段、规则模式和大模型模式，对照数据集真值</td>
+<td><code>10 Reference蓝图文档与实施文档/警然有序_实施文档.docx</code> 的验收一节</td>
+</tr>
+<tr>
+<td>评测</td>
+<td>291 个没参与调参的工况的正式评测；三条线对比（含 30 条引用标注，本团队预标注，待工艺人员独立复核）；多装置报警泛化评测数据集（1283 个事件）；真实批式精馏装置纯规则基线</td>
+<td><code>03 案例证明材料/04_291工况正式评测/</code>、<code>03 案例证明材料/05_三条线对比与扰动测试/</code>、<code>21 数据集/</code>、<code>03 案例证明材料/06_真实批式精馏装置基线/</code></td>
+</tr>
+<tr>
+<td>数据许可</td>
+<td>Manca TEP：CC BY 4.0，DOI 10.21227/326k-qr90；TEP（Rieth 2017）：公共领域声明</td>
+<td><code>09 Reference调研文档</code> 附录 B；<code>03 案例证明材料/01_公开数据集/</code></td>
+</tr>
+<tr>
+<td>演示环境</td>
+<td>3D 数字孪生大屏：打开即可回放主案例，在线时可以提问和现场分析，连不上时自动只回放</td>
+<td>https://xuyaoshijian.github.io/jingran-demo/</td>
+</tr>
+</tbody>
+</table></div>
+<p>联系方式：直接回复提交邮件即可。</p>
+</main></body></html>

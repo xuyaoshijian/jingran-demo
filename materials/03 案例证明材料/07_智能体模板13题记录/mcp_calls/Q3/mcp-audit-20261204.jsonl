@@ -1,0 +1,2 @@
+{"time": "2026-12-04T10:03:21.905", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "list_episodes", "arguments": {"end": "2026-11-24 19:18:00", "scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 17}
+{"time": "2026-12-04T10:03:21.922", "request_id": "3", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "forecast_limits", "arguments": {"at": "2026-11-24 19:18:00", "scenario": "MANCA-T11-XMV3"}, "code": 0, "ms": 10}

@@ -1,0 +1,274 @@
+{
+ "title": "Skill 和 MCP 在 openJiuwen 里的验证（不调用大模型）",
+ "run_at_local": "2026-12-04T10:07:43-08:00",
+ "run_at_beijing": "2026-12-05 02:07:43",
+ "command": "python deliverables/openjiuwen_proof/Skill与MCP验证/verify_skill_mcp.py",
+ "versions": {
+  "openjiuwen": "0.1.21",
+  "mcp": "1.30.0",
+  "python": "3.12.14",
+  "mcp_server": "alarm-agent-mcp 1.3.0"
+ },
+ "mcp": {
+  "server": {
+   "status": "ok",
+   "version": "1.3.0",
+   "tools": 11,
+   "transports": [
+    "streamable-http",
+    "sse"
+   ]
+  },
+  "case": {
+   "scenario": "MANCA-T11-XMV3",
+   "at": "2026-11-24 19:35:10",
+   "k": 3
+  },
+  "transports": [
+   {
+    "transport": "sse",
+    "client": "openjiuwen.core.foundation.tool.mcp.client.sse_client.SseClient",
+    "endpoint": "/sse",
+    "connected": true,
+    "tools": [
+     "forecast_limits",
+     "get_alarm_kpis",
+     "get_procedure",
+     "get_tag_info",
+     "get_trend",
+     "list_episodes",
+     "query_data",
+     "rank_root_causes",
+     "replay_early_warning",
+     "search_procedures",
+     "search_safety_rules"
+    ],
+    "call": {
+     "tool": "rank_root_causes",
+     "arguments": {
+      "scenario": "MANCA-T11-XMV3",
+      "at": "2026-11-24 19:35:10",
+      "k": 3
+     },
+     "code": 0,
+     "top3": [
+      [
+       "XMV-003",
+       0.773
+      ],
+      [
+       "XME-001",
+       0.72
+      ],
+      [
+       "XME-016",
+       0.582
+      ]
+     ]
+    },
+    "seconds": 1.45
+   },
+   {
+    "transport": "streamable-http",
+    "client": "openjiuwen.core.foundation.tool.mcp.client.streamable_http_client.StreamableHttpClient",
+    "endpoint": "/mcp/",
+    "connected": true,
+    "tools": [
+     "forecast_limits",
+     "get_alarm_kpis",
+     "get_procedure",
+     "get_tag_info",
+     "get_trend",
+     "list_episodes",
+     "query_data",
+     "rank_root_causes",
+     "replay_early_warning",
+     "search_procedures",
+     "search_safety_rules"
+    ],
+    "call": {
+     "tool": "rank_root_causes",
+     "arguments": {
+      "scenario": "MANCA-T11-XMV3",
+      "at": "2026-11-24 19:35:10",
+      "k": 3
+     },
+     "code": 0,
+     "top3": [
+      [
+       "XMV-003",
+       0.773
+      ],
+      [
+       "XME-001",
+       0.72
+      ],
+      [
+       "XME-016",
+       0.582
+      ]
+     ]
+    },
+    "seconds": 0.05
+   }
+  ],
+  "direct_call_top3": [
+   [
+    "XMV-003",
+    0.773
+   ],
+   [
+    "XME-001",
+    0.72
+   ],
+   [
+    "XME-016",
+    0.582
+   ]
+  ]
+ },
+ "skills": {
+  "manager": "openjiuwen.core.single_agent.skills.skill_manager.SkillManager",
+  "found": 8,
+  "registered": 8,
+  "rows": [
+   {
+    "skill": "alarm-advice-review",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-advice-review",
+    "description": "对一份报警分析结果做确定性审核：引用的证据编号和手册章节是否存在、文字里的数字是否有出处、是否声称已执行操作、涉及操作的…",
+    "error": null
+   },
+   {
+    "skill": "alarm-agent-smoke-test",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-agent-smoke-test",
+    "description": "检查报警分析智能体（alarm-agent）的运行环境是否就绪：Python 版本、虚拟环境、openJiuwen SD…",
+    "error": null
+   },
+   {
+    "skill": "alarm-analysis",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-analysis",
+    "description": "面向化工装置开展报警事件分析：剔除抖动和常驻报警、聚合报警事件、趋势预警、根因排序，并按报警响应手册给出分级处置建议、自…",
+    "error": null
+   },
+   {
+    "skill": "alarm-disposal-advice",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-disposal-advice",
+    "description": "根据根因判断检索报警响应手册，按“立即 / 短期 / 跟踪”给出分级处置建议，每条引用手册章节号并标确认级别。当用户问“…",
+    "error": null
+   },
+   {
+    "skill": "alarm-episode-aggregation",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-episode-aggregation",
+    "description": "把一段时间内的报警剔除干扰报警后聚成“报警事件”，给出每个事件的起止时间、报警条数、是否洪水、首发报警和位号先后顺序。当…",
+    "error": null
+   },
+   {
+    "skill": "alarm-kpi-statistics",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-kpi-statistics",
+    "description": "按 ISA-18.2 / EEMUA 191 口径统计装置报警系统的负荷，找出抖动报警和常驻报警。当用户问“报警多不多、…",
+    "error": null
+   },
+   {
+    "skill": "alarm-root-cause-ranking",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-root-cause-ranking",
+    "description": "对一次报警事件排序根因候选：按偏离基线的先后、工艺影响图上的上下游覆盖和先后一致性打分，并识别测量仪表故障。当用户问“这…",
+    "error": null
+   },
+   {
+    "skill": "alarm-trend-forecast",
+    "registered": true,
+    "name_matches": true,
+    "description_matches": true,
+    "directory": "skills/alarm-trend-forecast",
+    "description": "在报警出现之前，根据最近一段数据的趋势预测哪些位号将在多少分钟后越过报警限。当用户问“接下来还会有什么报警、多久会报警、…",
+    "error": null
+   }
+  ],
+  "skill_prompt": "You are an agent equipped with various skills to solve problems.\nBefore attempting any task, read the relevant skill document (SKILL.md) using read_file and follow its workflow.\n\n\nTo help you better complete tasks, the following skill knowledge is equipped:\n0.Skill name: alarm-advice-review; Skill description: 对一份报警分析结果做确定性审核：引用的证据编号和手册章节是否存在、文字里的数字是否有出处、是否声称已执行操作、涉及操作的建议是否标了确认级别、首要根因是否在算法候选内。当需要判断“这份分析能不能交给操作员”时使用。输入 result.json 路径，输出是否通过和问题清单。; Skill directory: <仓库根目录>\\skills\\alarm-advice-review\n1.Skill name: alarm-agent-smoke-test; Skill description: 检查报警分析智能体（alarm-agent）的运行环境是否就绪：Python 版本、虚拟环境、openJiuwen SDK 导入、智能体能力包导入，以及用 openJiuwen 工作流端到端分析一次 TEP 主案例 MANCA-T11-XMV3（没有这套数据时分析模拟数据 S1）。当用户在新电脑、新虚拟环境、910B 节点或解压后的提交包里部署完，问“环境装好了吗、能不能跑”时使用。全部通过时输出 __SMOKE_OK__。不负责安装依赖或修复环境。; Skill directory: <仓库根目录>\\skills\\alarm-agent-smoke-test\n2.Skill name: alarm-analysis; Skill description: 面向化工装置开展报警事件分析：剔除抖动和常驻报警、聚合报警事件、趋势预警、根因排序，并按报警响应手册给出分级处置建议、自动审核。当用户提供数据集名（装置报警与过程数据）和可选的分析时刻，询问“现在发生了什么、根因在哪、该先做什么”时使用。输出带证据编号和手册章节号的报告。不适用于直接操作 DCS、修改报警限或设备法定检验。; Skill directory: <仓库根目录>\\skills\\alarm-analysis\n3.Skill name: alarm-disposal-advice; Skill description: 根据根因判断检索报警响应手册，按“立即 / 短期 / 跟踪”给出分级处置建议，每条引用手册章节号并标确认级别。当用户问“现在该怎么处理、先做什么、依据是哪条规程”时使用。输入数据集名和可选分析时刻，输出分级建议、需确认事项和此时不应做的事。手册未覆盖本次事件的位号时不给具体操作。; Skill directory: <仓库根目录>\\skills\\alarm-disposal-advice\n4.Skill name: alarm-episode-aggregation; Skill description: 把一段时间内的报警剔除干扰报警后聚成“报警事件”，给出每个事件的起止时间、报警条数、是否洪水、首发报警和位号先后顺序。当用户问“刚才发生了几次异常、这次报警从哪里开始的、首发报警是哪个”时使用。输入数据集名和可选时间段，输出事件列表。; Skill directory: <仓库根目录>\\skills\\alarm-episode-aggregation\n5.Skill name: alarm-kpi-statistics; Skill description: 按 ISA-18.2 / EEMUA 191 口径统计装置报警系统的负荷，找出抖动报警和常驻报警。当用户问“报警多不多、有没有报警洪水、哪些是干扰报警、频发报警是哪些”时使用。输入数据集名和可选时间段，输出平均每 10 分钟报警数、峰值、洪水时段占比、优先级分布、频发报警和干扰报警清单。不适用于单次事件的根因分析。; Skill directory: <仓库根目录>\\skills\\alarm-kpi-statistics\n6.Skill name: alarm-root-cause-ranking; Skill description: 对一次报警事件排序根因候选：按偏离基线的先后、工艺影响图上的上下游覆盖和先后一致性打分，并识别测量仪表故障。当用户问“这次报警的根因是什么、哪个位号先出问题、是不是仪表坏了”时使用。输入数据集名、可选事件编号和分析时刻，输出前 k 个候选及证据（偏离起点、能解释的位号、影响路径）。; Skill directory: <仓库根目录>\\skills\\alarm-root-cause-ranking\n7.Skill name: alarm-trend-forecast; Skill description: 在报警出现之前，根据最近一段数据的趋势预测哪些位号将在多少分钟后越过报警限。当用户问“接下来还会有什么报警、多久会报警、现在要不要提前处理”时使用。输入数据集名和预测时刻，输出将越限的位号、报警类型和预计分钟数。只能发现渐变型异常，阶跃故障无法提前预警。; Skill directory: <仓库根目录>\\skills\\alarm-trend-forecast\nYou can use the read_file tool to read the corresponding SKILL.md file to obtain the relevant skill.\n",
+  "prompt_lists_all": true,
+  "sandbox": {
+   "sandbox_root": "skills/",
+   "shell_allowlist": [],
+   "read_inside": {
+    "file": "skills/alarm-analysis/SKILL.md",
+    "code": 0,
+    "chars": 4718
+   },
+   "read_outside": {
+    "file": "pyproject.toml（skills/ 以外）",
+    "code": 199003,
+    "chars": 0,
+    "refused": "file system operation execution error, execution: read_file, reason: [199003] file system operation execution error, execution: resolve_path, reason: Access denied: Path <仓库根目录>\\pyproject.toml outside"
+   }
+  }
+ },
+ "checks": [
+  {
+   "item": "SSE：连接 MCP 并列出工具",
+   "ok": true,
+   "detail": "11 个工具（服务端 /health 报 11 个）"
+  },
+  {
+   "item": "SSE：调用 rank_root_causes",
+   "ok": true,
+   "detail": "code 0，前三名 XMV-003（0.773）；XME-001（0.72）；XME-016（0.582），和本机直接调用算子的结果一致"
+  },
+  {
+   "item": "Streamable HTTP：连接 MCP 并列出工具",
+   "ok": true,
+   "detail": "11 个工具（服务端 /health 报 11 个）"
+  },
+  {
+   "item": "Streamable HTTP：调用 rank_root_causes",
+   "ok": true,
+   "detail": "code 0，前三名 XMV-003（0.773）；XME-001（0.72）；XME-016（0.582），和本机直接调用算子的结果一致"
+  },
+  {
+   "item": "两种方式列出的工具相同",
+   "ok": true,
+   "detail": "forecast_limits、get_alarm_kpis、get_procedure、get_tag_info、get_trend、list_episodes、query_data、rank_root_causes、replay_early_warning、search_procedures、search_safety_rules"
+  },
+  {
+   "item": "服务端审计记录到两次 rank_root_causes",
+   "ok": true,
+   "detail": "mcp_calls/ 里共 2 条调用记录"
+  },
+  {
+   "item": "SkillManager 注册 skills/ 下全部 Skill",
+   "ok": true,
+   "detail": "找到 8 个，注册 8 个；名称、说明都和 SKILL.md 一致"
+  },
+  {
+   "item": "SkillManager 生成的 Skill 清单列出全部 Skill",
+   "ok": true,
+   "detail": "这段文字由 ReActAgent 拼进系统提示词"
+  },
+  {
+   "item": "文件操作限定在 skills/ 内：能读 SKILL.md，读不到 skills/ 以外的文件",
+   "ok": true,
+   "detail": "读 skills/alarm-analysis/SKILL.md：code 0，4718 字；读 pyproject.toml（skills/ 以外）：code 199003，被拒绝；shell 白名单为空"
+  }
+ ],
+ "passed": true
+}

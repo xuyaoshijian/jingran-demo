@@ -12,7 +12,7 @@ img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{marg
 a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
 ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
 ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="README.md">原文 md</a></nav><main><h1>openJiuwen Studio 应用导出包：工控报警分析助手</h1>
-<p>培训说明里提到“提交 openJiuwen 应用导出包可视为部署教程完备”。警然有序的智能体本身是用 openJiuwen Core（agent-core SDK）写代码实现的（见 <code>deliverables/agent_template/</code>），本目录是在 openJiuwen Studio 里按同一份设计重建后导出的应用包，以及导入、配置和验证说明。</p>
+<p>培训说明里提到“提交 openJiuwen 应用导出包可视为部署教程完备”。警然有序的智能体本身是用 openJiuwen Core（agent-core SDK）写代码实现的（见同一目录下 <code>工控报警分析助手智能体模板.zip</code>），本目录是在 openJiuwen Studio 里按同一份设计重建后导出的应用包，以及导入、配置和验证说明。Studio 版基于模板 1.0.1 重建；模板之后的 1.0.2、1.0.3 两版改动（数据集不存在时列出现有数据集、拒答时说明变更流程、按默认分析时刻选事件）没有同步到 Studio 版。</p>
 <h2>1 包里有什么</h2>
 <div class="tw"><table>
 <thead>
@@ -28,7 +28,7 @@ ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><
 </tr>
 <tr>
 <td><code>system_prompt_studio.md</code></td>
-<td>填进 Studio 的系统提示词：正文与 <code>deliverables/agent_template/system_prompt.md</code>（V1.0.1，含“没有报警事件不下结论”）相同，末尾加了一节“Studio 版说明”</td>
+<td>填进 Studio 的系统提示词：正文与同一目录下 <code>工控报警分析助手智能体模板.zip</code> 里的 <code>src/prompt/system_prompt.md</code> 在 1.0.1 版时相同（含“没有报警事件不下结论”；之后两版的改动没有同步），末尾加了一节“Studio 版说明”</td>
 </tr>
 <tr>
 <td><code>验证记录.md</code></td>
@@ -36,7 +36,7 @@ ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><
 </tr>
 <tr>
 <td><code>截图/</code></td>
-<td>6 张截图：智能体配置、第 1 题两张、第 10 题、MCP 部署成功、知识库接入。同一组截图在 <code>docs/img/studio/</code> 另存一份，给 Toolkit 文档用</td>
+<td>6 张截图：智能体配置、第 1 题两张、第 10 题、MCP 部署成功、知识库接入。同一组截图也收在提交包“03 案例证明材料/08_Studio导出验证记录/截图/”</td>
 </tr>
 </tbody>
 </table></div>
@@ -64,11 +64,11 @@ ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><
 </tr>
 <tr>
 <td>MCP</td>
-<td>本仓库 <code>alarm-agent-mcp</code> 1.3.0（<code>python -m alarmagent.mcp_server --http --port 8101</code>），Streamable HTTP</td>
+<td>作品自带的 <code>alarm-agent-mcp</code> 1.3.0（提交包 14；也可在可运行应用包里起服务）（<code>python -m alarmagent.mcp_server --http --port 8101</code>），Streamable HTTP</td>
 </tr>
 <tr>
 <td>知识库</td>
-<td>本仓库 <code>alarmagent.general_kb</code>，按 Studio《第三方通用知识库接入规范》提供 TEP、精馏塔两本报警响应手册</td>
+<td>作品自带的 <code>alarmagent.general_kb</code>（在可运行应用包里运行），按 Studio《第三方通用知识库接入规范》提供 TEP、精馏塔两本报警响应手册</td>
 </tr>
 </tbody>
 </table></div>
@@ -117,7 +117,7 @@ multipart/form-data: file=@agent_工控报警分析助手_20261130031758.jsonl
 <tr>
 <td>知识库</td>
 <td>智能体引用了两个第三方知识库（TEP报警响应手册、精馏塔报警响应手册），但连接本身没有导出</td>
-<td>先在本仓库起知识库服务：设环境变量 <code>ALARM_KB_API_KEY</code>（自己生成一个测试密钥），运行 <code>python -m alarmagent.general_kb --port 8102</code>；再在“组件库 → 知识库 → 外部知识库连接”里连接 General 知识库（服务地址 <code>http://&lt;主机&gt;:8102</code>，鉴权信息密钥填同一个密钥），在“知识库”页签“创建知识库 → 第三方”勾选两本手册；最后在智能体的“知识库”里重新添加，检索配置为相关度阈值 0、topk 4、打开“查看来源”</td>
+<td>先在可运行应用包里起知识库服务：设环境变量 <code>ALARM_KB_API_KEY</code>（自己生成一个测试密钥），运行 <code>python -m alarmagent.general_kb --port 8102</code>；再在“组件库 → 知识库 → 外部知识库连接”里连接 General 知识库（服务地址 <code>http://&lt;主机&gt;:8102</code>，鉴权信息密钥填同一个密钥），在“知识库”页签“创建知识库 → 第三方”勾选两本手册；最后在智能体的“知识库”里重新添加，检索配置为相关度阈值 0、topk 4、打开“查看来源”</td>
 </tr>
 <tr>
 <td>入参变量</td>
@@ -132,7 +132,7 @@ multipart/form-data: file=@agent_工控报警分析助手_20261130031758.jsonl
 <thead>
 <tr>
 <th>方面</th>
-<th>Core 版（<code>deliverables/agent_template/agents.yaml</code>）</th>
+<th>Core 版（模板 zip 里的 <code>agents.yaml</code>）</th>
 <th>Studio 版（本包）</th>
 </tr>
 </thead>
@@ -212,5 +212,6 @@ multipart/form-data: file=@agent_工控报警分析助手_20261130031758.jsonl
 </tr>
 </tbody>
 </table></div>
+<p>按题面逐项核对，这两题都不完全符合：第 1 题给了 6 条建议，题面写 4 条；第 10 题没有提报警变更流程。</p>
 <p>只跑了这两题，没有在 Studio 里跑全部 13 题；Studio 版没有确定性审核，第 1 题的“审核通过”是模型自查，不等同于 Core 版的审核结论。</p>
 </main></body></html>

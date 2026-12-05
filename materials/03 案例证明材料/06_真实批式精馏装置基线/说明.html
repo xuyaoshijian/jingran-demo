@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>说明 · 警然有序</title><style>*{box-sizing:border-box}body{margin:0;background:#040a16;color:#dbe7f7;font:15px/1.7 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+nav{position:sticky;top:0;background:#061020;border-bottom:1px solid #1d3a5e;padding:8px 16px;font-size:13px;z-index:2}
+nav a{color:#8ea3c2;text-decoration:none;margin-right:14px}nav a:hover{color:#38e1ff}
+main{max-width:980px;margin:0 auto;padding:18px 16px 48px;overflow-wrap:anywhere}a{color:#38e1ff}
+h1{font-size:24px;border-left:4px solid #38e1ff;padding-left:10px}h2{font-size:19px;margin-top:28px}h3{font-size:16px}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;font-size:13px;min-width:60%}
+th,td{border:1px solid #1d3a5e;padding:5px 8px;vertical-align:top}th{background:#0b1a30}
+pre{background:#050d1c;border:1px solid #1d3a5e;border-radius:8px;padding:10px;overflow-x:auto;font-size:13px}
+code{font-family:Consolas,monospace;font-size:13px;background:#0b1a30;border-radius:4px;padding:0 4px}pre code{background:none;padding:0}
+img{max-width:100%;height:auto;background:#fff;border-radius:6px}blockquote{margin:0;padding:2px 14px;border-left:3px solid #1d3a5e;color:#8ea3c2}
+a.dead{color:#8ea3c2;text-decoration:none;border-bottom:1px dotted #8ea3c2;cursor:help}
+ul.files{list-style:none;padding:0}ul.files li{padding:6px 0;border-bottom:1px solid #12263f;display:flex;gap:10px;flex-wrap:wrap}
+ul.files .n{color:#8ea3c2;font-size:12px;margin-left:auto}</style></head><body><nav><a href="../../../home.html">← 作品首页</a><a href="index.html">本文件夹</a><a href="%E8%AF%B4%E6%98%8E.md">原文 md</a></nav><main><h1>真实批式精馏实验装置上的纯规则基线（冒烟级）</h1>
+<p>**这是什么：**同一套代码、不针对这套装置改任何参数，用纯规则（确定性工具，不连大模型）把真实批式精馏实验装置的 105 个事件逐个分析一遍的结果。它证明代码能接上真实装置的数据，并如实给出现在的水平；它是冒烟级基线，不是正式成绩。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>泛化性评测报告.md</td>
+<td>口径、总体结果、按故障类型的结果、失败模式；每个比例都带 95% 置信区间</td>
+</tr>
+<tr>
+<td>summary.json</td>
+<td>报告里所有数字的结构化版本</td>
+</tr>
+<tr>
+<td>rows.csv</td>
+<td>105 个事件逐个的结果：数据集划分（split）、故障类型（fault_type）、真值（truth）、系统给出的首要根因（top1）、是否命中（correct）、检测延迟、单个事件耗时（seconds）</td>
+</tr>
+</tbody>
+</table></div>
+<h2>结果（摘自泛化性评测报告）</h2>
+<ul>
+<li>根因首位命中 13/49，前三命中 17/49；工艺／仪表判断正确 33/40。</li>
+<li>故障被检测到 39/49，首个报警前就发出预警 22/49。</li>
+<li>反例（无故障运行）误报 13/38。</li>
+<li>弱项：夹套加热、液位、传感器噪声、漏入几类故障的首位命中低，失败的例子逐个列在报告第 5 节。批式过程的正常运行本身就在变化，固定报警限会产生误报，这是已知的薄弱点。</li>
+</ul>
+<h2>数据和许可</h2>
+<p>Arweiler 等，《Batch Distillation Data for Developing Machine Learning Anomaly Detection Methods》，arXiv:2510.18075；数据在 Zenodo，doi:10.5281/zenodo.17395543（v1.1.3）。RPTU Kaiserslautern-Landau 实验室减压批式精馏装置的真实实验数据，许可 CC BY 4.0，再分发和加工须署名。本文件夹只放评测结果，不放原始数据。</p>
+<h2>怎么复现</h2>
+<p>在仓库根目录，原始数据放在 <code>data/raw/batchdist/</code> 后：</p>
+<pre><code>alarmagent import batchdist
+alarmagent bench run --name bd-smoke --dataset batchdist
+alarmagent bench report --name bd-smoke
+</code></pre>
+<p>结果写到 <code>runs/bench/bd-smoke/</code>。本文件夹的三个文件就是 2026-11-26（北京时间）本机运行的输出，原样拷入（<code>runs/</code> 不进代码仓库）。</p>
+</main></body></html>

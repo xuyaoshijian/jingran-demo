@@ -1,0 +1,3 @@
+﻿文件,字节,校验,核对结果,下载时间（北京时间）,许可,来源,下载地址
+readme.md,9696,sha256:1cec86dc414a0ad8b040539f1ed774211257eab5558812dc195621b3937fce93,无校验值（记录本地 sha256）,2026-11-26 03:37,CC BY 4.0（IEEE DataPort Open Access）,IEEE DataPort 10.21227/nfv6-k750,（预签名下载链接已去掉，数据集页面：https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi）
+alarms_log_data.zip,8517314,sha256:ecc199cbd5ed461b654b92d546b354954d815afc072d1c59e3dfddf9b1a3f95d,无校验值（记录本地 sha256）,2026-11-26 03:38,CC BY 4.0（IEEE DataPort Open Access）,IEEE DataPort 10.21227/nfv6-k750,（预签名下载链接已去掉，数据集页面：https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi）

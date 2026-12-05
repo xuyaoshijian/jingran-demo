@@ -1,0 +1,2 @@
+{"time": "2026-12-04T10:07:45.544", "request_id": "2", "caller": "mcp", "tool": "rank_root_causes", "arguments": {"scenario": "MANCA-T11-XMV3", "at": "2026-11-24 19:35:10", "k": 3}, "code": 0, "ms": 68}
+{"time": "2026-12-04T10:07:45.595", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "rank_root_causes", "arguments": {"scenario": "MANCA-T11-XMV3", "at": "2026-11-24 19:35:10", "k": 3}, "code": 0, "ms": 17}

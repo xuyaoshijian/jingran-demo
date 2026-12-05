@@ -1,0 +1,4 @@
+{"time": "2026-12-04T10:06:04.503", "request_id": "2", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "list_episodes", "arguments": {"scenario": "S3"}, "code": 0, "ms": 19}
+{"time": "2026-12-04T10:06:29.992", "request_id": "3", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "get_trend", "arguments": {"tags": ["TT-103"], "start": "2026-11-20 10:00:00", "end": "2026-11-20 10:11:20", "scenario": "S3"}, "code": 0, "ms": 2}
+{"time": "2026-12-04T10:06:30.033", "request_id": "4", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "rank_root_causes", "arguments": {"episode_id": "E1", "at": "2026-11-20 10:11:20", "scenario": "S3"}, "code": 0, "ms": 36}
+{"time": "2026-12-04T10:06:40.544", "request_id": "5", "caller": "127.0.0.1 python-httpx/0.28.1", "tool": "search_procedures", "arguments": {"query": "FT-102 预热器蒸汽流量高 TT-103 塔底温度高", "scenario": "S3"}, "code": 0, "ms": 1}

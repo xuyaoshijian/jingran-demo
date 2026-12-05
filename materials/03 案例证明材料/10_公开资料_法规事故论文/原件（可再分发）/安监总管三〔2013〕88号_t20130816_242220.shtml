@@ -1,0 +1,806 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+ 
+        <title>国家安全监管总局关于加强化工过程安全管理的指导意见--中华人民共和国应急管理部</title>
+	<meta  http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11,chrome=1" />
+<meta name="SiteName" content="中华人民共和国应急管理部"/>
+<meta name="SiteDomain"content="www.mem.gov.cn"/>
+<meta name="SiteIDCode" content="bm34000001"/>
+<meta name="ColumnName" content="意见">
+<meta name="ColumnDescription" content="意见">
+<meta name="ColumnKeywords" content="意见">
+<meta name="ColumnType" content="意见">
+        <meta name="ArticleTitle" content="国家安全监管总局关于加强化工过程安全管理的指导意见"/>
+        <meta name="PubDate" content="2013-08-16 09:55:33"/>
+       <meta name="ContentSource" content="安全监管总局监督管理三司"/>
+       
+	
+        <link rel="shortcut icon" href="../../../../../image/favicon.ico">
+	<link rel="stylesheet" href="../../../../../images/comStyle.css">
+	<link rel="stylesheet" href="../../../../../images/style.css">
+	<script src='../../../../../images/jquery-1.7.2.min.js'></script>
+	<!--[if IE 6]>
+	 <script src="../../../../../images/DD_belatedPNG.js"></script>
+	 <script>
+		DD_belatedPNG.fix("img,.fiWrap_con");
+	<![endif]-->
+<style>
+ .fenxiang{
+        display: none;
+        width:100px;
+        height:130px;
+        position: absolute;
+        top:45px;
+        right:-34px;
+        background:#fff;
+    }
+    .fenxiang_box li{
+        height: 30px;
+        line-height:24px;
+    }
+    .fenxiang li a{
+        font-size:14px;
+    }
+
+
+.crumbs02{color:#000}
+  .crumbs02 a ,i{color:#fff};
+.crumbs02{color:#06355b}
+.erweima table{margin:10px auto;}
+
+
+.xglj{padding:10px 20px 16px;border:#e9e9e9 1px solid;margin-top:20px;background: #fff}
+.xglj h3{line-height:40px;font-size:16px;padding-left:18px;color: #3070c7}
+.clist1{line-height: 30px;font-size:14px;}
+.clist1 a{color:#383838;}
+.clist1 a:hover{color:#666666;}
+.clist1 li{padding-left:18px;height:30px;overflow: hidden}
+
+.xglj dt{width: 50%;float:left;}
+.xglj dd{overflow: hidden}
+.xglj dl{overflow: hidden;border-bottom:#e9e9e9 1px dashed;padding-bottom:10px;}
+div.xgtj li{background: none;padding-left:0;} 
+.xglj span{display: inline-block;width: 18px;color:#3c7dd5;}
+.ads img{display: block;margin:0 auto;}
+.ads{padding:20px 0 30px;background: #fff}
+.topawh img{display: block;margin:0 auto;}
+.botawh img{display: block;margin:0 auto;}
+
+.maintxt h1.wjdc{font-size:28px;text-align:center;color:#323232;}
+.maintxt h1.wjdc:before{display: inline-block;vertical-align: middle;padding-right:16px;}
+.warnbox{border:#c7e8ff 1px solid;background: #eef8ff;line-height:30px;font-size:16px;color:#349de0;padding:16px 30px;text-indent: 2em}
+
+.q1{line-height:40px;font-size:14px;text-align:left;color:#363636;padding-left:60px;margin-top:40px;}
+.q1 h2{text-align:left;color: #363636}
+.q1 h2 span{color: #ff670c}
+.q1 label{display: block;margin-left:30px;}
+.tjdc{display: block;width:175px;height:42px;line-height:31px;color:#fff;border:none;font-size:18px;box-shadow: 1px 1px 5px #0487d7;margin:60px auto 110px;}
+.tjdcbox{border-top:#eeeeee 1px dashed;margin-top:50px;}
+
+
+.MsoNormalTable tr td .MsoNormal{margin-top:0px;}
+.TRS_Editor p {margin-top:0px}
+
+</style>
+
+</head>
+<body id="bid">
+<!--顶通-->
+<!-- 页主体 -->
+<div id="page_body" style="background-size: contain;background-attachment: fixed;">
+	<SCRIPT LANGUAGE="JavaScript">
+
+	
+	function search_check() {
+		var sword =document.getElementById("iptSword").value.replace(/^\s+|\s+$/g,"");		
+		if(hasIllegalChar(sword )){
+			  alert("输入的字符串包含非法字符!");
+			  return false;
+		}else if(hasIllegalScriptChar(sword)){
+			  alert("输入的字符串包含非法字符");
+			  return false;
+		}else{
+			document.getElementById("sw").value=sword;
+		        document.searchform.submit();
+		}
+		//return true;
+	}
+        
+
+		function hasIllegalChar(value){
+		 reg=/[`~!@#$%^&*()_+<>?:\"{},.\/;\'[\]]/im;
+		 if(reg.test(value)){
+		  return true;
+		 }
+		}
+
+		function hasIllegalScriptChar(str) {
+		 return new RegExp(".*?script[^>]*?.*?(<\/.*?script.*?>)*", "ig").test(str);
+		}
+
+</SCRIPT>
+
+
+<style>
+.yingji_NavBox .NavBox ul li{margin-right:55px;}
+.yingji_nav .navBar .tools ul li .input{width:262px;}
+/*2026.10.20新增*/
+
+.yingji_NavBox .NavBox ul li{
+margin-right:88px !important;
+}
+.NavBox ul li:last-child {
+  margin-right: 0 !important;
+}
+</style>
+<style media="print" type="text/css">
+ .yingji_nav
+{
+  display:none
+}    
+
+
+</style>
+<!--时间 begin-->
+<div class="yingji_nav">
+  <div class="navBar">
+    <div class="time" id="pDate"></div>
+    <div class="tools">
+      <ul>
+        <li class="searchBox cur" style="width:300px">
+          <form name="searchform" method="post" action="/was5/web/search" onSubmit="return search_check();" target="_blank">
+           <input type="hidden" name="channelid" id="channelid" value='201309' />
+	   <input type="hidden" name="perpage" value='15' />
+	   <input type="hidden" name="page" value='1' />
+            <input type="hidden" name="sw" id="sw" value='' />
+           <input type="hidden" name="date1" value='' />
+           <input type="hidden" name="date2" value='' />
+           <input type="hidden" name="stype" value='0' />
+          <img src="../../../../../images/search.png" id="query_btn" width="28" height="26" onclick="search_check();" class="sousuoIcon" />
+        
+         <!-- <div class="input" style="display:block;" >请输入检索词</div>-->
+         <input type="text" style="width:262px;display:block;" placeholder="请输入检索词" class="txt" name="iptSword" id="iptSword" value="" />
+          <div class="rbg"></div>
+          </form>
+        </li>
+       
+        <li>
+
+               <a href="#" target="_blank"><img src="../../../../../images/weibo.png" width="28" height="26" /></a>
+         
+          <div class="code">
+            <img src="../../../../../csym/images/P020200903653496548530.png" width="100%" height="100%" />
+          </div>
+        </li>
+        <li>
+          <a href="#" target="_blank"><img src="../../../../../images/weixin.png" width="28" height="26" /></a>
+          <div class="code">
+            <img src="../../../../../image/code.jpg" width="100%" height="100%" />
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+<!--时间 end-->
+
+
+  <!--banner-->
+  <div class="yingji_banner"><a href="javascript:void(0);" onclick="return false;" target="_blank"><img id="imag" src="../../../../../jg/images/P020250415553134787719.png" width="100%" height="100%" /></a></div>
+  <!--nav-->
+  <div class="yingji_NavBox">
+    <div class="NavBox">
+      <ul>
+        <li>
+          <a href="https://www.mem.gov.cn/" class="navList" target="_blank">首页</a>
+        </li>
+        <li>
+          <a href="../../../../../jg/" class="navList" target="_blank">机构</a>
+<!--
+          <div class="down">
+                                         
+                                           <a href="../../../../../jg/zyzz/" target="_blank">主要职责</a>
+                                         
+                                           <a href="../../../../../jg/ldxx/" target="_blank">领导信息</a>
+                                         
+                                           <a href="../../../../../jg/nsjg/" target="_blank">内设机构</a>
+                                         
+                                        </div>
+-->
+        </li>
+        <li>
+          <a href="../../../../../xw/" class="navList" target="_blank">新闻<i></i></a>
+          <div class="down">
+                                        
+                                            <a href="../../../../../xw/szzl/" target="_blank">时政要闻</a>
+                                        
+                                            <a href="../../../../../xw/yjyw/" target="_blank">应急要闻</a>
+                                        
+ 
+                                            <a href="../../../../../xw/yjglbgzdt/" target="_blank">工作动态</a>
+                                        
+                                            <a href="../../../../../xw/gdyj/" target="_blank">地方应急</a>
+                                        
+                                            <a href="../../../../../xw/jyll/" target="_blank">救援力量</a>
+                                        
+                                            <a href="../../../../../xw/zhsgxx/" target="_blank">灾害事故信息</a>
+                                        
+                                            <a href="../../../../../xw/xwfbh/" target="_blank">新闻发布会</a>
+                                        
+                                            <a href="../../../../../xw/mtxx/" target="_blank">媒体信息</a>
+                                        
+                                        </div>
+        </li>
+        <li>
+          <a href="../../../../" class="navList" target="_blank">公开<i></i></a>
+          <div class="down">
+                                           
+                                            <a href="../../../../zfxxgkpt/" target="_blank">政府信息公开</a>
+                                        
+                                            <a href="../../../../tzgg/" target="_blank">通知公告</a>
+                                        
+                                            <a href="../../../../zcjd/" target="_blank">政策解读</a>
+                                        
+                                            <a href="../../../../sgcc/" target="_blank">事故及灾害查处</a>
+                                        
+                                            <a href="../../../../rsxx/" target="_blank">人事信息</a>
+                                        
+                                            <a href="../../../../cwxx/" target="_blank">财务信息</a>
+                                        
+                                            <a href="../../../../ghjh/" target="_blank">计划规划</a>
+                                        
+                                            <a href="../../../../tjsj/" target="_blank">统计数据</a>
+                                        
+                                            <a href="../../../../jytabljggk/" target="_blank">建议提案办理</a>
+                                        
+                                            <a href="../../../" target="_blank">原国家安全监管总局文件</a>
+                                        
+                                        </div>
+        </li>
+       <li>
+    <a href="../../../../../fw/" class="navList" target="_blank">
+        服务<i></i>
+    </a>
+    <div class="down">
+        
+            <a href="../../../../../fw/zffw/" target="_blank">
+                政务服务
+            </a>
+        
+            <a href="../../../../../fw/jsxx/" target="_blank">
+                警示信息
+            </a>
+        
+            <a href="../../../../../fw/flfgbz/" target="_blank">
+                法律法规标准
+            </a>
+        
+            <a href="../../../../../fw/yjya/" target="_blank">
+                应急预案
+            </a>
+        
+            <a href="../../../../../fw/yajzjxzxk/" target="_blank">
+                应急管理部行政许可
+            </a>
+        
+            <a href="../../../../../fw/xzzfgs/" target="_blank">
+                行政执法公示
+            </a>
+        
+            <a href="../../../../../fw/cxfw/" target="_blank">
+                查询服务
+            </a>
+        
+            <a href="../../../../../fw/ywxt/" target="_blank">
+                业务系统
+            </a>
+        
+            <a href="../../../../../fw/dzzz/" target="_blank">
+                应急管理部电子证照
+            </a>
+        
+
+    </div>
+</li>
+<li>
+    <a href="../../../../../hd/" class="navList" target="_blank">
+        互动<i></i>
+    </a>
+    <div class="down">
+        
+            <a href="../../../../../hd/zxft/" target="_blank">
+                在线访谈
+            </a>
+        
+            <a href="../../../../../hd/zqyj/" target="_blank">
+                征求意见
+            </a>
+        
+            <a href="../../../../../hd/hygq/" target="_blank">
+                回应关切
+            </a>
+        
+            <a href="../../../../../hd/gzly/" target="_blank">
+                公众留言
+            </a>
+        
+            <a href="../../../../../hd/tsjb/" target="_blank">
+                国家政务服务投诉与建议
+            </a>
+        
+        <!--<a href="https://www.mem.gov.cn/hd/wsxf1/yjwsxf/" target="_blank">网上信访</a>-->
+    </div>
+</li>
+
+<li>
+    <a href="../../../../../dj/" class="navList" target="_blank">
+        党建<i></i>
+    </a>
+    <div class="down">
+        
+            <a href="../../../../../dj/djyw/" target="_blank">
+                党建要闻
+            </a>
+        
+            <a href="../../../../../dj/jcdt_1/" target="_blank">
+                基层党建
+            </a>
+        
+            <a href="../../../../../dj/djjl/" target="_blank">
+                党建交流
+            </a>
+        
+            <a href="../../../../../dj/dflz/" target="_blank">
+                党风廉政
+            </a>
+        
+            <a href="../../../../../dj/xsdt/" target="_blank">
+                巡视工作
+            </a>
+        
+            <a href="../../../../../dj/gwgg/" target="_blank">
+                公文公告
+            </a>
+        
+            <a href="../../../../../dj/gzzd/" target="_blank">
+                规章制度
+            </a>
+        
+            <a href="../../../../../dj/qttz/" target="_blank">
+                群团统战
+            </a>
+        
+            <a href="../../../../../dj/xxyd/" target="_blank">
+                学习园地
+            </a>
+        
+    </div>
+</li>
+<!--    <li>
+                    <a href="../../../../../shjyfw/" class="navList"
+                        target="_blank">社会救援服务<i></i></a>
+                    <div class="down">
+                        
+                            <a href="../../../../../shjyfw/tzgg_3324/" target="_blank">
+                                工作信息
+                            </a>
+                        
+                            <a href="../../../../../shjyfw/dwfc/" target="_blank">
+                                队伍风采
+                            </a>
+                        
+                </li> -->
+        <li>
+          <a href="../../../../../kp/" class="navList" target="_blank">应急科普<i></i></a>
+          <div class="down">
+                                        
+                                            <a href="../../../../../kp/shaq/" target="_blank">生活安全</a>
+                                        
+                                            <a href="../../../../../kp/zrzh/" target="_blank">自然灾害</a>
+                                        
+                                            <a href="../../../../../kp/sgzn/" target="_blank">安全生产</a>
+                                        
+                                            <a href="../../../../../kp/yjkpcg/" target="_blank">应急科普场馆</a>
+                                        
+                                          </div>
+        </li> 
+      </ul>
+    </div>
+  </div>
+	
+	<!-- 内容 -->
+	<div class="column_wrapper">
+		<div class="vspace" style="height:20px;"></div>
+		<div class="crumbs02"><a href="../../../../../" title="首页">首页</a><i>></i><a href="../../../../" title="公开">公开</a><i>></i><a href="../../../" title="原国家安全监管总局文件">原国家安全监管总局文件</a><i>></i><a href="../../" title="按公文种类分类">按公文种类分类</a><i>></i>意见</div>
+<script>
+var id=3356;
+if (id==2986){
+$(".crumbs02").html();
+$(".crumbs02").html('<a href="https://www.mem.gov.cn" title="首页">首页</a><i>&gt;</i><a href="../../../../../xw/" title="新闻">新闻</a><i>&gt;</i>应急要闻');
+}
+</script>
+		<div class="youbiaodc_ind01">
+			<div class="cont">
+				<div class="zhenwen">
+						<h2>国家安全监管总局关于加强化工过程安全管理的指导意见</h2>			
+                                </div>
+				<div class="vspace" style="height:37px;"></div>
+				<div class="zhenwen_tit">
+					<div class="time_laiy"><span>2013-08-16 09:55</span><span>来源：安全监管总局监督管理三司</span></div>
+					<div class="text_fx">
+						<ul>
+							<!--<li class="share" onmouseover="$('.fenxiang').stop().show();" onmouseout="$('.fenxiang').stop().hide();"><img src="../../../../../image/fenxiang_01_03.png" alt="" />&nbsp<a href="javascript:;">分享</a>-->
+
+<div class="bshare-custom icon-medium fenxiang" style=" display: none; "><div class="bsPromo bsPromo2"></div>
+                        <ul class="fenxiang_box">
+                            <li> <a title="分享到新浪微博" class="bshare-sinaminiblog">新浪微博</a></li>
+                            <li><a title="分享到QQ空间" class="bshare-qzone">QQ空间</a></li>
+                            <li><a title="分享到微信" class="bshare-weixin">微信</a></li>
+                            <li><a title="分享到QQ好友" class="bshare-qqim">QQ好友</a></li>
+                            <li><a title="更多平台" class="bshare-more bshare-more-icon more-style-addthis">更多</a></li>
+                        </ul>
+                        <!--<span class="BSHARE_COUNT bshare-share-count">0</span>-->
+                    </div>
+
+                     <script src="../../../../../images/bshareC0.js"></script>
+
+								
+<!--<div class="fenxiang">
+									<ul>
+										<li> <a title="分享到新浪微博" class="bshare-sinaminiblog" target="_blank">新浪微博</a></li>
+										<li><a title="分享到QQ空间" class="bshare-qzone" target="_blank">QQ空间</a></li>
+										<li><a title="分享到微信" class="bshare-weixin" target="_blank">微信</a></li>
+										<li><a title="分享到QQ好友" class="bshare-qqim" target="_blank">QQ好友</a></li>
+										<li><a title="更多平台" class="bshare-more bshare-more-icon more-style-addthis" target="_blank">更多</a></li>
+									</ul>
+								</div>
+-->
+
+							</li>
+							<li onclick="javascript:window.print();"><img src="../../../../../image/daying_01_03.png" alt="" />&nbsp<a href="javascript:;" >打印</a></li>
+							<li>字体：【<a class="big" href="javascript:;">大</a><a class="middle" href="javascript:;">中</a><a class="small" href="javascript:;">小</a>】</li>
+						</ul>
+					</div>
+					<div class="clear"></div>
+				</div>
+				<div class="zhenwen_neir" style="margin:20px 1%;">
+					<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; LINE-HEIGHT: 19pt; TEXT-ALIGN: center; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly" align="center"><b style="mso-bidi-font-weight: normal"><span style="FONT-SIZE: 18pt; FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">国家安全监管总局关于</span></b><b style="mso-bidi-font-weight: normal"><span lang="EN-US" style="FONT-SIZE: 18pt">
+   <!--?xml:namespace prefix = o ns = 
+"urn:schemas-microsoft-com:office:office" /-->
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; LINE-HEIGHT: 19pt; TEXT-ALIGN: center; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly" align="center"><b style="mso-bidi-font-weight: normal"><span style="FONT-SIZE: 18pt; FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">加强化工过程安全管理的指导意见</span></b><b style="mso-bidi-font-weight: normal"><span lang="EN-US" style="FONT-SIZE: 18pt">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; LINE-HEIGHT: 19pt; TEXT-ALIGN: center; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly" align="center"><span style="FONT-FAMILY: 楷体_GB2312">安监总管三〔<span lang="EN-US">2013</span>〕<span lang="EN-US">88</span>号<span lang="EN-US">
+   <o:p></o:p></span></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">各省、自治区、直辖市及新疆生产建设兵团安全生产监督管理局，有关中央企业：</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">化工过程（</span><span lang="EN-US">chemical process</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）伴随易燃易爆、有毒有害等物料和产品，涉及工艺、设备、仪表、电气等多个专业和复杂的公用工程系统。加强化工过程安全管理，是国际先进的重大工业事故预防和控制方法，是企业及时消除安全隐患、预防事故、构建安全生产长效机制的重要基础性工作。为深入贯彻落实《国务院关于进一步加强企业安全生产工作的通知》（国发〔</span><span lang="EN-US">2010</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">〕</span><span lang="EN-US">23</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">号）和《国务院关于坚持科学发展安全发展促进安全生产形势持续稳定好转的意见》（国发〔</span><span lang="EN-US">2011</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">〕</span><span lang="EN-US">40</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">号）精神，加强化工企业安全生产基础工作，全面提升化工过程安全管理水平，现提出以下指导意见：</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">一、化工过程安全管理的主要内容和任务</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（一）化工过程安全管理的主要内容和任务包括：收集和利用化工过程安全生产信息；风险辨识和控制；不断完善并严格执行操作规程；通过规范管理，确保装置安全运行；开展安全教育和操作技能培训；严格新装置试车和试生产的安全管理；保持设备设施完好性；作业安全管理；承包商安全管理；变更管理；应急管理；事故和事件管理；化工过程安全管理的持续改进等。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">二、安全生产信息管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二）全面收集安全生产信息。企业要明确责任部门，按照《化工企业工艺安全管理实施导则》（</span><span lang="EN-US">AQ/T3034</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）的要求，全面收集生产过程涉及的化学品危险性、工艺和设备等方面的全部安全生产信息，并将其文件化。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（三）充分利用安全生产信息。企业要综合分析收集到的各类信息，明确提出生产过程安全要求和注意事项。通过建立安全管理制度、制定操作规程、制定应急救援预案、制作工艺卡片、编制培训手册和技术手册、编制化学品间的安全相容矩阵表等措施，将各项安全要求和注意事项纳入自身的安全管理中。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（四）建立安全生产信息管理制度。企业要建立安全生产信息管理制度，及时更新信息文件。企业要保证生产管理、过程危害分析、事故调查、符合性审核、安全监督检查、应急救援等方面的相关人员能够及时获取最新安全生产信息。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">三、风险管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（五）建立风险管理制度。企业要制定化工过程风险管理制度，明确风险辨识范围、方法、频次和责任人，规定风险分析结果应用和改进措施落实的要求，对生产全过程进行风险辨识分析。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">对涉及重点监管危险化学品、重点监管危险化工工艺和危险化学品重大危险源（以下统称“两重点一重大”）的生产储存装置进行风险辨识分析，要采用危险与可操作性分析（</span><span lang="EN-US">HAZOP</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）技术，一般每</span><span lang="EN-US">3</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">年进行一次。对其他生产储存装置的风险辨识分析，针对装置不同的复杂程度，选用安全检查表、工作危害分析、预危险性分析、故障类型和影响分析（</span><span lang="EN-US">FMEA</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）、</span><span lang="EN-US">HAZOP</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">技术等方法或多种方法组合，可每</span><span lang="EN-US">5</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">年进行一次。企业管理机构、人员构成、生产装置等发生重大变化或发生生产安全事故时，要及时进行风险辨识分析。企业要组织所有人员参与风险辨识分析，力求风险辨识分析全覆盖。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（六）确定风险辨识分析内容。化工过程风险分析应包括：工艺技术的本质安全性及风险程度；工艺系统可能存在的风险；对严重事件的安全审查情况；控制风险的技术、管理措施及其失效可能引起的后果；现场设施失控和人为失误可能对安全造成的影响。在役装置的风险辨识分析还要包括发生的变更是否存在风险，吸取本企业和其他同类企业事故及事件教训的措施等。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（七）制定可接受的风险标准。企业要按照《危险化学品重大危险源监督管理暂行规定》（国家安全监管总局令第</span><span lang="EN-US">40</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">号）的要求，根据国家有关规定或参照国际相关标准，确定本企业可接受的风险标准。对辨识分析发现的不可接受风险，企业要及时制定并落实消除、减小或控制风险的措施，将风险控制在可接受的范围。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">四、装置运行安全管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（八）操作规程管理。企业要制定操作规程管理制度，规范操作规程内容，明确操作规程编写、审查、批准、分发、使用、控制、修改及废止的程序和职责。操作规程的内容应至少包括：开车、正常操作、临时操作、应急操作、正常停车和紧急停车的操作步骤与安全要求；工艺参数的正常控制范围，偏离正常工况的后果，防止和纠正偏离正常工况的方法及步骤；操作过程的人身安全保障、职业健康注意事项等。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">操作规程应及时反映安全生产信息、安全要求和注意事项的变化。企业每年要对操作规程的适应性和有效性进行确认，至少每</span><span lang="EN-US">3</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">年要对操作规程进行审核修订；当工艺技术、设备发生重大变更时，要及时审核修订操作规程。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">企业要确保作业现场始终存有最新版本的操作规程文本，以方便现场操作人员随时查用；定期开展操作规程培训和考核，建立培训记录和考核成绩档案；鼓励从业人员分享安全操作经验，参与操作规程的编制、修订和审核。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（九）异常工况监测预警。企业要装备自动化控制系统，对重要工艺参数进行实时监控预警；要采用在线安全监控、自动检测或人工分析数据等手段，及时判断发生异常工况的根源，评估可能产生的后果，制定安全处置方案，避免因处理不当造成事故。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十）开停车安全管理。企业要制定开停车安全条件检查确认制度。在正常开停车、紧急停车后的开车前，都要进行安全条件检查确认。开停车前，企业要进行风险辨识分析，制定开停车方案，编制安全措施和开停车步骤确认表，经生产和安全管理部门审查同意后，要严格执行并将相关资料存档备查。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">企业要落实开停车安全管理责任，严格执行开停车方案，建立重要作业责任人签字确认制度。开车过程中装置依次进行吹扫、清洗、气密试验时，要制定有效的安全措施；引进蒸汽、氮气、易燃易爆介质前，要指定有经验的专业人员进行流程确认；引进物料时，要随时监测物料流量、温度、压力、液位等参数变化情况，确认流程是否正确。要严格控制进退料顺序和速率，现场安排专人不间断巡检，监控有无泄漏等异常现象。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">停车过程中的设备、管线低点的排放要按照顺序缓慢进行，并做好个人防护；设备、管线吹扫处理完毕后，要用盲板切断与其他系统的联系。抽堵盲板作业应在编号、挂牌、登记后按规定的顺序进行，并安排专人逐一进行现场确认。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">五、岗位安全教育和操作技能培训</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十一）建立并执行安全教育培训制度。企业要建立厂、车间、班组三级安全教育培训体系，制定安全教育培训制度，明确教育培训的具体要求，建立教育培训档案；要制定并落实教育培训计划，定期评估教育培训内容、方式和效果。从业人员应经考核合格后方可上岗，特种作业人员必须持证上岗。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十二）从业人员安全教育培训。企业要按照国家和企业要求，定期开展从业人员安全培训，使从业人员掌握安全生产基本常识及本岗位操作要点、操作规程、危险因素和控制措施，掌握异常工况识别判定、应急处置、避险避灾、自救互救等技能与方法，熟练使用个体防护用品。当工艺技术、设备设施等发生改变时，要及时对操作人员进行再培训。要重视开展从业人员安全教育，使从业人员不断强化安全意识，充分认识化工安全生产的特殊性和极端重要性，自觉遵守企业安全管理规定和操作规程。企业要采取有效的监督检查评估措施，保证安全教育培训工作质量和效果。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十三）新装置投用前的安全操作培训。新建企业应规定从业人员文化素质要求，变招工为招生，加强从业人员专业技能培养。工厂开工建设后，企业就应招录操作人员，使操作人员在上岗前先接受规范的基础知识和专业理论培训。装置试生产前，企业要完成全体管理人员和操作人员岗位技能培训，确保全体管理人员和操作人员考核合格后参加全过程的生产准备。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">六、试生产安全管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十四）明确试生产安全管理职责。企业要明确试生产安全管理范围，合理界定项目建设单位、总承包商、设计单位、监理单位、施工单位等相关方的安全管理范围与职责。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">项目建设单位或总承包商负责编制总体试生产方案、明确试生产条件，设计、施工、监理单位要对试生产方案及试生产条件提出审查意见。对采用专利技术的装置，试生产方案经设计、施工、监理单位审查同意后，还要经专利供应商现场人员书面确认。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">项目建设单位或总承包商负责编制联动试车方案、投料试车方案、异常工况处置方案等。试生产前，项目建设单位或总承包商要完成工艺流程图、操作规程、工艺卡片、工艺和安全技术规程、事故处理预案、化验分析规程、主要设备运行规程、电气运行规程、仪表及计算机运行规程、联锁整定值等生产技术资料、岗位记录表和技术台账的编制工作。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十五）试生产前各环节的安全管理。建设项目试生产前，建设单位或总承包商要及时组织设计、施工、监理、生产等单位的工程技术人员开展“三查四定”（三查：查设计漏项、查工程质量、查工程隐患；四定：整改工作定任务、定人员、定时间、定措施），确保施工质量符合有关标准和设计要求</span><span lang="EN-US">,</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">确认工艺危害分析报告中的改进措施和安全保障措施已经落实。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">系统吹扫冲洗安全管理。在系统吹扫冲洗前，要在排放口设置警戒区，拆除易被吹扫冲洗损坏的所有部件，确认吹扫冲洗流程、介质及压力。蒸汽吹扫时，要落实防止人员烫伤的防护措施。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">气密试验安全管理。要确保气密试验方案全覆盖、无遗漏，明确各系统气密的最高压力等级。高压系统气密试验前，要分成若干等级压力，逐级进行气密试验。真空系统进行真空试验前，要先完成气密试验。要用盲板将气密试验系统与其他系统隔离，严禁超压。气密试验时，要安排专人监控，发现问题，及时处理；做好气密检查记录，签字备查。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">单机试车安全管理。企业要建立单机试车安全管理程序。单机试车前，要编制试车方案、操作规程，并经各专业确认。单机试车过程中，应安排专人操作、监护、记录，发现异常立即处理。单机试车结束后，建设单位要组织设计、施工、监理及制造商等方面人员签字确认并填写试车记录。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">联动试车安全管理。联动试车应具备下列条件：所有操作人员考核合格并已取得上岗资格；公用工程系统已稳定运行；试车方案和相关操作规程、经审查批准的仪表报警和联锁值已整定完毕；各类生产记录、报表已印发到岗位；负责统一指挥的协调人员已经确定。引入燃料或窒息性气体后，企业必须建立并执行每日安全调度例会制度，统筹协调全部试车的安全管理工作。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">投料安全管理。投料前，要全面检查工艺、设备、电气、仪表、公用工程和应急准备等情况，具备条件后方可进行投料。投料及试生产过程中，管理人员要现场指挥，操作人员要持续进行现场巡查，设备、电气、仪表等专业人员要加强现场巡检，发现问题及时报告和处理。投料试生产过程中，要严格控制现场人数，严禁无关人员进入现场。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">七、设备完好性（完整性）</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十六）建立并不断完善设备管理制度。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">建立设备台账管理制度。企业要对所有设备进行编号，建立设备台账、技术档案和备品配件管理制度，编制设备操作和维护规程。设备操作、维修人员要进行专门的培训和资格考核，培训考核情况要记录存档。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">建立装置泄漏监（检）测管理制度。企业要统计和分析可能出现泄漏的部位、物料种类和最大量。定期监（检）测生产装置动静密封点，发现问题及时处理。定期标定各类泄漏检测报警仪器，确保准确有效。要加强防腐蚀管理，确定检查部位，定期检测，建立检测数据库。对重点部位要加大检测检查频次，及时发现和处理管道、设备壁厚减薄情况；定期评估防腐效果和核算设备剩余使用寿命，及时发现并更新更换存在安全隐患的设备。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">建立电气安全管理制度。企业要编制电气设备设施操作、维护、检修等管理制度。定期开展企业电源系统安全可靠性分析和风险评估。要制定防爆电气设备、线路检查和维护管理制度。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">建立仪表自动化控制系统安全管理制度。新（改、扩）建装置和大修装置的仪表自动化控制系统投用前、长期停用的仪表自动化控制系统再次启用前，必须进行检查确认。要建立健全仪表自动化控制系统日常维护保养制度，建立安全联锁保护系统停运、变更专业会签和技术负责人审批制度。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十七）设备安全运行管理。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">开展设备预防性维修。关键设备要装备在线监测系统。要定期监（检）测检查关键设备、连续监（检）测检查仪表，及时消除静设备密封件、动设备易损件的安全隐患。定期检查压力管道阀门、螺栓等附件的安全状态，及早发现和消除设备缺陷。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">加强动设备管理。企业要编制动设备操作规程，确保动设备始终具备规定的工况条件。自动监测大机组和重点动设备的转速、振动、位移、温度、压力、腐蚀性介质含量等运行参数，及时评估设备运行状况。加强动设备润滑管理，确保动设备运行可靠。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">开展安全仪表系统安全完整性等级评估。企业要在风险分析的基础上，确定安全仪表功能（</span><span lang="EN-US">SIF</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）及其相应的功能安全要求或安全完整性等级（</span><span lang="EN-US">SIL</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）。企业要按照《过程工业领域安全仪表系统的功能安全》（</span><span lang="EN-US">GB/T21109</span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">）和《石油化工安全仪表系统设计规范》的要求，设计、安装、管理和维护安全仪表系统。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">八、作业安全管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十八）建立危险作业许可制度。企业要建立并不断完善危险作业许可制度，规范动火、进入受限空间、动土、临时用电、高处作业、断路、吊装、抽堵盲板等特殊作业安全条件和审批程序。实施特殊作业前，必须办理审批手续。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（十九）落实危险作业安全管理责任。实施危险作业前，必须进行风险分析、确认安全条件，确保作业人员了解作业风险和掌握风险控制措施、作业环境符合安全要求、预防和控制风险措施得到落实。危险作业审批人员要在现场检查确认后签发作业许可证。现场监护人员要熟悉作业范围内的工艺、设备和物料状态，具备应急救援和处置能力。作业过程中，管理人员要加强现场监督检查，严禁监护人员擅离现场。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">九、承包商管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十）严格承包商管理制度。企业要建立承包商安全管理制度，将承包商在本企业发生的事故纳入企业事故管理。企业选择承包商时，要严格审查承包商有关资质，定期评估承包商安全生产业绩，及时淘汰业绩差的承包商。企业要对承包商作业人员进行严格的入厂安全培训教育，经考核合格的方可凭证入厂，禁止未经安全培训教育的承包商作业人员入厂。企业要妥善保存承包商作业人员安全培训教育记录。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十一）落实安全管理责任。承包商进入作业现场前，企业要与承包商作业人员进行现场安全交底，审查承包商编制的施工方案和作业安全措施，与承包商签订安全管理协议，明确双方安全管理范围与责任。现场安全交底的内容包括：作业过程中可能出现的泄漏、火灾、爆炸、中毒窒息、触电、坠落、物体打击和机械伤害等方面的危害信息。承包商要确保作业人员接受了相关的安全培训，掌握与作业相关的所有危害信息和应急预案。企业要对承包商作业进行全程安全监督。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">十、变更管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十二）建立变更管理制度。企业在工艺、设备、仪表、电气、公用工程、备件、材料、化学品、生产组织方式和人员等方面发生的所有变化，都要纳入变更管理。变更管理制度至少包含以下内容：变更的事项、起始时间，变更的技术基础、可能带来的安全风险，消除和控制安全风险的措施，是否修改操作规程，变更审批权限，变更实施后的安全验收等。实施变更前，企业要组织专业人员进行检查，确保变更具备安全条件；明确受变更影响的本企业人员和承包商作业人员，并对其进行相应的培训。变更完成后，企业要及时更新相应的安全生产信息，建立变更管理档案。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十三）严格变更管理。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">工艺技术变更。主要包括生产能力，原辅材料（包括助剂、添加剂、催化剂等）和介质（包括成分比例的变化），工艺路线、流程及操作条件，工艺操作规程或操作方法，工艺控制参数，仪表控制系统（包括安全报警和联锁整定值的改变），水、电、汽、风等公用工程方面的改变等。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">设备设施变更。主要包括设备设施的更新改造、非同类型替换（包括型号、材质、安全设施的变更）、布局改变，备件、材料的改变，监控、测量仪表的变更，计算机及软件的变更，电气设备的变更，增加临时的电气设备等。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">管理变更。主要包括人员、供应商和承包商、管理机构、管理职责、管理制度和标准发生变化等。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十四）变更管理程序。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">申请。按要求填写变更申请表，由专人进行管理。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">审批。变更申请表应逐级上报企业主管部门，并按管理权限报主管负责人审批。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">实施。变更批准后，由企业主管部门负责实施。没有经过审查和批准，任何临时性变更都不得超过原批准范围和期限。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">验收。变更结束后，企业主管部门应对变更实施情况进行验收并形成报告，及时通知相关部门和有关人员。相关部门收到变更验收报告后，要及时更新安全生产信息，载入变更管理档案。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">十一、应急管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十五）编制应急预案并定期演练完善。企业要建立完整的应急预案体系，包括综合应急预案、专项应急预案、现场处置方案等。要定期开展各类应急预案的培训和演练，评估预案演练效果并及时完善预案。企业制定的预案要与周边社区、周边企业和地方政府的预案相互衔接，并按规定报当地政府备案。企业要与当地应急体系形成联动机制。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十六）提高应急响应能力。企业要建立应急响应系统，明确组成人员（必要时可吸收企外人员参加），并明确每位成员的职责。要建立应急救援专家库，对应急处置提供技术支持。发生紧急情况后，应急处置人员要在规定时间内到达各自岗位，按照应急预案的要求进行处置。要授权应急处置人员在紧急情况下组织装置紧急停车和相关人员撤离。企业要建立应急物资储备制度，加强应急物资储备和动态管理，定期核查并及时补充和更新。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">十二、事故和事件管理</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十七）未遂事故等安全事件的管理。企业要制定安全事件管理制度，加强未遂事故等安全事件（包括生产事故征兆、非计划停车、异常工况、泄漏、轻伤等）的管理。要建立未遂事故和事件报告激励机制。要深入调查分析安全事件，找出事件的根本原因，及时消除人的不安全行为和物的不安全状态。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十八）吸取事故（事件）教训。企业完成事故（事件）调查后，要及时落实防范措施，组织开展内部分析交流，吸取事故（事件）教训。要重视外部事故信息收集工作，认真吸取同类企业、装置的事故教训，提高安全意识和防范事故能力。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21.1pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><b style="mso-bidi-font-weight: normal"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">十三、持续改进化工过程安全管理工作</span><span lang="EN-US">
+   <o:p></o:p></span></b></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（二十九）企业要成立化工过程安全管理工作领导机构，由主要负责人负责，组织开展本企业化工过程安全管理工作。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">（三十）企业要把化工过程安全管理纳入绩效考核。要组成由生产负责人或技术负责人负责，工艺、设备、电气、仪表、公用工程、安全、人力资源和绩效考核等方面的人员参加的考核小组，定期评估本企业化工过程安全管理的功效，分析查找薄弱环节，及时采取措施，限期整改，并核查整改情况，持续改进。要编制功效评估和整改结果评估报告，并建立评估工作记录。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span lang="EN-US"><span style="mso-spacerun: yes">&nbsp;</span></span><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">化工企业要结合本企业实际，认真学习贯彻落实相关法律法规和本指导意见，完善安全生产责任制和安全生产规章制度，开展全员、全过程、全方位、全天候化工过程安全管理。</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; TEXT-ALIGN: right; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0" align="right"><span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">国家安全监管总局</span><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; TEXT-ALIGN: right; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0" align="right">
+ <!--?xml:namespace prefix = st1 ns = 
+"urn:schemas-microsoft-com:office:smarttags" /-->
+ <st1:chsdate w:st="on" isrocdate="False" islunardate="False" day="29" month="7" year="2013">
+  <span lang="EN-US">2013</span>
+  <span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">年</span>
+  <span lang="EN-US">7</span>
+  <span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">月</span>
+  <span lang="EN-US">29</span>
+  <span style="FONT-FAMILY: 宋体; mso-ascii-font-family: 'Times New Roman'; mso-hansi-font-family: 'Times New Roman'">日</span>
+ </st1:chsdate><span lang="EN-US">
+  <o:p></o:p></span></p> 
+<p class="MsoNormal" style="MARGIN: 0cm 0cm 12pt; TEXT-INDENT: 21pt; LINE-HEIGHT: 19pt; mso-para-margin-bottom: 1.0gd; mso-line-height-rule: exactly; mso-char-indent-count: 2.0"><span lang="EN-US">
+  <o:p>
+   &nbsp;
+  </o:p></span></p>
+					<div class="erweima">
+						<script src="../../../../../images/jquery.qrcode.min.js"></script>
+<div id="ewm" style="margin:0 auto;">
+                         <script>
+                            jQuery('#ewm').qrcode({render:'canvas',width:150,height: 150,text: window.location.href});
+                        </script>
+<p>扫一扫在手机打开当前页面</p>
+</div>
+					</div>
+					<div class="zebian">
+					   <span>责任编辑：网站管理员</span>
+					</div>
+				</div>
+				
+
+ <div class="xglj">
+            <h3>相关链接</h3>
+            <ul class="clist1">
+                
+            </ul>
+        </div>
+
+<script>
+var xglj=$('.xglj .clist1 li');
+console.log(xglj);
+if(xglj.length<=0){
+$('.xglj').hide();
+console.log(xglj.length);
+}else{
+$('.xglj').show();
+}
+
+</script>
+
+
+
+				<div class="vspace" style="height:35px;"></div>
+			</div>
+			<div class="clear"></div>
+		</div>
+		<div class="vspace" style="height:30px;"></div>
+	</div>
+
+
+	
+	<!--子站链接-->
+	<div class="fiWrap">
+		
+	</div>
+
+</div>
+
+<!--页尾-->
+<!--foot begin-->
+<!--页尾-->
+<style>
+.footer_right{margin-top: 10px;float: right;margin-left: 0px;width:400px;}
+.footer_right a{float: left;margin-top: 10px;margin-left: 10px;}
+
+</style>
+                <div class="footer_wrap" style='overflow: visible;'>
+                    <div class="footer_box" style='overflow: visible;'>
+                        <div class="footer_left" style='width: 550px;overflow: visible;'>
+                            <div style="height: 19px;overflow: visible;">
+                                <a href="https://www.mem.gov.cn/wzdt/" target="_blank">网站地图</a>
+                                
+                               <!-- <a href="https://www.mem.gov.cn/wzdt/" target="_blank">网站声明</a>-->
+
+                              <!-- <a href="https://www.mem.gov.cn/hd/202110/t20211027_400884.shtml">联系我们
+                                  
+                                </a>-->
+ <span class="fonter_sx">|</span>
+<a href="javascript:void(0);" onclick="return false;" style="position:relative;" onmouseover="$('.weixin_nr02').show();" onmouseout="$('.weixin_nr02').hide();">联系我们
+                                   <div class="weixin_nr02" style="display:none;">
+                                       
+                                        网站技术支持电话: 010-64463685
+                                    </div>
+                                </a>
+                            </div>
+                            <p style="margin-top:20px;"><span>主办单位：应急管理部</span><!--<span style="margin-left: 32px;">承办单位：国家安全生产监督管理总局通信信息中心</span>--></p>
+                            <p><!--<span>协办单位：中国安全生产报社 中国煤炭报社</span>--><!--<span>网站管理员邮箱：</span>--></p>
+                            <p style="height:  25px;width: 535px;line-height: 25px;"><span style="margin-right:10px;">网站标识码bm34000001</span><a span style="margin-right:10px; "; href="https://beian.miit.gov.cn/" target="_blank">京ICP备18056520号-2</span></a><a style="float:right;"href='http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700086'><img src="../../../../../csym/images/P020200903653739863394.png" />京公网安备11040102700086号</a></p>
+                            
+                        </div>
+                        <div class="footer_right" style="width:450px">
+              
+                            <a href="http://bszs.conac.cn/sitename?method=show&id=090FA13E04291598E053012819ACCC31">
+<img src="../../../../../csym/images/P020200903653625466559.png" alt="" />
+
+</a>
+         <!--<a style="margin-top: 25px;" href="https://zfwzgl.www.gov.cn/boxpro/custom/pucha">
+<img src="https://www.chinacoal-safety.gov.cn/images/jiucuo_1_1.png" alt="" />
+
+</a>-->
+<a style="margin-top: 25px;" href="javascript:void(0);" onclick="return false;"  id="_span_jiucuo">
+<!--<img src="https://www.chinacoal-safety.gov.cn/images/jiucuo_1_1.png" alt="" />-->
+
+</a>
+<script id="_jiucuo_" sitecode='bm34000001' src='https://zfwzgl.www.gov.cn/exposure/jiucuo.js'></script>
+                            <a href="javascript:void(0);" onclick="return false;" style="margin-top: 0px;margin-left: 13px;" target="_self"><img src="../../../../../csym/images/P020200930605328396263.png" alt="" /></a>
+                        </div>
+                    </div>
+                </div>
+<!--foot end-->
+<style>.youbiaodc_ind01 .cont .zhenwen_neir p{margin-top: 0px;}</style>
+<script type="text/javascript" src="../../../../../js/jquery.tinyscrollbar.js"></script>
+<script src="../../../../../images/index.js"></script>
+<script>
+	var text_fx = $(".youbiaodc_ind01 .cont .zhenwen_neir,.zhenwen_neir p,.zhenwen_neir span, .zhenwen_neir div,.zhenwen_neir h1,.zhenwen_neir h2");
+	var zhenwen_h2 = $(".youbiaodc_ind01 .cont .zhenwen h2");
+	$(".youbiaodc_ind01 .cont .zhenwen_tit .text_fx ul li .big").bind("click",function () {
+		text_fx.css("fontSize","22px");
+		zhenwen_h2.css("fontSize","28px");
+	})
+	$(".youbiaodc_ind01 .cont .zhenwen_tit .text_fx ul li .middle").bind("click",function () {
+		text_fx.css("fontSize","18px");
+		zhenwen_h2.css("fontSize","24px");
+	})
+	$(".youbiaodc_ind01 .cont .zhenwen_tit .text_fx ul li .small").bind("click",function () {
+		text_fx.css("fontSize","14px");
+		zhenwen_h2.css("fontSize","20px");
+	})
+
+</script>
+<script>
+
+var dom=$(".special a,.headNews a,.carousel a,.tabNews a,.category a,.mediaReport a,clWrap a,.fiBoxCen a,clWrap clBox icon li a");
+           for(var i=0;i<dom.length;i++){
+               if(dom[i].href.indexOf("https://www.mem.gov.cn/")){
+
+                  $(dom[i]).on("click",function(){
+console.log(111);
+var flag=confirm("温馨提示：您访问的链接地址即将离开应急管理部门户网站(https://www.mem.gov.cn/)");
+//alert(flag);
+if(flag){
+   window.location.href=$(this).attr("href");
+}else{
+window.location.href="https://www.mem.gov.cn/";
+
+}
+
+                     
+                  });
+
+               }
+          }
+
+
+
+/*var id=3356;
+if (id==2986){
+$(".crumbs02").html();
+$(".crumbs02").html('<a href="https://www.mem.gov.cn" title="首页">首页</a><i>&gt;</i><a href="../../../../../xw/" title="新闻">新闻</a><i>&gt;</i>应急要闻');
+}*/
+$(".zhenwen_neir").css("font-size","16pt");
+$(".zhenwen_neir").css("line-height","40px");
+$(".zhenwen_neir p").css("font-size","16pt");
+$(".zhenwen_neir p").css("line-height","40px");
+$(".zhenwen_neir p span").css("font-size","16pt");
+$(".zhenwen_neir p span").css("line-height","40px");
+$(".zhenwen_neir p span font").css("font-size","16pt");
+$(".zhenwen_neir p span font").css("line-height","40px");
+</script>
+</body>
+
+</html>

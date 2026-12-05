@@ -16,7 +16,7 @@ case: MANCA-T11-XMV3
 name: TEP 报警数据试验 11：A 进料阀 XMV-003 全关
 unit: 万元
 conclusion_at: "2026-11-24 19:35:10"
-conclusion_source: "docs/演示口径.md：智能体 19:35 给出结论（首报后 15 分钟），首要根因 XMV-003"
+conclusion_source: "演示口径.md（提交包 03/03_主案例运行记录）：19:35:10 截取数据开始分析（首报后 15 分钟，演示设定），59.5 秒后给出结论，首要根因 XMV-003"
 shutdown_at: "2026-11-25 02:25:00"
 shutdown_source: "Manca 数据测试 11（3_Deadband）：过程数据在 02:25 结束，数据集记录为无人干预时的紧急停车"
 

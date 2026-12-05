@@ -1,0 +1,910 @@
+﻿设备（英文）,设备,故障模式（英文）,相关传感器（英文）,支持题数,来源
+aero gas turbine,航空燃气轮机,air inlet blockage,exhaust temperature,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,power turbine temperature,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,speed,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,compresor pressure/ pressure ratio,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,compressor temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,air flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,fuel pressure/ fuel flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,gas generator temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,oil leakage/ consumption,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,air inlet blockage,pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,exhaust temperature,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,power turbine temperature,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,compresor pressure/ pressure ratio,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,vibration,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,air flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,compressor temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,fuel pressure/ fuel flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,gas generator temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,pressure/ pressure ratio,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,speed,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,bearing wear/ damage,oil leakage/ consumption,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,speed,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,pressure/ pressure ratio,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,fuel pressure/ fuel flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,burner blocked,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,combustion chamber holed,speed,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,combustion chamber holed,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,combustion chamber holed,fuel pressure/ fuel flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,combustion chamber holed,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,combustion chamber holed,exhaust temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,combustion chamber holed,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,speed,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,pressure/ pressure ratio,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,compressor temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,fuel pressure/ fuel flow,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,exhaust temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,gas generator temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,power turbine temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,air flow,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor damaged,oil leakage/ consumption,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,speed,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,pressure/ pressure ratio,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,compressor temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,fuel pressure/ fuel flow,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,air flow,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,exhaust temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,gas generator temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor fouled,power turbine temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor stall,speed,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor stall,vibration,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor stall,pressure/ pressure ratio,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor stall,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor stall,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,compressor stall,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,speed,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,pressure/ pressure ratio,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,compresor pressure/ pressure ratio,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,fuel pressure/ fuel flow,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,fuel filter blockage,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,gear defects,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,gear defects,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,gear defects,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,gear defects,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,gear defects,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,misalignment,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,misalignment,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,misalignment,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,misalignment,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,speed,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,vibration,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,pressure/ pressure ratio,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,exhaust temperature,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,power turbine temperature,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,compresor pressure/ pressure ratio,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,oil debris,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,compressor temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,air flow,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,fuel pressure/ fuel flow,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,gas generator temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine damage,oil leakage/ consumption,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,speed,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,vibration,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,pressure/ pressure ratio,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,compresor pressure/ pressure ratio,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,compressor temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,air flow,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,power turbine dirty,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,exhaust temperature,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,power turbine temperature,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,compresor pressure/ pressure ratio,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,pressure/ pressure ratio,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,air flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,compressor temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,fuel pressure/ fuel flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,gas generator temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,speed,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,seal leakage,oil leakage/ consumption,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,unbalance,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,unbalance,power turbine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,unbalance,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+aero gas turbine,航空燃气轮机,unbalance,compresor pressure/ pressure ratio,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,oil debris,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,speed,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,oil leakage,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing damage,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,length measurement,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,coast down time,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,pressure or vacuum,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,fluid leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,oil leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,bearing wear,speed,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,compressor stall,length measurement,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,compressor stall,speed,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,compressor stall,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,compressor stall,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,compressor stall,temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,compressor stall,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,pressure or vacuum,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,fluid leakage,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,length measurement,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,oil leakage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,power,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,cooling system fault,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,oil debris,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,speed,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,fluid leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged impeller,oil leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,length measurement,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,pressure or vacuum,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,speed,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,fluid leakage,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,vibration,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,coast down time,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,oil leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,damaged seals,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,pressure or vacuum,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,speed,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,coast down time,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,power,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,eccentric impeller,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,misalignment,length measurement,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,misalignment,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,misalignment,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,misalignment,temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,misalignment,vibration,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,mounting fault,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,mounting fault,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,mounting fault,temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,mounting fault,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,unbalance,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,unbalance,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,unbalance,temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,unbalance,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,pressure or vacuum,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,fluid leakage,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,length measurement,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,oil leakage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,power,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+compressor,压缩机,valve fault,vibration,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,cooling gas,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,temparature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,axial flux,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,current,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,partial discharge,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,radio frequency emissions,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,resistance,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,torque,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,voltage,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,coast down,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,oil debris,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,bearing damage,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,current,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,temparature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,voltage,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,torque,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,radio frequency emissions,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,brush(es) fault,cooling gas,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,cooling gas,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,coast down,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,current,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,partial discharge,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,power,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,radio frequency emissions,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,resistance,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,temparature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,torque,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,voltage,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,axial flux,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,eccentric rotor,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,current,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,cooling gas,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,voltage,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,axial flux,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,coast down,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,radio frequency emissions,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,temparature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,torque,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,partial discharge,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,insulation deterioration,resistance,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,loss of output power phase,current,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,loss of output power phase,voltage,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,loss of output power phase,cooling gas,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,loss of output power phase,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,misalignment,cooling gas,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,misalignment,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,rotor windings fault,current,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,rotor windings fault,temparature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,rotor windings fault,axial flux,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,rotor windings fault,cooling gas,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,rotor windings fault,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,current,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,temparature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,axial flux,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,cooling gas,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,coast down,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,partial discharge,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,radio frequency emissions,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,resistance,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,torque,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,voltage,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,stator windings fault,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,unbalance,cooling gas,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric generator,发电机,unbalance,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,torque,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,current,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,voltage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,bearing damage,axial flux,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,axial flux,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,torque,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,voltage,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,cooling gas,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,partial discharge,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,resistance,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,speed,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,brush(es) fault,current,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,voltage,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,coast down time,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,cooling gas,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,partial discharge,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,power,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,resistance,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,speed,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,torque,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,axial flux,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,current,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,eccentric rotor fault,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,axial flux,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,cooling gas,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,voltage,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,speed,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,torque,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,current,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,partial discharge,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,insulation deterioration,resistance,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,loss of input power phase,axial flux,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,loss of input power phase,voltage,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,loss of input power phase,current,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,loss of input power phase,vibration,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,misalignment,voltage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,misalignment,axial flux,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,misalignment,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,axial flux,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,cooling gas,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,torque,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,power,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,current,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,speed,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,vibration,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,voltage,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,coast down time,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,partial discharge,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,rotor windings fault,resistance,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,voltage,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,axial flux,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,cooling gas,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,partial discharge,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,resistance,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,speed,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,torque,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,current,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,stator windings fault,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,unbalance,voltage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,unbalance,axial flux,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+electric motor,电动机,unbalance,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,pressure or vacuum,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,length measurement,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,temperature,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,oil leakage,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing damage,air leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,length measurement,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,pressure or vacuum,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,coast down time,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,air leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,oil leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,bearing wear,speed,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged bellows,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged bellows,length measurement,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged bellows,air leakage,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged bellows,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,length measurement,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,temperature,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,pressure or vacuum,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,air leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged impeller,oil leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,length measurement,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,speed,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,pressure or vacuum,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,oil leakage,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,vibration,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,air leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,coast down time,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,damaged oil seals,temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,coast down time,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,speed,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,power,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,pressure or vacuum,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,air leakage,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,oil debris,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,eccentric impeller,oil leakage,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,misalignment,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,misalignment,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,misalignment,vibration,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,mounting fault,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,mounting fault,length measurement,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,mounting fault,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,rotor fouled,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,rotor fouled,length measurement,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,rotor fouled,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,unbalance,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,unbalance,length measurement,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+fan,风机,unbalance,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,output power,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,speed,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,compressor pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,air flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,compressor efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,compressor temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,exhaust temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,fuel pressure/ fuel flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,oil consumption,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,oil debris/ contamination,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,air inlet blockage,turbine efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,air flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,compressor efficiency,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,compressor pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,compressor temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,exhaust temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,fuel pressure/ fuel flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,output power,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,speed,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,turbine efficiency,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,vibration,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,oil debris/ contamination,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,bearing wear,oil consumption,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,output power,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,speed,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,fuel pressure/ fuel flow,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,air flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,compressor efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,compressor pressure,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,compressor temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,oil consumption,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,oil debris/ contamination,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,turbine efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,burner blocked,exhaust temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,vibration,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,output power,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,speed,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,air flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,compressor efficiency,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,compressor pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,compressor temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,exhaust temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,fuel pressure/ fuel flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,oil consumption,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,oil debris/ contamination,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,combustion chamber holed,turbine efficiency,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,output power,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,speed,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,fuel pressure/ fuel flow,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,vibration,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,compressor pressure,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,air flow,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,oil debris/ contamination,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,compressor efficiency,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor damaged,compressor temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,output power,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,speed,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,fuel pressure/ fuel flow,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,compressor pressure,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,air flow,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,compressor efficiency,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,compressor temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,compressor fouled,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,output power,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,speed,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,fuel pressure/ fuel flow,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,compressor pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,air flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,compressor efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,compressor temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,exhaust temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,oil consumption,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,oil debris/ contamination,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,fuel filter blockage,turbine efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,misalignment,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,output power,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,speed,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,oil debris/ contamination,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,exhaust temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,turbine efficiency,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,air flow,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,compressor efficiency,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,compressor pressure,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,compressor temperature,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,fuel pressure/ fuel flow,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,power turbine damaged,oil consumption,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+industrial gas turbine,工业燃气轮机,unbalance,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,resistance,19,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,dissolved gas analysis,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,ultrasound,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,oil condition,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,noise,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,power factor/tanδ,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,visual,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,partial discharge,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,amps/ volts/ load,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,bushing capacitance,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,excitation current,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,frequency response analysis (fra),8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,leak reactance flux,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,arcing/ electrical discharge,vibration,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,dissolved gas analysis,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,ultrasound,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,noise,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,temperature,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,oil condition,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,power factor/tanδ,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,partial discharge,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,resistance,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,bushing capacitance,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,amps/ volts/ load,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,excitation current,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,frequency response analysis (fra),7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,leak reactance flux,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,connection/ bushing faults,visual,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,core looseness,ultrasound,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,core looseness,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,core looseness,noise,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,core looseness,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,core looseness,oil condition,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,core looseness,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,dissolved gas analysis,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,ultrasound,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,oil condition,20,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,noise,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,temperature,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,frequency response analysis (fra),16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,partial discharge,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,resistance,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,amps/ volts/ load,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,vibration,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,excitation current,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,de-energized tap-changer condition/ fault,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,external damage/ disturbance,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,external damage/ disturbance,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,external damage/ disturbance,noise,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,external damage/ disturbance,oil condition,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,external damage/ disturbance,visual,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,dissolved gas analysis,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,ultrasound,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,oil condition,20,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,temperature,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,power factor/tanδ,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,frequency response analysis (fra),16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,partial discharge,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,resistance,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,amps/ volts/ load,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,excitation current,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,noise,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,bushing capacitance,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,leak reactance flux,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,insulation deterioration,visual,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,dissolved gas analysis,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,ultrasound,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,oil condition,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,noise,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,temperature,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,visual,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,low oil level,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,noise,19,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,dissolved gas analysis,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,oil condition,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,power factor/tanδ,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,amps/ volts/ load,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,bushing capacitance,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,excitation current,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,frequency response analysis (fra),10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,leak reactance flux,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,partial discharge,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,resistance,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,ultrasound,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,visual,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,moisture ingress/ content,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,dissolved gas analysis,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,oil condition,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,visual,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil circulation system problem,noise,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil leak,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil leak,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil leak,noise,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil leak,oil condition,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil leak,visual,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,resistance,22,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,noise,20,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,dissolved gas analysis,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,oil condition,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,amps/ volts/ load,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,bushing capacitance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,excitation current,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,frequency response analysis (fra),11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,leak reactance flux,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,partial discharge,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,ultrasound,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,visual,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,oil quality deterioration,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,dissolved gas analysis,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,ultrasound,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,oil condition,20,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,noise,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,temperature,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,frequency response analysis (fra),16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,partial discharge,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,resistance,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,amps/ volts/ load,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,vibration,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,excitation current,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,on-load tap-changer condition/ fault,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,dissolved gas analysis,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,ultrasound,15,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,oil condition,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,visual,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,overheating/ auxiliary cooling system fault,noise,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,"supply faults, e.g. excessive harmonics and over fluxing",resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,"supply faults, e.g. excessive harmonics and over fluxing",power factor/tanδ,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,"supply faults, e.g. excessive harmonics and over fluxing",noise,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,"supply faults, e.g. excessive harmonics and over fluxing",oil condition,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,"supply faults, e.g. excessive harmonics and over fluxing",amps/ volts/ load,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,through fault e.g. lightning strike,resistance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,through fault e.g. lightning strike,noise,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,through fault e.g. lightning strike,power factor/tanδ,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,through fault e.g. lightning strike,frequency response analysis (fra),7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,through fault e.g. lightning strike,oil condition,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,resistance,22,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,power factor/tanδ,21,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,noise,20,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,oil condition,18,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,ultrasound,14,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,amps/ volts/ load,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,bushing capacitance,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,dissolved gas analysis,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,excitation current,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,partial discharge,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,visual,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,frequency response analysis (fra),9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding distortion,leak reactance flux,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,resistance,23,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,power factor/tanδ,22,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,oil condition,19,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,ultrasound,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,amps/ volts/ load,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,bushing capacitance,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,dielecric frequency response (dfr)/ polarization and de-polarization current (pdc)/ recovery voltage method (rvm),12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,dissolved gas analysis,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,excitation current,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,frequency response analysis (fra),12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,leak reactance flux,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,partial discharge,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,visual,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,noise,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+power transformer,电力变压器,winding looseness,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,length measurement,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,temperature,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,oil leakage,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,fluid leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,pressure or vacuum,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing damage,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,length measurement,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,coast down time,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,power,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,vibration,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,fluid leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,oil leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,pressure or vacuum,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,bearing wear,speed,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,length measurement,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,coast down time,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,temperature,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,pressure or vacuum,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,fluid leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,oil leakage,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged impeller,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,length measurement,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,speed,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,power,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,pressure or vacuum,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,fluid leakage,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,vibration,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,oil leakage,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,damaged seals,temperature,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,coast down time,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,speed,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,power,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,pressure or vacuum,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,eccentric impeller,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,misalignment,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,misalignment,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,misalignment,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,misalignment,coast down time,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,misalignment,vibration,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,mounting fault,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,mounting fault,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,mounting fault,coast down time,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,mounting fault,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,unbalance,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,unbalance,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,unbalance,coast down time,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+pump,泵,unbalance,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,air inlet blockage,cylinder pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,air inlet blockage,exhaust pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,air inlet blockage,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,air inlet blockage,engine temperature,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,air inlet blockage,air flow,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,air inlet blockage,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,bearing wear,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,bearing wear,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,cooling system fault,oil consumption,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,cooling system fault,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,cooling system fault,exhaust pressure,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,cooling system fault,fuel flow,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,cooling system fault,cooling fluid leak,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,cooling system fault,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,flywheel damage,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,flywheel damage,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,oil debris,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,vibration,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,air flow,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,cooling fluid leak,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,cylinder pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,engine temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,exhaust temperature,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,oil consumption,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,output power,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,exhaust pressure,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,fuel flow,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel filter blockage,fuel pressure,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,vibration,17,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,oil consumption,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,cylinder pressure,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,fuel flow,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,engine temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,exhaust temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,output power,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,air flow,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,fuel injector fault,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,gear defects,vibration,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,gear defects,oil debris,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,vibration,16,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,oil consumption,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,oil debris,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,cylinder pressure,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,fuel flow,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,engine temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,exhaust temperature,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,output power,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,air flow,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,cooling fluid leak,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,exhaust pressure,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,ignition fault,fuel pressure,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,misalignment,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,misalignment,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,mounting fault,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,mounting fault,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,piston ring fault,oil consumption,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,piston ring fault,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,piston ring fault,cylinder pressure,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,piston ring fault,output power,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,piston ring fault,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,seal leakage,oil consumption,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,seal leakage,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,seal leakage,exhaust pressure,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,seal leakage,exhaust temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,seal leakage,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,secondary balance gear fault,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,secondary balance gear fault,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,unbalance,vibration,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+reciprocating internal combustion engine,往复式内燃机,unbalance,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,oil debris,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,length measurement,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,power,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,oil leakage,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,pressure or vacuum,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,steam leakage,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,speed,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing damage,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,coast down time,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,steam leakage,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,oil debris,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,length measurement,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,oil leakage,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,power,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,pressure or vacuum,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,bearing wear,speed,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,coast down time,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,steam leakage,13,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,temperature,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,power,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,pressure or vacuum,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,speed,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,vibration,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,oil debris,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged labyrinth,oil leakage,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,coast down time,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,steam leakage,12,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,temperature,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,power,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,length measurement,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,vibration,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,oil leakage,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,pressure or vacuum,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,damaged rotor blade,speed,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,length measurement,11,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,oil debris,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,coast down time,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,steam leakage,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,oil leakage,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,power,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,pressure or vacuum,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,speed,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,temperature,6,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,eccentric rotor,vibration,3,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,coast down time,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,length measurement,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,steam leakage,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,oil debris,8,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,oil leakage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,power,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,temperature,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,hogging or sagging rotor,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,misalignment,length measurement,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,misalignment,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,misalignment,coast down time,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,misalignment,steam leakage,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,misalignment,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unbalance,length measurement,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unbalance,oil debris,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unbalance,coast down time,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unbalance,steam leakage,2,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unbalance,vibration,1,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,steam leakage,10,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,oil debris,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,temperature,9,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,coast down time,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,length measurement,7,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,oil leakage,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,power,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,pressure or vacuum,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,speed,5,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
+steam turbine,汽轮机,unequal expansion,vibration,4,FailureSensorIQ（IBM，Apache-2.0，arXiv:2506.03278，依据 ISO 文献生成）
